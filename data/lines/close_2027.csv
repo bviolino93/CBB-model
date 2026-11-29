@@ -495,3 +495,141 @@ snapshot_utc,event_id,commence_time,home_team,away_team,book,market,outcome,play
 2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,pinnacle,spreads,Louisville Cardinals,,-6.0,100,2026-11-29T03:09:39Z
 2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,pinnacle,totals,Over,,158.5,-113,2026-11-29T03:09:39Z
 2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,pinnacle,totals,Under,,158.5,-107,2026-11-29T03:09:39Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,betonlineag,spreads,Lipscomb Bisons,,26.0,-110,2026-11-29T22:26:57Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,betonlineag,spreads,Ohio State Buckeyes,,-26.0,-110,2026-11-29T22:26:57Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,betonlineag,totals,Over,,163.0,-110,2026-11-29T22:26:57Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,betonlineag,totals,Under,,163.0,-110,2026-11-29T22:26:57Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,lowvig,spreads,Lipscomb Bisons,,26.0,-106,2026-11-29T22:28:16Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,lowvig,spreads,Ohio State Buckeyes,,-26.0,-106,2026-11-29T22:28:16Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,lowvig,totals,Over,,163.0,-108,2026-11-29T22:28:16Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,lowvig,totals,Under,,163.0,-108,2026-11-29T22:28:16Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,betmgm,totals,Over,,162.5,-115,2026-11-29T22:28:15Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,betmgm,totals,Under,,162.5,-105,2026-11-29T22:28:15Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,fanduel,spreads,Lipscomb Bisons,,26.5,-114,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,fanduel,spreads,Ohio State Buckeyes,,-26.5,-106,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,fanduel,totals,Over,,162.5,-110,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,fanduel,totals,Under,,162.5,-110,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,draftkings,spreads,Lipscomb Bisons,,25.5,-108,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,draftkings,spreads,Ohio State Buckeyes,,-25.5,-112,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,draftkings,totals,Over,,162.5,-113,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,draftkings,totals,Under,,162.5,-107,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,williamhill_us,spreads,Lipscomb Bisons,,25.5,-110,2026-11-29T22:28:55Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,williamhill_us,spreads,Ohio State Buckeyes,,-25.5,-110,2026-11-29T22:28:55Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,williamhill_us,totals,Over,,162.5,-110,2026-11-29T22:28:55Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,williamhill_us,totals,Under,,162.5,-110,2026-11-29T22:28:55Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,pinnacle,spreads,Lipscomb Bisons,,25.5,-106,2026-11-29T22:28:51Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,pinnacle,spreads,Ohio State Buckeyes,,-25.5,-111,2026-11-29T22:28:51Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,pinnacle,totals,Over,,163.0,-113,2026-11-29T22:28:51Z
+2026-11-29T22:29:12Z,33df35f47bd149098cd898b120c91ea5,2026-11-29T22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,pinnacle,totals,Under,,163.0,-107,2026-11-29T22:28:51Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,betonlineag,spreads,Fresno St Bulldogs,,-1.5,-111,2026-11-29T22:26:57Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,betonlineag,spreads,South Dakota St Jackrabbits,,1.5,-109,2026-11-29T22:26:57Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,betonlineag,totals,Over,,150.5,-110,2026-11-29T22:26:57Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,betonlineag,totals,Under,,150.5,-110,2026-11-29T22:26:57Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,lowvig,spreads,Fresno St Bulldogs,,-1.5,-107,2026-11-29T22:28:16Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,lowvig,spreads,South Dakota St Jackrabbits,,1.5,-105,2026-11-29T22:28:16Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,lowvig,totals,Over,,150.5,-108,2026-11-29T22:28:16Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,lowvig,totals,Under,,150.5,-108,2026-11-29T22:28:16Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,fanduel,spreads,Fresno St Bulldogs,,-1.5,-120,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,fanduel,spreads,South Dakota St Jackrabbits,,1.5,-102,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,fanduel,totals,Over,,150.5,-110,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,fanduel,totals,Under,,150.5,-110,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,williamhill_us,spreads,Fresno St Bulldogs,,-1.5,-110,2026-11-29T22:28:55Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,williamhill_us,spreads,South Dakota St Jackrabbits,,1.5,-110,2026-11-29T22:28:55Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,williamhill_us,totals,Over,,150.5,-110,2026-11-29T22:28:55Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,williamhill_us,totals,Under,,150.5,-110,2026-11-29T22:28:55Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,draftkings,spreads,Fresno St Bulldogs,,-1.5,-111,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,draftkings,spreads,South Dakota St Jackrabbits,,1.5,-108,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,draftkings,totals,Over,,150.5,-110,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,draftkings,totals,Under,,150.5,-110,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,betmgm,spreads,Fresno St Bulldogs,,-1.5,-110,2026-11-29T22:28:15Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,betmgm,spreads,South Dakota St Jackrabbits,,1.5,-110,2026-11-29T22:28:15Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,betmgm,totals,Over,,150.5,-110,2026-11-29T22:28:15Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,betmgm,totals,Under,,150.5,-110,2026-11-29T22:28:15Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,pinnacle,spreads,Fresno St Bulldogs,,-1.5,-107,2026-11-29T22:28:51Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,pinnacle,spreads,South Dakota St Jackrabbits,,1.5,-109,2026-11-29T22:28:51Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,pinnacle,totals,Over,,150.0,-116,2026-11-29T22:28:51Z
+2026-11-29T22:29:12Z,bc36d47e7b1529ac7cad7834ff113dfc,2026-11-29T23:00:00Z,Fresno St Bulldogs,South Dakota St Jackrabbits,pinnacle,totals,Under,,150.0,-105,2026-11-29T22:28:51Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,betonlineag,spreads,Drake Bulldogs,,1.0,-110,2026-11-29T22:26:57Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,betonlineag,spreads,North Texas Mean Green,,-1.0,-110,2026-11-29T22:26:57Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,betonlineag,totals,Over,,141.0,-115,2026-11-29T22:26:57Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,betonlineag,totals,Under,,141.0,-105,2026-11-29T22:26:57Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,lowvig,spreads,Drake Bulldogs,,1.0,-106,2026-11-29T22:28:16Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,lowvig,spreads,North Texas Mean Green,,-1.0,-106,2026-11-29T22:28:16Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,lowvig,totals,Over,,141.0,-113,2026-11-29T22:28:16Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,lowvig,totals,Under,,141.0,-103,2026-11-29T22:28:16Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,fanduel,spreads,Drake Bulldogs,,1.5,-115,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,fanduel,spreads,North Texas Mean Green,,-1.5,-105,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,fanduel,totals,Over,,140.5,-115,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,fanduel,totals,Under,,140.5,-105,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,draftkings,spreads,Drake Bulldogs,,1.5,-116,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,draftkings,spreads,North Texas Mean Green,,-1.5,-104,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,draftkings,totals,Over,,141.5,-104,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,draftkings,totals,Under,,141.5,-116,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,williamhill_us,spreads,Drake Bulldogs,,1.0,-110,2026-11-29T22:28:55Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,williamhill_us,spreads,North Texas Mean Green,,-1.0,-110,2026-11-29T22:28:55Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,williamhill_us,totals,Over,,141.5,-110,2026-11-29T22:28:55Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,williamhill_us,totals,Under,,141.5,-110,2026-11-29T22:28:55Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,betmgm,spreads,Drake Bulldogs,,1.5,-115,2026-11-29T22:28:15Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,betmgm,spreads,North Texas Mean Green,,-1.5,-105,2026-11-29T22:28:15Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,betmgm,totals,Over,,141.5,-105,2026-11-29T22:28:15Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,betmgm,totals,Under,,141.5,-115,2026-11-29T22:28:15Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,pinnacle,spreads,Drake Bulldogs,,1.0,-105,2026-11-29T22:28:51Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,pinnacle,spreads,North Texas Mean Green,,-1.0,-111,2026-11-29T22:28:51Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,pinnacle,totals,Over,,141.5,-106,2026-11-29T22:28:51Z
+2026-11-29T22:29:12Z,6806538a8cb9486a624500a9e35f4e43,2026-11-29T23:30:00Z,North Texas Mean Green,Drake Bulldogs,pinnacle,totals,Under,,141.5,-114,2026-11-29T22:28:51Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,betonlineag,spreads,Norfolk St Spartans,,21.0,-110,2026-11-29T22:26:57Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,betonlineag,spreads,Washington Huskies,,-21.0,-110,2026-11-29T22:26:57Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,betonlineag,totals,Over,,143.5,-115,2026-11-29T22:26:57Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,betonlineag,totals,Under,,143.5,-105,2026-11-29T22:26:57Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,lowvig,spreads,Norfolk St Spartans,,21.0,-106,2026-11-29T22:28:16Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,lowvig,spreads,Washington Huskies,,-21.0,-106,2026-11-29T22:28:16Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,lowvig,totals,Over,,143.5,-113,2026-11-29T22:28:16Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,lowvig,totals,Under,,143.5,-103,2026-11-29T22:28:16Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,betmgm,spreads,Norfolk St Spartans,,21.5,-110,2026-11-29T22:28:15Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,betmgm,spreads,Washington Huskies,,-21.5,-110,2026-11-29T22:28:15Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,betmgm,totals,Over,,143.5,-115,2026-11-29T22:28:15Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,betmgm,totals,Under,,143.5,-105,2026-11-29T22:28:15Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,fanduel,spreads,Norfolk St Spartans,,21.5,-110,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,fanduel,spreads,Washington Huskies,,-21.5,-110,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,fanduel,totals,Over,,144.5,-110,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,fanduel,totals,Under,,144.5,-110,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,williamhill_us,spreads,Norfolk St Spartans,,21.5,-110,2026-11-29T22:28:55Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,williamhill_us,spreads,Washington Huskies,,-21.5,-110,2026-11-29T22:28:55Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,williamhill_us,totals,Over,,145.0,-110,2026-11-29T22:28:55Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,williamhill_us,totals,Under,,145.0,-110,2026-11-29T22:28:55Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,draftkings,spreads,Norfolk St Spartans,,21.5,-112,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,draftkings,spreads,Washington Huskies,,-21.5,-108,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,draftkings,totals,Over,,143.5,-113,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,draftkings,totals,Under,,143.5,-107,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,pinnacle,spreads,Norfolk St Spartans,,21.0,-102,2026-11-29T22:28:51Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,pinnacle,spreads,Washington Huskies,,-21.0,-114,2026-11-29T22:28:51Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,pinnacle,totals,Over,,143.5,-115,2026-11-29T22:28:51Z
+2026-11-29T22:29:12Z,1980e98252fe236d7b6ba297643dc8de,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,pinnacle,totals,Under,,143.5,-105,2026-11-29T22:28:51Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,betonlineag,spreads,Grand Canyon Antelopes,,-30.5,-110,2026-11-29T22:26:57Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,betonlineag,spreads,Incarnate Word Cardinals,,30.5,-110,2026-11-29T22:26:57Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,betonlineag,totals,Over,,153.0,-105,2026-11-29T22:26:57Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,betonlineag,totals,Under,,153.0,-115,2026-11-29T22:26:57Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,lowvig,spreads,Grand Canyon Antelopes,,-30.5,-106,2026-11-29T22:28:16Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,lowvig,spreads,Incarnate Word Cardinals,,30.5,-106,2026-11-29T22:28:16Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,lowvig,totals,Over,,153.0,-103,2026-11-29T22:28:16Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,lowvig,totals,Under,,153.0,-113,2026-11-29T22:28:16Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,betmgm,spreads,Grand Canyon Antelopes,,-30.5,-110,2026-11-29T22:28:15Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,betmgm,spreads,Incarnate Word Cardinals,,30.5,-110,2026-11-29T22:28:15Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,betmgm,totals,Over,,152.5,-110,2026-11-29T22:28:15Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,betmgm,totals,Under,,152.5,-110,2026-11-29T22:28:15Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,williamhill_us,spreads,Grand Canyon Antelopes,,-30.5,-110,2026-11-29T22:28:55Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,williamhill_us,spreads,Incarnate Word Cardinals,,30.5,-110,2026-11-29T22:28:55Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,williamhill_us,totals,Over,,152.5,-110,2026-11-29T22:28:55Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,williamhill_us,totals,Under,,152.5,-110,2026-11-29T22:28:55Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,fanduel,spreads,Grand Canyon Antelopes,,-30.5,-110,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,fanduel,spreads,Incarnate Word Cardinals,,30.5,-110,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,fanduel,totals,Over,,152.5,-115,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,fanduel,totals,Under,,152.5,-105,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,draftkings,spreads,Grand Canyon Antelopes,,-30.5,-108,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,draftkings,spreads,Incarnate Word Cardinals,,30.5,-112,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,draftkings,totals,Over,,152.5,-110,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,draftkings,totals,Under,,152.5,-110,2026-11-29T22:28:14Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,pinnacle,spreads,Grand Canyon Antelopes,,-30.5,-102,2026-11-29T22:28:51Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,pinnacle,spreads,Incarnate Word Cardinals,,30.5,-115,2026-11-29T22:28:51Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,pinnacle,totals,Over,,152.5,-109,2026-11-29T22:28:51Z
+2026-11-29T22:29:12Z,b7e390fab133d61c3b77dc3d080068c1,2026-11-30T01:00:00Z,Grand Canyon Antelopes,Incarnate Word Cardinals,pinnacle,totals,Under,,152.5,-111,2026-11-29T22:28:51Z
