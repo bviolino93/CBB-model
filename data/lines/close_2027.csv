@@ -467,3 +467,31 @@ snapshot_utc,event_id,commence_time,home_team,away_team,book,market,outcome,play
 2026-11-27T23:55:11Z,d83ca85d22c803601e6aab65bc254672,2026-11-28T04:30:00Z,Texas Tech Red Raiders,San Diego St Aztecs,pinnacle,spreads,Texas Tech Red Raiders,,-8.5,-107,2026-11-27T23:54:36Z
 2026-11-27T23:55:11Z,d83ca85d22c803601e6aab65bc254672,2026-11-28T04:30:00Z,Texas Tech Red Raiders,San Diego St Aztecs,pinnacle,totals,Over,,143.0,-103,2026-11-27T23:54:36Z
 2026-11-27T23:55:11Z,d83ca85d22c803601e6aab65bc254672,2026-11-28T04:30:00Z,Texas Tech Red Raiders,San Diego St Aztecs,pinnacle,totals,Under,,143.0,-117,2026-11-27T23:54:36Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,draftkings,spreads,Creighton Bluejays,,6.5,-112,2026-11-29T03:09:12Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,draftkings,spreads,Louisville Cardinals,,-6.5,-108,2026-11-29T03:09:12Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,draftkings,totals,Over,,158.5,-110,2026-11-29T03:09:12Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,draftkings,totals,Under,,158.5,-110,2026-11-29T03:09:12Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,fanduel,spreads,Creighton Bluejays,,5.5,-102,2026-11-29T03:09:39Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,fanduel,spreads,Louisville Cardinals,,-5.5,-120,2026-11-29T03:09:39Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,fanduel,totals,Over,,158.5,-115,2026-11-29T03:09:39Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,fanduel,totals,Under,,158.5,-105,2026-11-29T03:09:39Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,williamhill_us,spreads,Creighton Bluejays,,6.0,-110,2026-11-29T03:06:35Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,williamhill_us,spreads,Louisville Cardinals,,-6.0,-110,2026-11-29T03:06:35Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,williamhill_us,totals,Over,,158.5,-110,2026-11-29T03:06:35Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,williamhill_us,totals,Under,,158.5,-110,2026-11-29T03:06:35Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,lowvig,spreads,Creighton Bluejays,,5.5,-104,2026-11-29T03:08:49Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,lowvig,spreads,Louisville Cardinals,,-5.5,-108,2026-11-29T03:08:49Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,lowvig,totals,Over,,159.0,-108,2026-11-29T03:08:49Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,lowvig,totals,Under,,159.0,-108,2026-11-29T03:08:49Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,betonlineag,spreads,Creighton Bluejays,,5.5,-108,2026-11-29T03:09:19Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,betonlineag,spreads,Louisville Cardinals,,-5.5,-112,2026-11-29T03:09:19Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,betonlineag,totals,Over,,159.0,-110,2026-11-29T03:09:19Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,betonlineag,totals,Under,,159.0,-110,2026-11-29T03:09:19Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,betmgm,spreads,Creighton Bluejays,,5.5,-105,2026-11-29T03:08:46Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,betmgm,spreads,Louisville Cardinals,,-5.5,-115,2026-11-29T03:08:46Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,betmgm,totals,Over,,158.5,-115,2026-11-29T03:08:46Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,betmgm,totals,Under,,158.5,-105,2026-11-29T03:08:46Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,pinnacle,spreads,Creighton Bluejays,,6.0,-117,2026-11-29T03:09:39Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,pinnacle,spreads,Louisville Cardinals,,-6.0,100,2026-11-29T03:09:39Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,pinnacle,totals,Over,,158.5,-113,2026-11-29T03:09:39Z
+2026-11-29T03:09:50Z,c12532f69cb63c9a2e000c7d4d4575b6,2026-11-29T03:35:00Z,Louisville Cardinals,Creighton Bluejays,pinnacle,totals,Under,,158.5,-107,2026-11-29T03:09:39Z
