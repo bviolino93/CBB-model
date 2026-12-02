@@ -10,13 +10,13 @@
    "commence": "2026-12-02 16:00:00+00:00",
    "tip_et": "11:00 AM",
    "line": {
-    "home_margin": 2.5,
-    "spread": -2.5,
-    "total": 144.5,
-    "provider": "DraftKings"
+    "home_margin": null,
+    "spread": null,
+    "total": null,
+    "provider": ""
    },
    "projection": {
-    "margin": 5.7,
+    "margin": 5.6,
     "total": 142.8,
     "home_pts": 74.2,
     "away_pts": 68.6
@@ -90,23 +90,7 @@
    },
    "a_card": false,
    "notes": [],
-   "call": {
-    "adj_margin": 5.7,
-    "adj_total": 142.8,
-    "fatigue": [],
-    "spread": {
-     "side": "Army Black Knights",
-     "line": -2.5,
-     "confidence": 2,
-     "why": "projection Army Black Knights +5.7 vs line +2.5; recent margins favour our side"
-    },
-    "total": {
-     "side": "Under",
-     "line": 144.5,
-     "confidence": 1,
-     "why": "adjusted total 142.8 (model 142.8)"
-    }
-   }
+   "call": {}
   },
   {
    "game_id": "401918989",
@@ -117,10 +101,10 @@
    "commence": "2026-12-02 17:00:00+00:00",
    "tip_et": "12:00 PM",
    "line": {
-    "home_margin": 27.5,
-    "spread": -27.5,
-    "total": 160.5,
-    "provider": "DraftKings"
+    "home_margin": null,
+    "spread": null,
+    "total": null,
+    "provider": ""
    },
    "projection": {
     "margin": 21.8,
@@ -197,26 +181,9 @@
    },
    "a_card": false,
    "notes": [
-    "Jackson State Tigers has 2 more days of rest",
-    "Our projection is 5.7 pts better for Jackson State Tigers than the line"
+    "Jackson State Tigers has 2 more days of rest"
    ],
-   "call": {
-    "adj_margin": 21.8,
-    "adj_total": 160.2,
-    "fatigue": [],
-    "spread": {
-     "side": "Jackson State Tigers",
-     "line": 27.5,
-     "confidence": 1,
-     "why": "projection Memphis Tigers +21.8 vs line +27.5; against: recent margins favour the other side; against: big-line underdog; note: rest edge (not counted)"
-    },
-    "total": {
-     "side": "Under",
-     "line": 160.5,
-     "confidence": 1,
-     "why": "adjusted total 160.2 (model 160.2)"
-    }
-   }
+   "call": {}
   },
   {
    "game_id": "401920359",
@@ -227,10 +194,10 @@
    "commence": "2026-12-02 23:00:00+00:00",
    "tip_et": "6:00 PM",
    "line": {
-    "home_margin": -3.5,
-    "spread": 3.5,
+    "home_margin": -5.5,
+    "spread": 5.5,
     "total": 131.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 3.3,
@@ -307,7 +274,7 @@
    },
    "a_card": false,
    "notes": [
-    "Our projection is 6.8 pts better for New Hampshire Wildcats than the line"
+    "Our projection is 8.8 pts better for New Hampshire Wildcats than the line"
    ],
    "call": {
     "adj_margin": 3.3,
@@ -315,9 +282,9 @@
     "fatigue": [],
     "spread": {
      "side": "New Hampshire Wildcats",
-     "line": 3.5,
+     "line": 5.5,
      "confidence": 1,
-     "why": "projection New Hampshire Wildcats +3.3 vs line -3.5"
+     "why": "projection New Hampshire Wildcats +3.3 vs line -5.5"
     },
     "total": {
      "side": "Over",
@@ -336,16 +303,16 @@
    "commence": "2026-12-02 23:30:00+00:00",
    "tip_et": "6:30 PM",
    "line": {
-    "home_margin": 8.5,
-    "spread": -8.5,
+    "home_margin": 7.5,
+    "spread": -7.5,
     "total": 138.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 9.2,
+    "margin": 9.1,
     "total": 141.8,
     "home_pts": 75.5,
-    "away_pts": 66.3
+    "away_pts": 66.4
    },
    "matchup": {
     "pace": 67.0,
@@ -417,14 +384,14 @@
    "a_card": false,
    "notes": [],
    "call": {
-    "adj_margin": 9.2,
+    "adj_margin": 9.1,
     "adj_total": 141.8,
     "fatigue": [],
     "spread": {
      "side": "Michigan State Spartans",
-     "line": -8.5,
+     "line": -7.5,
      "confidence": 1,
-     "why": "projection Michigan State Spartans +9.2 vs line +8.5"
+     "why": "projection Michigan State Spartans +9.1 vs line +7.5"
     },
     "total": {
      "side": "Over",
@@ -446,7 +413,7 @@
     "home_margin": 19.5,
     "spread": -19.5,
     "total": 148.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 7.3,
@@ -553,13 +520,13 @@
    "commence": "2026-12-02 23:30:00+00:00",
    "tip_et": "6:30 PM",
    "line": {
-    "home_margin": 3.5,
-    "spread": -3.5,
+    "home_margin": 2.5,
+    "spread": -2.5,
     "total": 148.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 5.7,
+    "margin": 5.6,
     "total": 152.0,
     "home_pts": 78.8,
     "away_pts": 73.2
@@ -570,7 +537,7 @@
     "away_ortg": 99.6,
     "apm_diff": 10.4,
     "box_diff": -2.4,
-    "same_diff": 0.0,
+    "same_diff": -0.0,
     "new_diff": 0.0,
     "four_factors": {
      "efg": -0.075,
@@ -634,14 +601,14 @@
    "a_card": false,
    "notes": [],
    "call": {
-    "adj_margin": 5.7,
+    "adj_margin": 5.6,
     "adj_total": 152.0,
     "fatigue": [],
     "spread": {
      "side": "IU Indianapolis Jaguars",
-     "line": -3.5,
+     "line": -2.5,
      "confidence": 2,
-     "why": "projection IU Indianapolis Jaguars +5.7 vs line +3.5; recent margins favour our side"
+     "why": "projection IU Indianapolis Jaguars +5.6 vs line +2.5; recent margins favour our side"
     },
     "total": {
      "side": "Over",
@@ -663,13 +630,13 @@
     "home_margin": 2.5,
     "spread": -2.5,
     "total": 134.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 5.5,
+    "margin": 5.3,
     "total": 135.7,
-    "home_pts": 70.6,
-    "away_pts": 65.1
+    "home_pts": 70.5,
+    "away_pts": 65.2
    },
    "matchup": {
     "pace": 67.5,
@@ -743,14 +710,14 @@
     "Eastern Michigan Eagles has 2 more days of rest"
    ],
    "call": {
-    "adj_margin": 5.5,
+    "adj_margin": 5.3,
     "adj_total": 135.7,
     "fatigue": [],
     "spread": {
      "side": "Eastern Michigan Eagles",
      "line": -2.5,
      "confidence": 1,
-     "why": "projection Eastern Michigan Eagles +5.5 vs line +2.5; note: rest edge (not counted)"
+     "why": "projection Eastern Michigan Eagles +5.3 vs line +2.5; note: rest edge (not counted)"
     },
     "total": {
      "side": "Over",
@@ -769,16 +736,16 @@
    "commence": "2026-12-02 23:30:00+00:00",
    "tip_et": "6:30 PM",
    "line": {
-    "home_margin": 18.5,
-    "spread": -18.5,
+    "home_margin": 17.5,
+    "spread": -17.5,
     "total": 130.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 18.8,
+    "margin": 18.7,
     "total": 133.1,
-    "home_pts": 76.0,
-    "away_pts": 57.1
+    "home_pts": 75.9,
+    "away_pts": 57.2
    },
    "matchup": {
     "pace": 65.4,
@@ -850,14 +817,14 @@
    "a_card": false,
    "notes": [],
    "call": {
-    "adj_margin": 18.8,
+    "adj_margin": 18.7,
     "adj_total": 133.1,
     "fatigue": [],
     "spread": {
      "side": "Stony Brook Seawolves",
-     "line": -18.5,
+     "line": -17.5,
      "confidence": 2,
-     "why": "projection Stony Brook Seawolves +18.8 vs line +18.5; recent margins favour our side"
+     "why": "projection Stony Brook Seawolves +18.7 vs line +17.5; recent margins favour our side"
     },
     "total": {
      "side": "Over",
@@ -878,8 +845,8 @@
    "line": {
     "home_margin": 4.5,
     "spread": -4.5,
-    "total": 145.5,
-    "provider": "DraftKings"
+    "total": 144.5,
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 6.6,
@@ -968,7 +935,7 @@
     },
     "total": {
      "side": "Under",
-     "line": 145.5,
+     "line": 144.5,
      "confidence": 1,
      "why": "adjusted total 142.7 (model 142.7)"
     }
@@ -983,10 +950,10 @@
    "commence": "2026-12-03 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": -1.5,
-    "spread": 1.5,
+    "home_margin": 1.5,
+    "spread": -1.5,
     "total": 154.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 6.2,
@@ -1064,7 +1031,7 @@
    "a_card": false,
    "notes": [
     "Campbell Fighting Camels has 2 more days of rest",
-    "Our projection is 7.7 pts better for Longwood Lancers than the line"
+    "Our projection is 4.7 pts better for Longwood Lancers than the line"
    ],
    "call": {
     "adj_margin": 6.2,
@@ -1072,9 +1039,9 @@
     "fatigue": [],
     "spread": {
      "side": "Longwood Lancers",
-     "line": 1.5,
+     "line": -1.5,
      "confidence": 2,
-     "why": "projection Longwood Lancers +6.2 vs line -1.5; recent margins favour our side; against: less rest"
+     "why": "projection Longwood Lancers +6.2 vs line +1.5; recent margins favour our side; against: less rest"
     },
     "total": {
      "side": "Over",
@@ -1096,12 +1063,12 @@
     "home_margin": 12.5,
     "spread": -12.5,
     "total": 154.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 20.1,
+    "margin": 20.0,
     "total": 156.8,
-    "home_pts": 88.5,
+    "home_pts": 88.4,
     "away_pts": 68.4
    },
    "matchup": {
@@ -1173,18 +1140,18 @@
    },
    "a_card": true,
    "notes": [
-    "Our projection is 7.6 pts better for Purdue Fort Wayne Mastodons than the line",
+    "Our projection is 7.5 pts better for Purdue Fort Wayne Mastodons than the line",
     "Backtested A rule fires (low/mixed tier, 6+ gap, favourite, line under 15: 56.6% on unseen seasons)"
    ],
    "call": {
-    "adj_margin": 20.1,
+    "adj_margin": 20.0,
     "adj_total": 156.8,
     "fatigue": [],
     "spread": {
      "side": "Purdue Fort Wayne Mastodons",
      "line": -12.5,
      "confidence": 3,
-     "why": "projection Purdue Fort Wayne Mastodons +20.1 vs line +12.5; recent margins favour our side; backtested A rule"
+     "why": "projection Purdue Fort Wayne Mastodons +20.0 vs line +12.5; recent margins favour our side; backtested A rule"
     },
     "total": {
      "side": "Over",
@@ -1205,8 +1172,8 @@
    "line": {
     "home_margin": 6.5,
     "spread": -6.5,
-    "total": 149.5,
-    "provider": "DraftKings"
+    "total": 148.5,
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 0.8,
@@ -1283,7 +1250,8 @@
    },
    "a_card": false,
    "notes": [
-    "Our projection is 5.7 pts better for Northern Kentucky Norse than the line"
+    "Our projection is 5.7 pts better for Northern Kentucky Norse than the line",
+    "Our total is 5.1 over the line"
    ],
    "call": {
     "adj_margin": 0.8,
@@ -1297,7 +1265,7 @@
     },
     "total": {
      "side": "Over",
-     "line": 149.5,
+     "line": 148.5,
      "confidence": 1,
      "why": "adjusted total 153.6 (model 153.6)"
     }
@@ -1312,16 +1280,16 @@
    "commence": "2026-12-03 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": 19.5,
-    "spread": -19.5,
+    "home_margin": 18.5,
+    "spread": -18.5,
     "total": 155.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 12.7,
+    "margin": 12.8,
     "total": 156.9,
-    "home_pts": 84.8,
-    "away_pts": 72.1
+    "home_pts": 84.9,
+    "away_pts": 72.0
    },
    "matchup": {
     "pace": 73.5,
@@ -1392,17 +1360,17 @@
    },
    "a_card": false,
    "notes": [
-    "Our projection is 6.8 pts better for West Florida Argonauts than the line"
+    "Our projection is 5.7 pts better for West Florida Argonauts than the line"
    ],
    "call": {
-    "adj_margin": 12.7,
+    "adj_margin": 12.8,
     "adj_total": 156.9,
     "fatigue": [],
     "spread": {
      "side": "West Florida Argonauts",
-     "line": 19.5,
+     "line": 18.5,
      "confidence": 1,
-     "why": "projection South Florida Bulls +12.7 vs line +19.5"
+     "why": "projection South Florida Bulls +12.8 vs line +18.5"
     },
     "total": {
      "side": "Over",
@@ -1421,10 +1389,10 @@
    "commence": "2026-12-03 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": 15.5,
-    "spread": -15.5,
+    "home_margin": 17.5,
+    "spread": -17.5,
     "total": 162.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 22.6,
@@ -1502,7 +1470,7 @@
    "a_card": false,
    "notes": [
     "Lamar Cardinals has 2 more days of rest",
-    "Our projection is 7.1 pts better for Lamar Cardinals than the line"
+    "Our projection is 5.1 pts better for Lamar Cardinals than the line"
    ],
    "call": {
     "adj_margin": 22.6,
@@ -1510,9 +1478,9 @@
     "fatigue": [],
     "spread": {
      "side": "Lamar Cardinals",
-     "line": -15.5,
+     "line": -17.5,
      "confidence": 2,
-     "why": "projection Lamar Cardinals +22.6 vs line +15.5; recent margins favour our side; note: rest edge (not counted)"
+     "why": "projection Lamar Cardinals +22.6 vs line +17.5; recent margins favour our side; note: rest edge (not counted)"
     },
     "total": {
      "side": "Over",
@@ -1534,10 +1502,10 @@
     "home_margin": 12.5,
     "spread": -12.5,
     "total": 137.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 15.6,
+    "margin": 15.5,
     "total": 140.0,
     "home_pts": 77.8,
     "away_pts": 62.2
@@ -1612,14 +1580,14 @@
    "a_card": false,
    "notes": [],
    "call": {
-    "adj_margin": 15.6,
+    "adj_margin": 15.5,
     "adj_total": 140.0,
     "fatigue": [],
     "spread": {
      "side": "Akron Zips",
      "line": -12.5,
      "confidence": 1,
-     "why": "projection Akron Zips +15.6 vs line +12.5"
+     "why": "projection Akron Zips +15.5 vs line +12.5"
     },
     "total": {
      "side": "Over",
@@ -1638,10 +1606,10 @@
    "commence": "2026-12-03 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": 3.5,
-    "spread": -3.5,
+    "home_margin": 4.5,
+    "spread": -4.5,
     "total": 145.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 5.9,
@@ -1726,9 +1694,9 @@
     "fatigue": [],
     "spread": {
      "side": "Kent State Golden Flashes",
-     "line": -3.5,
+     "line": -4.5,
      "confidence": 1,
-     "why": "projection Kent State Golden Flashes +5.9 vs line +3.5; against: less rest"
+     "why": "projection Kent State Golden Flashes +5.9 vs line +4.5; against: less rest"
     },
     "total": {
      "side": "Over",
@@ -1750,7 +1718,7 @@
     "home_margin": 13.5,
     "spread": -13.5,
     "total": 154.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 16.4,
@@ -1854,10 +1822,10 @@
    "commence": "2026-12-03 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": 19.5,
-    "spread": -19.5,
-    "total": 153.5,
-    "provider": "DraftKings"
+    "home_margin": 18.5,
+    "spread": -18.5,
+    "total": 152.5,
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 18.7,
@@ -1939,14 +1907,14 @@
     "adj_total": 154.4,
     "fatigue": [],
     "spread": {
-     "side": "Presbyterian Blue Hose",
-     "line": 19.5,
-     "confidence": 1,
-     "why": "projection Butler Bulldogs +18.7 vs line +19.5; against: recent margins favour the other side"
+     "side": "Butler Bulldogs",
+     "line": -18.5,
+     "confidence": 2,
+     "why": "projection Butler Bulldogs +18.7 vs line +18.5; recent margins favour our side"
     },
     "total": {
      "side": "Over",
-     "line": 153.5,
+     "line": 152.5,
      "confidence": 1,
      "why": "adjusted total 154.4 (model 154.4)"
     }
@@ -1963,13 +1931,13 @@
    "line": {
     "home_margin": 36.5,
     "spread": -36.5,
-    "total": 160.5,
-    "provider": "DraftKings"
+    "total": 158.5,
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 29.7,
+    "margin": 29.6,
     "total": 163.7,
-    "home_pts": 96.7,
+    "home_pts": 96.6,
     "away_pts": 67.0
    },
    "matchup": {
@@ -2042,21 +2010,22 @@
    "a_card": false,
    "notes": [
     "Xavier Musketeers has 2 more days of rest",
-    "Our projection is 6.8 pts better for Texas Southern Tigers than the line"
+    "Our projection is 6.9 pts better for Texas Southern Tigers than the line",
+    "Our total is 5.2 over the line"
    ],
    "call": {
-    "adj_margin": 29.7,
+    "adj_margin": 29.6,
     "adj_total": 163.7,
     "fatigue": [],
     "spread": {
      "side": "Texas Southern Tigers",
      "line": 36.5,
      "confidence": 1,
-     "why": "projection Xavier Musketeers +29.7 vs line +36.5; against: recent margins favour the other side; against: less rest; against: big-line underdog"
+     "why": "projection Xavier Musketeers +29.6 vs line +36.5; against: recent margins favour the other side; against: less rest; against: big-line underdog"
     },
     "total": {
      "side": "Over",
-     "line": 160.5,
+     "line": 158.5,
      "confidence": 1,
      "why": "adjusted total 163.7 (model 163.7)"
     }
@@ -2071,10 +2040,10 @@
    "commence": "2026-12-03 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": 14.5,
-    "spread": -14.5,
+    "home_margin": 13.5,
+    "spread": -13.5,
     "total": 140.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 11.6,
@@ -2157,9 +2126,9 @@
     "fatigue": [],
     "spread": {
      "side": "Dartmouth Big Green",
-     "line": 14.5,
+     "line": 13.5,
      "confidence": 1,
-     "why": "projection Davidson Wildcats +11.6 vs line +14.5"
+     "why": "projection Davidson Wildcats +11.6 vs line +13.5"
     },
     "total": {
      "side": "Over",
@@ -2180,8 +2149,8 @@
    "line": {
     "home_margin": 18.5,
     "spread": -18.5,
-    "total": 143.5,
-    "provider": "DraftKings"
+    "total": 144.5,
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 7.8,
@@ -2273,7 +2242,7 @@
     },
     "total": {
      "side": "Over",
-     "line": 143.5,
+     "line": 144.5,
      "confidence": 1,
      "why": "adjusted total 146.9 (model 146.9)"
     }
@@ -2291,7 +2260,7 @@
     "home_margin": 7.5,
     "spread": -7.5,
     "total": 147.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 14.9,
@@ -2398,13 +2367,13 @@
    "commence": "2026-12-03 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": 3.5,
-    "spread": -3.5,
+    "home_margin": 2.5,
+    "spread": -2.5,
     "total": 159.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 8.2,
+    "margin": 8.1,
     "total": 153.7,
     "home_pts": 80.9,
     "away_pts": 72.8
@@ -2478,18 +2447,18 @@
    },
    "a_card": false,
    "notes": [
-    "Our projection is 4.7 pts better for Ohio Bobcats than the line",
+    "Our projection is 5.6 pts better for Ohio Bobcats than the line",
     "Our total is 5.8 under the line"
    ],
    "call": {
-    "adj_margin": 8.2,
+    "adj_margin": 8.1,
     "adj_total": 153.7,
     "fatigue": [],
     "spread": {
      "side": "Ohio Bobcats",
-     "line": -3.5,
+     "line": -2.5,
      "confidence": 1,
-     "why": "projection Ohio Bobcats +8.2 vs line +3.5"
+     "why": "projection Ohio Bobcats +8.1 vs line +2.5"
     },
     "total": {
      "side": "Under",
@@ -2511,7 +2480,7 @@
     "home_margin": 1.5,
     "spread": -1.5,
     "total": 145.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 4.9,
@@ -2617,13 +2586,13 @@
    "line": {
     "home_margin": 4.5,
     "spread": -4.5,
-    "total": 158.5,
-    "provider": "DraftKings"
+    "total": 156.5,
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 7.6,
+    "margin": 7.7,
     "total": 163.8,
-    "home_pts": 85.7,
+    "home_pts": 85.8,
     "away_pts": 78.1
    },
    "matchup": {
@@ -2695,22 +2664,22 @@
    },
    "a_card": false,
    "notes": [
-    "Our total is 5.3 over the line"
+    "Our total is 7.3 over the line"
    ],
    "call": {
-    "adj_margin": 7.6,
+    "adj_margin": 7.7,
     "adj_total": 163.8,
     "fatigue": [],
     "spread": {
      "side": "Queens University Royals",
      "line": -4.5,
      "confidence": 1,
-     "why": "projection Queens University Royals +7.6 vs line +4.5; against: recent margins favour the other side"
+     "why": "projection Queens University Royals +7.7 vs line +4.5; against: recent margins favour the other side"
     },
     "total": {
      "side": "Over",
-     "line": 158.5,
-     "confidence": 1,
+     "line": 156.5,
+     "confidence": 2,
      "why": "adjusted total 163.8 (model 163.8)"
     }
    }
@@ -2724,16 +2693,16 @@
    "commence": "2026-12-03 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": -2.5,
-    "spread": 2.5,
+    "home_margin": 1.5,
+    "spread": -1.5,
     "total": 158.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": -5.6,
+    "margin": -5.7,
     "total": 155.1,
-    "home_pts": 74.8,
-    "away_pts": 80.3
+    "home_pts": 74.7,
+    "away_pts": 80.4
    },
    "matchup": {
     "pace": 73.0,
@@ -2803,16 +2772,18 @@
     "away_n": 9.0
    },
    "a_card": false,
-   "notes": [],
+   "notes": [
+    "Our projection is 7.2 pts better for Cornell Big Red than the line"
+   ],
    "call": {
-    "adj_margin": -5.6,
+    "adj_margin": -5.7,
     "adj_total": 155.1,
     "fatigue": [],
     "spread": {
      "side": "Cornell Big Red",
-     "line": -2.5,
+     "line": 1.5,
      "confidence": 2,
-     "why": "projection Long Island University Sharks -5.6 vs line -2.5; recent margins favour our side"
+     "why": "projection Long Island University Sharks -5.7 vs line +1.5; recent margins favour our side"
     },
     "total": {
      "side": "Under",
@@ -2831,15 +2802,15 @@
    "commence": "2026-12-03 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": 4.5,
-    "spread": -4.5,
-    "total": 127.5,
-    "provider": "DraftKings"
+    "home_margin": 3.5,
+    "spread": -3.5,
+    "total": 129.5,
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 8.8,
+    "margin": 8.7,
     "total": 128.0,
-    "home_pts": 68.4,
+    "home_pts": 68.3,
     "away_pts": 59.6
    },
    "matchup": {
@@ -2911,21 +2882,21 @@
    },
    "a_card": false,
    "notes": [
-    "Our projection is 4.3 pts better for Manhattan Jaspers than the line"
+    "Our projection is 5.2 pts better for Manhattan Jaspers than the line"
    ],
    "call": {
-    "adj_margin": 8.8,
+    "adj_margin": 8.7,
     "adj_total": 128.0,
     "fatigue": [],
     "spread": {
      "side": "Manhattan Jaspers",
-     "line": -4.5,
+     "line": -3.5,
      "confidence": 1,
-     "why": "projection Manhattan Jaspers +8.8 vs line +4.5"
+     "why": "projection Manhattan Jaspers +8.7 vs line +3.5"
     },
     "total": {
-     "side": "Over",
-     "line": 127.5,
+     "side": "Under",
+     "line": 129.5,
      "confidence": 1,
      "why": "adjusted total 128.0 (model 128.0)"
     }
@@ -2942,8 +2913,8 @@
    "line": {
     "home_margin": -1.5,
     "spread": 1.5,
-    "total": 160.5,
-    "provider": "DraftKings"
+    "total": 157.5,
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 1.5,
@@ -3031,8 +3002,8 @@
      "why": "projection South Carolina State Bulldogs +1.5 vs line -1.5"
     },
     "total": {
-     "side": "Under",
-     "line": 160.5,
+     "side": "Over",
+     "line": 157.5,
      "confidence": 1,
      "why": "adjusted total 158.7 (model 158.7)"
     }
@@ -3047,10 +3018,10 @@
    "commence": "2026-12-03 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": 4.5,
-    "spread": -4.5,
-    "total": 138.5,
-    "provider": "DraftKings"
+    "home_margin": 5.5,
+    "spread": -5.5,
+    "total": 137.5,
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 2.8,
@@ -3133,13 +3104,13 @@
     "fatigue": [],
     "spread": {
      "side": "SIU Edwardsville Cougars",
-     "line": 4.5,
+     "line": 5.5,
      "confidence": 1,
-     "why": "projection Indiana State Sycamores +2.8 vs line +4.5; against: recent margins favour the other side"
+     "why": "projection Indiana State Sycamores +2.8 vs line +5.5; against: recent margins favour the other side"
     },
     "total": {
      "side": "Under",
-     "line": 138.5,
+     "line": 137.5,
      "confidence": 1,
      "why": "adjusted total 135.5 (model 135.5)"
     }
@@ -3154,10 +3125,10 @@
    "commence": "2026-12-03 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": 1.5,
-    "spread": -1.5,
+    "home_margin": 2.5,
+    "spread": -2.5,
     "total": 163.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 5.6,
@@ -3234,8 +3205,7 @@
    },
    "a_card": false,
    "notes": [
-    "Florida International Panthers has 2 more days of rest",
-    "Our projection is 4.1 pts better for Florida International Panthers than the line"
+    "Florida International Panthers has 2 more days of rest"
    ],
    "call": {
     "adj_margin": 5.6,
@@ -3243,9 +3213,9 @@
     "fatigue": [],
     "spread": {
      "side": "Florida International Panthers",
-     "line": -1.5,
+     "line": -2.5,
      "confidence": 2,
-     "why": "projection Florida International Panthers +5.6 vs line +1.5; recent margins favour our side; note: rest edge (not counted)"
+     "why": "projection Florida International Panthers +5.6 vs line +2.5; recent margins favour our side; note: rest edge (not counted)"
     },
     "total": {
      "side": "Under",
@@ -3264,10 +3234,10 @@
    "commence": "2026-12-03 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": -3.5,
-    "spread": 3.5,
-    "total": 146.5,
-    "provider": "DraftKings"
+    "home_margin": -4.5,
+    "spread": 4.5,
+    "total": 145.5,
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": -0.3,
@@ -3344,7 +3314,8 @@
    },
    "a_card": false,
    "notes": [
-    "Our total is 12.2 over the line"
+    "Our projection is 4.2 pts better for Eastern Kentucky Colonels than the line",
+    "Our total is 13.2 over the line"
    ],
    "call": {
     "adj_margin": -0.3,
@@ -3352,13 +3323,13 @@
     "fatigue": [],
     "spread": {
      "side": "Eastern Kentucky Colonels",
-     "line": 3.5,
+     "line": 4.5,
      "confidence": 1,
-     "why": "projection Eastern Kentucky Colonels -0.3 vs line -3.5; against: recent margins favour the other side"
+     "why": "projection Eastern Kentucky Colonels -0.3 vs line -4.5; against: recent margins favour the other side"
     },
     "total": {
      "side": "Over",
-     "line": 146.5,
+     "line": 145.5,
      "confidence": 2,
      "why": "adjusted total 158.7 (model 158.7)"
     }
@@ -3373,15 +3344,15 @@
    "commence": "2026-12-03 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": 4.5,
-    "spread": -4.5,
-    "total": 141.5,
-    "provider": "DraftKings"
+    "home_margin": 3.5,
+    "spread": -3.5,
+    "total": 140.5,
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 5.1,
+    "margin": 5.0,
     "total": 141.1,
-    "home_pts": 73.1,
+    "home_pts": 73.0,
     "away_pts": 68.0
    },
    "matchup": {
@@ -3454,18 +3425,18 @@
    "a_card": false,
    "notes": [],
    "call": {
-    "adj_margin": 5.1,
+    "adj_margin": 5.0,
     "adj_total": 141.1,
     "fatigue": [],
     "spread": {
      "side": "UIC Flames",
-     "line": -4.5,
+     "line": -3.5,
      "confidence": 1,
-     "why": "projection UIC Flames +5.1 vs line +4.5"
+     "why": "projection UIC Flames +5.0 vs line +3.5"
     },
     "total": {
-     "side": "Under",
-     "line": 141.5,
+     "side": "Over",
+     "line": 140.5,
      "confidence": 1,
      "why": "adjusted total 141.1 (model 141.1)"
     }
@@ -3483,12 +3454,12 @@
     "home_margin": -3.5,
     "spread": 3.5,
     "total": 155.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": -3.5,
+    "margin": -3.6,
     "total": 160.8,
-    "home_pts": 78.7,
+    "home_pts": 78.6,
     "away_pts": 82.2
    },
    "matchup": {
@@ -3563,14 +3534,14 @@
     "Our total is 5.3 over the line"
    ],
    "call": {
-    "adj_margin": -3.5,
+    "adj_margin": -3.6,
     "adj_total": 160.8,
     "fatigue": [],
     "spread": {
      "side": "UNC Wilmington Seahawks",
      "line": -3.5,
      "confidence": 2,
-     "why": "projection Marshall Thundering Herd -3.5 vs line -3.5; recent margins favour our side"
+     "why": "projection Marshall Thundering Herd -3.6 vs line -3.5; recent margins favour our side"
     },
     "total": {
      "side": "Over",
@@ -3589,10 +3560,10 @@
    "commence": "2026-12-03 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": 15.5,
-    "spread": -15.5,
-    "total": 152.5,
-    "provider": "DraftKings"
+    "home_margin": 14.5,
+    "spread": -14.5,
+    "total": 155.5,
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 11.8,
@@ -3677,13 +3648,13 @@
     "fatigue": [],
     "spread": {
      "side": "Holy Cross Crusaders",
-     "line": 15.5,
+     "line": 14.5,
      "confidence": 1,
-     "why": "projection Northeastern Huskies +11.8 vs line +15.5; against: less rest"
+     "why": "projection Northeastern Huskies +11.8 vs line +14.5; against: less rest"
     },
     "total": {
-     "side": "Over",
-     "line": 152.5,
+     "side": "Under",
+     "line": 155.5,
      "confidence": 1,
      "why": "adjusted total 153.7 (model 153.7)"
     }
@@ -3698,13 +3669,13 @@
    "commence": "2026-12-03 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": 24.5,
-    "spread": -24.5,
+    "home_margin": 25.5,
+    "spread": -25.5,
     "total": 147.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 25.2,
+    "margin": 25.1,
     "total": 146.9,
     "home_pts": 86.0,
     "away_pts": 60.9
@@ -3779,14 +3750,14 @@
    "a_card": false,
    "notes": [],
    "call": {
-    "adj_margin": 25.2,
+    "adj_margin": 25.1,
     "adj_total": 146.9,
     "fatigue": [],
     "spread": {
-     "side": "Cincinnati Bearcats",
-     "line": -24.5,
-     "confidence": 2,
-     "why": "projection Cincinnati Bearcats +25.2 vs line +24.5; recent margins favour our side"
+     "side": "Monmouth Hawks",
+     "line": 25.5,
+     "confidence": 1,
+     "why": "projection Cincinnati Bearcats +25.1 vs line +25.5; against: recent margins favour the other side; against: big-line underdog"
     },
     "total": {
      "side": "Under",
@@ -3805,16 +3776,16 @@
    "commence": "2026-12-03 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": 23.5,
-    "spread": -23.5,
-    "total": 139.5,
-    "provider": "DraftKings"
+    "home_margin": 22.5,
+    "spread": -22.5,
+    "total": 140.5,
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 13.7,
+    "margin": 13.5,
     "total": 142.8,
     "home_pts": 78.2,
-    "away_pts": 64.6
+    "away_pts": 64.7
    },
    "matchup": {
     "pace": 68.4,
@@ -3885,21 +3856,21 @@
    },
    "a_card": false,
    "notes": [
-    "Our projection is 9.8 pts better for Loyola Maryland Greyhounds than the line"
+    "Our projection is 9.0 pts better for Loyola Maryland Greyhounds than the line"
    ],
    "call": {
-    "adj_margin": 13.7,
+    "adj_margin": 13.5,
     "adj_total": 142.8,
     "fatigue": [],
     "spread": {
      "side": "Loyola Maryland Greyhounds",
-     "line": 23.5,
+     "line": 22.5,
      "confidence": 1,
-     "why": "projection Dayton Flyers +13.7 vs line +23.5; against: recent margins favour the other side; against: big-line underdog"
+     "why": "projection Dayton Flyers +13.5 vs line +22.5; against: recent margins favour the other side; against: big-line underdog"
     },
     "total": {
      "side": "Over",
-     "line": 139.5,
+     "line": 140.5,
      "confidence": 1,
      "why": "adjusted total 142.8 (model 142.8)"
     }
@@ -3914,16 +3885,16 @@
    "commence": "2026-12-03 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": -4.5,
-    "spread": 4.5,
-    "total": 154.5,
-    "provider": "DraftKings"
+    "home_margin": -3.5,
+    "spread": 3.5,
+    "total": 155.5,
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": -0.8,
+    "margin": -0.9,
     "total": 150.6,
-    "home_pts": 74.9,
-    "away_pts": 75.7
+    "home_pts": 74.8,
+    "away_pts": 75.8
    },
    "matchup": {
     "pace": 71.8,
@@ -3995,18 +3966,18 @@
    "a_card": false,
    "notes": [],
    "call": {
-    "adj_margin": -0.8,
+    "adj_margin": -0.9,
     "adj_total": 150.6,
     "fatigue": [],
     "spread": {
      "side": "South Carolina Upstate Spartans",
-     "line": 4.5,
+     "line": 3.5,
      "confidence": 1,
-     "why": "projection South Carolina Upstate Spartans -0.8 vs line -4.5"
+     "why": "projection South Carolina Upstate Spartans -0.9 vs line -3.5"
     },
     "total": {
      "side": "Under",
-     "line": 154.5,
+     "line": 155.5,
      "confidence": 1,
      "why": "adjusted total 150.6 (model 150.6)"
     }
@@ -4021,10 +3992,10 @@
    "commence": "2026-12-03 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": 6.5,
-    "spread": -6.5,
-    "total": 139.5,
-    "provider": "DraftKings"
+    "home_margin": 5.5,
+    "spread": -5.5,
+    "total": 138.5,
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 12.0,
@@ -4099,9 +4070,10 @@
     "home_n": 8.0,
     "away_n": 9.0
    },
-   "a_card": false,
+   "a_card": true,
    "notes": [
-    "Our projection is 5.5 pts better for Delaware Blue Hens than the line"
+    "Our projection is 6.5 pts better for Delaware Blue Hens than the line",
+    "Backtested A rule fires (low/mixed tier, 6+ gap, favourite, line under 15: 56.6% on unseen seasons)"
    ],
    "call": {
     "adj_margin": 12.0,
@@ -4109,13 +4081,13 @@
     "fatigue": [],
     "spread": {
      "side": "Delaware Blue Hens",
-     "line": -6.5,
-     "confidence": 2,
-     "why": "projection Delaware Blue Hens +12.0 vs line +6.5; recent margins favour our side"
+     "line": -5.5,
+     "confidence": 3,
+     "why": "projection Delaware Blue Hens +12.0 vs line +5.5; recent margins favour our side; backtested A rule"
     },
     "total": {
      "side": "Over",
-     "line": 139.5,
+     "line": 138.5,
      "confidence": 1,
      "why": "adjusted total 143.0 (model 143.0)"
     }
@@ -4130,10 +4102,10 @@
    "commence": "2026-12-03 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": -1.5,
-    "spread": 1.5,
-    "total": 130.5,
-    "provider": "DraftKings"
+    "home_margin": 1.5,
+    "spread": -1.5,
+    "total": 132.5,
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": -3.7,
@@ -4210,7 +4182,7 @@
    },
    "a_card": false,
    "notes": [
-    "Our total is 5.4 over the line"
+    "Our projection is 5.2 pts better for Navy Midshipmen than the line"
    ],
    "call": {
     "adj_margin": -3.7,
@@ -4218,13 +4190,13 @@
     "fatigue": [],
     "spread": {
      "side": "Navy Midshipmen",
-     "line": -1.5,
+     "line": 1.5,
      "confidence": 2,
-     "why": "projection NJIT Highlanders -3.7 vs line -1.5; recent margins favour our side"
+     "why": "projection NJIT Highlanders -3.7 vs line +1.5; recent margins favour our side"
     },
     "total": {
      "side": "Over",
-     "line": 130.5,
+     "line": 132.5,
      "confidence": 1,
      "why": "adjusted total 135.9 (model 135.9)"
     }
@@ -4239,10 +4211,10 @@
    "commence": "2026-12-03 00:15:00+00:00",
    "tip_et": "7:15 PM",
    "line": {
-    "home_margin": -6.5,
-    "spread": 6.5,
+    "home_margin": -5.5,
+    "spread": 5.5,
     "total": 152.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": -1.0,
@@ -4319,7 +4291,7 @@
    },
    "a_card": false,
    "notes": [
-    "Our projection is 5.5 pts better for Notre Dame Fighting Irish than the line"
+    "Our projection is 4.5 pts better for Notre Dame Fighting Irish than the line"
    ],
    "call": {
     "adj_margin": -1.0,
@@ -4327,9 +4299,9 @@
     "fatigue": [],
     "spread": {
      "side": "Notre Dame Fighting Irish",
-     "line": 6.5,
+     "line": 5.5,
      "confidence": 1,
-     "why": "projection Notre Dame Fighting Irish -1.0 vs line -6.5; against: recent margins favour the other side"
+     "why": "projection Notre Dame Fighting Irish -1.0 vs line -5.5; against: recent margins favour the other side"
     },
     "total": {
      "side": "Over",
@@ -4350,8 +4322,8 @@
    "line": {
     "home_margin": 13.5,
     "spread": -13.5,
-    "total": 153.5,
-    "provider": "DraftKings"
+    "total": 154.5,
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 16.2,
@@ -4440,7 +4412,7 @@
     },
     "total": {
      "side": "Over",
-     "line": 153.5,
+     "line": 154.5,
      "confidence": 1,
      "why": "adjusted total 155.8 (model 155.8)"
     }
@@ -4457,14 +4429,14 @@
    "line": {
     "home_margin": 5.5,
     "spread": -5.5,
-    "total": 158.5,
-    "provider": "DraftKings"
+    "total": 159.5,
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 6.3,
+    "margin": 6.2,
     "total": 156.1,
-    "home_pts": 81.2,
-    "away_pts": 74.9
+    "home_pts": 81.1,
+    "away_pts": 75.0
    },
    "matchup": {
     "pace": 72.8,
@@ -4538,18 +4510,18 @@
     "UAB Blazers has 2 more days of rest"
    ],
    "call": {
-    "adj_margin": 6.3,
+    "adj_margin": 6.2,
     "adj_total": 156.1,
     "fatigue": [],
     "spread": {
      "side": "UAB Blazers",
      "line": -5.5,
      "confidence": 1,
-     "why": "projection UAB Blazers +6.3 vs line +5.5; note: rest edge (not counted)"
+     "why": "projection UAB Blazers +6.2 vs line +5.5; note: rest edge (not counted)"
     },
     "total": {
      "side": "Under",
-     "line": 158.5,
+     "line": 159.5,
      "confidence": 1,
      "why": "adjusted total 156.1 (model 156.1)"
     }
@@ -4566,13 +4538,13 @@
    "line": {
     "home_margin": -1.5,
     "spread": 1.5,
-    "total": 143.5,
-    "provider": "DraftKings"
+    "total": 142.5,
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 2.4,
+    "margin": 2.3,
     "total": 147.3,
-    "home_pts": 74.9,
+    "home_pts": 74.8,
     "away_pts": 72.5
    },
    "matchup": {
@@ -4647,18 +4619,18 @@
     "Bellarmine Knights has 2 more days of rest"
    ],
    "call": {
-    "adj_margin": 2.4,
+    "adj_margin": 2.3,
     "adj_total": 147.3,
     "fatigue": [],
     "spread": {
      "side": "Morehead State Eagles",
      "line": 1.5,
      "confidence": 1,
-     "why": "projection Morehead State Eagles +2.4 vs line -1.5; against: less rest"
+     "why": "projection Morehead State Eagles +2.3 vs line -1.5; against: less rest"
     },
     "total": {
      "side": "Over",
-     "line": 143.5,
+     "line": 142.5,
      "confidence": 1,
      "why": "adjusted total 147.3 (model 147.3)"
     }
@@ -4676,12 +4648,12 @@
     "home_margin": -18.5,
     "spread": 18.5,
     "total": 140.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": -12.9,
+    "margin": -12.8,
     "total": 145.6,
-    "home_pts": 66.3,
+    "home_pts": 66.4,
     "away_pts": 79.2
    },
    "matchup": {
@@ -4753,18 +4725,18 @@
    },
    "a_card": false,
    "notes": [
-    "Our projection is 5.6 pts better for Eastern Illinois Panthers than the line",
+    "Our projection is 5.7 pts better for Eastern Illinois Panthers than the line",
     "Our total is 5.1 over the line"
    ],
    "call": {
-    "adj_margin": -12.9,
+    "adj_margin": -12.8,
     "adj_total": 145.6,
     "fatigue": [],
     "spread": {
      "side": "Eastern Illinois Panthers",
      "line": 18.5,
      "confidence": 1,
-     "why": "projection Eastern Illinois Panthers -12.9 vs line -18.5; against: recent margins favour the other side"
+     "why": "projection Eastern Illinois Panthers -12.8 vs line -18.5; against: recent margins favour the other side"
     },
     "total": {
      "side": "Over",
@@ -4783,10 +4755,10 @@
    "commence": "2026-12-03 01:00:00+00:00",
    "tip_et": "8:00 PM",
    "line": {
-    "home_margin": 11.5,
-    "spread": -11.5,
+    "home_margin": 9.5,
+    "spread": -9.5,
     "total": 139.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 17.0,
@@ -4861,10 +4833,11 @@
     "home_n": 10.0,
     "away_n": 8.0
    },
-   "a_card": false,
+   "a_card": true,
    "notes": [
     "Louisiana Tech Bulldogs has 2 more days of rest",
-    "Our projection is 5.5 pts better for Texas State Bobcats than the line"
+    "Our projection is 7.5 pts better for Texas State Bobcats than the line",
+    "Backtested A rule fires (low/mixed tier, 6+ gap, favourite, line under 15: 56.6% on unseen seasons)"
    ],
    "call": {
     "adj_margin": 17.0,
@@ -4872,9 +4845,9 @@
     "fatigue": [],
     "spread": {
      "side": "Texas State Bobcats",
-     "line": -11.5,
-     "confidence": 2,
-     "why": "projection Texas State Bobcats +17.0 vs line +11.5; recent margins favour our side; against: less rest"
+     "line": -9.5,
+     "confidence": 3,
+     "why": "projection Texas State Bobcats +17.0 vs line +9.5; recent margins favour our side; backtested A rule; against: less rest"
     },
     "total": {
      "side": "Under",
@@ -4896,13 +4869,13 @@
     "home_margin": 32.5,
     "spread": -32.5,
     "total": 142.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 18.7,
+    "margin": 18.9,
     "total": 153.6,
-    "home_pts": 86.1,
-    "away_pts": 67.5
+    "home_pts": 86.2,
+    "away_pts": 67.3
    },
    "matchup": {
     "pace": 71.2,
@@ -4973,18 +4946,18 @@
    },
    "a_card": false,
    "notes": [
-    "Our projection is 13.8 pts better for Central Arkansas Bears than the line",
+    "Our projection is 13.6 pts better for Central Arkansas Bears than the line",
     "Our total is 11.1 over the line"
    ],
    "call": {
-    "adj_margin": 18.7,
+    "adj_margin": 18.9,
     "adj_total": 153.6,
     "fatigue": [],
     "spread": {
      "side": "Central Arkansas Bears",
      "line": 32.5,
      "confidence": 1,
-     "why": "projection Houston Cougars +18.7 vs line +32.5; against: recent margins favour the other side; against: projection 13.8 pts from the line, model likely missing something; against: big-line underdog"
+     "why": "projection Houston Cougars +18.9 vs line +32.5; against: recent margins favour the other side; against: projection 13.6 pts from the line, model likely missing something; against: big-line underdog"
     },
     "total": {
      "side": "Over",
@@ -5003,16 +4976,16 @@
    "commence": "2026-12-03 01:00:00+00:00",
    "tip_et": "8:00 PM",
    "line": {
-    "home_margin": 41.5,
-    "spread": -41.5,
-    "total": 163.5,
-    "provider": "DraftKings"
+    "home_margin": 43.5,
+    "spread": -43.5,
+    "total": 160.5,
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 40.8,
+    "margin": 40.9,
     "total": 160.0,
-    "home_pts": 100.4,
-    "away_pts": 59.6
+    "home_pts": 100.5,
+    "away_pts": 59.5
    },
    "matchup": {
     "pace": 76.9,
@@ -5086,18 +5059,18 @@
     "Arkansas-Pine Bluff Golden Lions has 2 more days of rest"
    ],
    "call": {
-    "adj_margin": 40.8,
+    "adj_margin": 40.9,
     "adj_total": 160.0,
     "fatigue": [],
     "spread": {
      "side": "Arkansas-Pine Bluff Golden Lions",
-     "line": 41.5,
+     "line": 43.5,
      "confidence": 1,
-     "why": "projection Saint Louis Billikens +40.8 vs line +41.5; against: recent margins favour the other side; against: big-line underdog; note: rest edge (not counted)"
+     "why": "projection Saint Louis Billikens +40.9 vs line +43.5; against: recent margins favour the other side; against: big-line underdog; note: rest edge (not counted)"
     },
     "total": {
      "side": "Under",
-     "line": 163.5,
+     "line": 160.5,
      "confidence": 1,
      "why": "adjusted total 160.0 (model 160.0)"
     }
@@ -5114,14 +5087,14 @@
    "line": {
     "home_margin": 1.5,
     "spread": -1.5,
-    "total": 131.5,
-    "provider": "DraftKings"
+    "total": 129.5,
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": -4.0,
+    "margin": -4.1,
     "total": 131.1,
     "home_pts": 63.5,
-    "away_pts": 67.5
+    "away_pts": 67.6
    },
    "matchup": {
     "pace": 67.0,
@@ -5193,21 +5166,21 @@
    "a_card": false,
    "notes": [
     "Louisiana Ragin' Cajuns has 2 more days of rest",
-    "Our projection is 5.5 pts better for Houston Christian Huskies than the line"
+    "Our projection is 5.6 pts better for Houston Christian Huskies than the line"
    ],
    "call": {
-    "adj_margin": -4.0,
+    "adj_margin": -4.1,
     "adj_total": 131.1,
     "fatigue": [],
     "spread": {
      "side": "Houston Christian Huskies",
      "line": 1.5,
      "confidence": 2,
-     "why": "projection Louisiana Ragin' Cajuns -4.0 vs line +1.5; recent margins favour our side; against: less rest"
+     "why": "projection Louisiana Ragin' Cajuns -4.1 vs line +1.5; recent margins favour our side; against: less rest"
     },
     "total": {
-     "side": "Under",
-     "line": 131.5,
+     "side": "Over",
+     "line": 129.5,
      "confidence": 1,
      "why": "adjusted total 131.1 (model 131.1)"
     }
@@ -5222,10 +5195,10 @@
    "commence": "2026-12-03 01:00:00+00:00",
    "tip_et": "8:00 PM",
    "line": {
-    "home_margin": 6.5,
-    "spread": -6.5,
-    "total": 157.5,
-    "provider": "DraftKings"
+    "home_margin": 7.5,
+    "spread": -7.5,
+    "total": 158.5,
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 7.2,
@@ -5301,22 +5274,20 @@
     "away_n": 9.0
    },
    "a_card": false,
-   "notes": [
-    "Our total is 5.1 over the line"
-   ],
+   "notes": [],
    "call": {
     "adj_margin": 7.2,
     "adj_total": 162.6,
     "fatigue": [],
     "spread": {
-     "side": "Lipscomb Bisons",
-     "line": -6.5,
+     "side": "UNC Asheville Bulldogs",
+     "line": 7.5,
      "confidence": 1,
-     "why": "projection Lipscomb Bisons +7.2 vs line +6.5"
+     "why": "projection Lipscomb Bisons +7.2 vs line +7.5"
     },
     "total": {
      "side": "Over",
-     "line": 157.5,
+     "line": 158.5,
      "confidence": 1,
      "why": "adjusted total 162.6 (model 162.6)"
     }
@@ -5331,16 +5302,16 @@
    "commence": "2026-12-03 01:00:00+00:00",
    "tip_et": "8:00 PM",
    "line": {
-    "home_margin": 26.5,
-    "spread": -26.5,
+    "home_margin": 27.5,
+    "spread": -27.5,
     "total": 150.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 22.2,
+    "margin": 22.1,
     "total": 148.7,
     "home_pts": 85.4,
-    "away_pts": 63.2
+    "away_pts": 63.3
    },
    "matchup": {
     "pace": 71.2,
@@ -5411,17 +5382,17 @@
    },
    "a_card": false,
    "notes": [
-    "Our projection is 4.3 pts better for Chicago State Cougars than the line"
+    "Our projection is 5.4 pts better for Chicago State Cougars than the line"
    ],
    "call": {
-    "adj_margin": 22.2,
+    "adj_margin": 22.1,
     "adj_total": 148.7,
     "fatigue": [],
     "spread": {
      "side": "Chicago State Cougars",
-     "line": 26.5,
+     "line": 27.5,
      "confidence": 1,
-     "why": "projection Murray State Racers +22.2 vs line +26.5; against: recent margins favour the other side; against: big-line underdog"
+     "why": "projection Murray State Racers +22.1 vs line +27.5; against: recent margins favour the other side; against: big-line underdog"
     },
     "total": {
      "side": "Under",
@@ -5442,11 +5413,11 @@
    "line": {
     "home_margin": 5.5,
     "spread": -5.5,
-    "total": 164.5,
-    "provider": "DraftKings"
+    "total": 163.5,
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 4.2,
+    "margin": 4.1,
     "total": 160.5,
     "home_pts": 82.3,
     "away_pts": 78.2
@@ -5521,18 +5492,18 @@
    "a_card": false,
    "notes": [],
    "call": {
-    "adj_margin": 4.2,
+    "adj_margin": 4.1,
     "adj_total": 160.5,
     "fatigue": [],
     "spread": {
      "side": "Grand Canyon Lopes",
      "line": 5.5,
      "confidence": 1,
-     "why": "projection Oklahoma State Cowboys +4.2 vs line +5.5"
+     "why": "projection Oklahoma State Cowboys +4.1 vs line +5.5"
     },
     "total": {
      "side": "Under",
-     "line": 164.5,
+     "line": 163.5,
      "confidence": 1,
      "why": "adjusted total 160.5 (model 160.5)"
     }
@@ -5549,8 +5520,8 @@
    "line": {
     "home_margin": 4.5,
     "spread": -4.5,
-    "total": 154.5,
-    "provider": "DraftKings"
+    "total": 155.5,
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 2.8,
@@ -5639,7 +5610,7 @@
     },
     "total": {
      "side": "Over",
-     "line": 154.5,
+     "line": 155.5,
      "confidence": 1,
      "why": "adjusted total 156.3 (model 156.3)"
     }
@@ -5657,7 +5628,7 @@
     "home_margin": 7.5,
     "spread": -7.5,
     "total": 151.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 11.7,
@@ -5764,15 +5735,15 @@
    "commence": "2026-12-03 01:30:00+00:00",
    "tip_et": "8:30 PM",
    "line": {
-    "home_margin": 2.5,
-    "spread": -2.5,
-    "total": 151.5,
-    "provider": "DraftKings"
+    "home_margin": 1.5,
+    "spread": -1.5,
+    "total": 150.5,
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 5.4,
+    "margin": 5.3,
     "total": 153.3,
-    "home_pts": 79.4,
+    "home_pts": 79.3,
     "away_pts": 74.0
    },
    "matchup": {
@@ -5845,18 +5816,18 @@
    "a_card": false,
    "notes": [],
    "call": {
-    "adj_margin": 5.4,
+    "adj_margin": 5.3,
     "adj_total": 153.3,
     "fatigue": [],
     "spread": {
      "side": "Southern Miss Golden Eagles",
-     "line": -2.5,
+     "line": -1.5,
      "confidence": 1,
-     "why": "projection Southern Miss Golden Eagles +5.4 vs line +2.5"
+     "why": "projection Southern Miss Golden Eagles +5.3 vs line +1.5"
     },
     "total": {
      "side": "Over",
-     "line": 151.5,
+     "line": 150.5,
      "confidence": 1,
      "why": "adjusted total 153.3 (model 153.3)"
     }
@@ -5873,8 +5844,8 @@
    "line": {
     "home_margin": 13.5,
     "spread": -13.5,
-    "total": 148.5,
-    "provider": "DraftKings"
+    "total": 147.5,
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 12.7,
@@ -5963,7 +5934,7 @@
     },
     "total": {
      "side": "Under",
-     "line": 148.5,
+     "line": 147.5,
      "confidence": 1,
      "why": "adjusted total 147.3 (model 147.3)"
     }
@@ -5981,7 +5952,7 @@
     "home_margin": 1.5,
     "spread": -1.5,
     "total": 141.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": -1.2,
@@ -6088,7 +6059,7 @@
     "home_margin": 13.5,
     "spread": -13.5,
     "total": 160.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 11.5,
@@ -6195,7 +6166,7 @@
     "home_margin": 11.5,
     "spread": -11.5,
     "total": 156.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
     "margin": 9.9,
@@ -6301,13 +6272,13 @@
    "commence": "2026-12-03 02:15:00+00:00",
    "tip_et": "9:15 PM",
    "line": {
-    "home_margin": 6.5,
-    "spread": -6.5,
-    "total": 169.5,
-    "provider": "DraftKings"
+    "home_margin": 5.5,
+    "spread": -5.5,
+    "total": 168.5,
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 8.1,
+    "margin": 7.9,
     "total": 170.4,
     "home_pts": 89.2,
     "away_pts": 81.2
@@ -6382,18 +6353,18 @@
    "a_card": false,
    "notes": [],
    "call": {
-    "adj_margin": 8.1,
+    "adj_margin": 7.9,
     "adj_total": 170.4,
     "fatigue": [],
     "spread": {
      "side": "Miami Hurricanes",
-     "line": -6.5,
+     "line": -5.5,
      "confidence": 2,
-     "why": "projection Miami Hurricanes +8.1 vs line +6.5; recent margins favour our side"
+     "why": "projection Miami Hurricanes +7.9 vs line +5.5; recent margins favour our side"
     },
     "total": {
      "side": "Over",
-     "line": 169.5,
+     "line": 168.5,
      "confidence": 1,
      "why": "adjusted total 170.4 (model 170.4)"
     }
@@ -6411,12 +6382,12 @@
     "home_margin": 11.5,
     "spread": -11.5,
     "total": 140.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 8.1,
+    "margin": 8.2,
     "total": 141.2,
-    "home_pts": 74.6,
+    "home_pts": 74.7,
     "away_pts": 66.5
    },
    "matchup": {
@@ -6489,14 +6460,14 @@
    "a_card": false,
    "notes": [],
    "call": {
-    "adj_margin": 8.1,
+    "adj_margin": 8.2,
     "adj_total": 141.2,
     "fatigue": [],
     "spread": {
      "side": "Pacific Tigers",
      "line": 11.5,
      "confidence": 1,
-     "why": "projection Nevada Wolf Pack +8.1 vs line +11.5"
+     "why": "projection Nevada Wolf Pack +8.2 vs line +11.5"
     },
     "total": {
      "side": "Over",
@@ -6517,14 +6488,14 @@
    "line": {
     "home_margin": 1.5,
     "spread": -1.5,
-    "total": 150.5,
-    "provider": "DraftKings"
+    "total": 152.5,
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 0.6,
+    "margin": 0.5,
     "total": 155.1,
     "home_pts": 77.8,
-    "away_pts": 77.2
+    "away_pts": 77.3
    },
    "matchup": {
     "pace": 73.2,
@@ -6596,18 +6567,18 @@
    "a_card": false,
    "notes": [],
    "call": {
-    "adj_margin": 0.6,
+    "adj_margin": 0.5,
     "adj_total": 155.1,
     "fatigue": [],
     "spread": {
      "side": "UNLV Rebels",
      "line": 1.5,
      "confidence": 1,
-     "why": "projection San Francisco Dons +0.6 vs line +1.5"
+     "why": "projection San Francisco Dons +0.5 vs line +1.5"
     },
     "total": {
      "side": "Over",
-     "line": 150.5,
+     "line": 152.5,
      "confidence": 1,
      "why": "adjusted total 155.1 (model 155.1)"
     }
@@ -6625,13 +6596,13 @@
     "home_margin": 12.5,
     "spread": -12.5,
     "total": 160.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 10.8,
+    "margin": 10.7,
     "total": 162.6,
-    "home_pts": 86.7,
-    "away_pts": 75.9
+    "home_pts": 86.6,
+    "away_pts": 76.0
    },
    "matchup": {
     "pace": 74.1,
@@ -6703,14 +6674,14 @@
    "a_card": false,
    "notes": [],
    "call": {
-    "adj_margin": 10.8,
+    "adj_margin": 10.7,
     "adj_total": 162.6,
     "fatigue": [],
     "spread": {
      "side": "Fresno State Bulldogs",
      "line": 12.5,
      "confidence": 1,
-     "why": "projection Santa Clara Broncos +10.8 vs line +12.5; against: recent margins favour the other side"
+     "why": "projection Santa Clara Broncos +10.7 vs line +12.5; against: recent margins favour the other side"
     },
     "total": {
      "side": "Over",
@@ -6731,11 +6702,11 @@
    "line": {
     "home_margin": 14.5,
     "spread": -14.5,
-    "total": 152.5,
-    "provider": "DraftKings"
+    "total": 151.5,
+    "provider": "Draft Kings"
    },
    "projection": {
-    "margin": 12.4,
+    "margin": 12.5,
     "total": 151.1,
     "home_pts": 81.8,
     "away_pts": 69.3
@@ -6812,18 +6783,18 @@
     "USC Trojans has 2 more days of rest"
    ],
    "call": {
-    "adj_margin": 12.4,
+    "adj_margin": 12.5,
     "adj_total": 151.1,
     "fatigue": [],
     "spread": {
      "side": "Washington Huskies",
      "line": 14.5,
      "confidence": 1,
-     "why": "projection USC Trojans +12.4 vs line +14.5; against: recent margins favour the other side; against: less rest"
+     "why": "projection USC Trojans +12.5 vs line +14.5; against: recent margins favour the other side; against: less rest"
     },
     "total": {
      "side": "Under",
-     "line": 152.5,
+     "line": 151.5,
      "confidence": 1,
      "why": "adjusted total 151.1 (model 151.1)"
     }
