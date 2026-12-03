@@ -10,9 +10,9 @@
    "commence": "2026-12-03 23:00:00+00:00",
    "tip_et": "6:00 PM",
    "line": {
-    "home_margin": 36.5,
-    "spread": -36.5,
-    "total": 142.5,
+    "home_margin": 37.5,
+    "spread": -37.5,
+    "total": 143.5,
     "provider": "DraftKings"
    },
    "projection": {
@@ -90,7 +90,7 @@
    },
    "a_card": false,
    "notes": [
-    "Our projection is 10.9 pts better for Western Illinois Leathernecks than the line"
+    "Our projection is 11.9 pts better for Western Illinois Leathernecks than the line"
    ],
    "call": {
     "adj_margin": 25.6,
@@ -98,13 +98,13 @@
     "fatigue": [],
     "spread": {
      "side": "Western Illinois Leathernecks",
-     "line": 36.5,
+     "line": 37.5,
      "confidence": 1,
-     "why": "projection Indiana Hoosiers +25.6 vs line +36.5; against: recent margins favour the other side; against: projection 10.9 pts from the line, model likely missing something; against: big-line underdog"
+     "why": "projection Indiana Hoosiers +25.6 vs line +37.5; against: recent margins favour the other side; against: projection 11.9 pts from the line, model likely missing something; against: big-line underdog"
     },
     "total": {
-     "side": "Over",
-     "line": 142.5,
+     "side": "Under",
+     "line": 143.5,
      "confidence": 1,
      "why": "adjusted total 142.7 (model 142.7)"
     }
@@ -119,9 +119,9 @@
    "commence": "2026-12-03 23:00:00+00:00",
    "tip_et": "6:00 PM",
    "line": {
-    "home_margin": -1.5,
-    "spread": 1.5,
-    "total": 136.5,
+    "home_margin": -2.5,
+    "spread": 2.5,
+    "total": 137.5,
     "provider": "DraftKings"
    },
    "projection": {
@@ -198,20 +198,22 @@
     "away_n": 9.0
    },
    "a_card": false,
-   "notes": [],
+   "notes": [
+    "Our projection is 4.3 pts better for Vermont Catamounts than the line"
+   ],
    "call": {
     "adj_margin": 1.8,
     "adj_total": 139.6,
     "fatigue": [],
     "spread": {
      "side": "Vermont Catamounts",
-     "line": 1.5,
+     "line": 2.5,
      "confidence": 1,
-     "why": "projection Vermont Catamounts +1.8 vs line -1.5"
+     "why": "projection Vermont Catamounts +1.8 vs line -2.5"
     },
     "total": {
      "side": "Over",
-     "line": 136.5,
+     "line": 137.5,
      "confidence": 1,
      "why": "adjusted total 139.6 (model 139.6)"
     }
@@ -428,9 +430,9 @@
    "commence": "2026-12-04 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": 1.5,
-    "spread": -1.5,
-    "total": 146.5,
+    "home_margin": 2.5,
+    "spread": -2.5,
+    "total": 147.5,
     "provider": "DraftKings"
    },
    "projection": {
@@ -513,14 +515,14 @@
     "adj_total": 143.1,
     "fatigue": [],
     "spread": {
-     "side": "Le Moyne Dolphins",
-     "line": -1.5,
+     "side": "Binghamton Bearcats",
+     "line": 2.5,
      "confidence": 1,
-     "why": "projection Le Moyne Dolphins +2.3 vs line +1.5"
+     "why": "projection Le Moyne Dolphins +2.3 vs line +2.5"
     },
     "total": {
      "side": "Under",
-     "line": 146.5,
+     "line": 147.5,
      "confidence": 1,
      "why": "adjusted total 143.1 (model 143.1)"
     }
@@ -861,7 +863,7 @@
    "line": {
     "home_margin": 4.5,
     "spread": -4.5,
-    "total": 141.5,
+    "total": 142.5,
     "provider": "DraftKings"
    },
    "projection": {
@@ -952,8 +954,8 @@
      "why": "projection North Dakota State Bison +5.6 vs line +4.5; against: recent margins favour the other side; note: rest edge (not counted)"
     },
     "total": {
-     "side": "Over",
-     "line": 141.5,
+     "side": "Under",
+     "line": 142.5,
      "confidence": 1,
      "why": "adjusted total 142.1 (model 142.1)"
     }
@@ -1401,7 +1403,7 @@
    "line": {
     "home_margin": 9.5,
     "spread": -9.5,
-    "total": 145.5,
+    "total": 144.5,
     "provider": "DraftKings"
    },
    "projection": {
@@ -1480,7 +1482,7 @@
    "a_card": false,
    "notes": [
     "Our projection is 4.3 pts better for Howard Bison than the line",
-    "Our total is 7.2 over the line"
+    "Our total is 8.2 over the line"
    ],
    "call": {
     "adj_margin": 13.8,
@@ -1494,7 +1496,7 @@
     },
     "total": {
      "side": "Over",
-     "line": 145.5,
+     "line": 144.5,
      "confidence": 2,
      "why": "adjusted total 152.7 (model 152.7)"
     }
@@ -1838,7 +1840,7 @@
    "line": {
     "home_margin": 5.5,
     "spread": -5.5,
-    "total": 158.5,
+    "total": 157.5,
     "provider": "DraftKings"
    },
    "projection": {
@@ -1928,7 +1930,7 @@
     },
     "total": {
      "side": "Over",
-     "line": 158.5,
+     "line": 157.5,
      "confidence": 1,
      "why": "adjusted total 161.5 (model 161.5)"
     }
