@@ -120,9 +120,9 @@
    "commence": "2026-12-04 23:00:00+00:00",
    "tip_et": "6:00 PM",
    "line": {
-    "home_margin": 7.5,
-    "spread": -7.5,
-    "total": 154.5,
+    "home_margin": 8.5,
+    "spread": -8.5,
+    "total": 153.5,
     "provider": "DraftKings"
    },
    "projection": {
@@ -202,7 +202,8 @@
    "notes": [
     "Tennessee State Tigers has 4 more days of rest",
     "Grambling Tigers played yesterday",
-    "Our total is 7.7 over the line"
+    "Our projection is 4.7 pts better for Grambling Tigers than the line",
+    "Our total is 8.7 over the line"
    ],
    "call": {
     "adj_margin": 5.3,
@@ -212,13 +213,13 @@
     ],
     "spread": {
      "side": "Grambling Tigers",
-     "line": 7.5,
+     "line": 8.5,
      "confidence": 1,
-     "why": "projection Tennessee State Tigers +5.3 vs line +7.5; against: less rest; caution: Grambling Tigers played yesterday"
+     "why": "projection Tennessee State Tigers +5.3 vs line +8.5; against: less rest; caution: Grambling Tigers played yesterday"
     },
     "total": {
      "side": "Over",
-     "line": 154.5,
+     "line": 153.5,
      "confidence": 1,
      "why": "adjusted total 160.7 (model 162.2); caution: Grambling Tigers played yesterday"
     }
@@ -233,8 +234,8 @@
    "commence": "2026-12-04 23:00:00+00:00",
    "tip_et": "6:00 PM",
    "line": {
-    "home_margin": 1.5,
-    "spread": -1.5,
+    "home_margin": 2.5,
+    "spread": -2.5,
     "total": 136.5,
     "provider": "DraftKings"
    },
@@ -319,9 +320,9 @@
     "fatigue": [],
     "spread": {
      "side": "Bryant Bulldogs",
-     "line": -1.5,
+     "line": -2.5,
      "confidence": 1,
-     "why": "projection Bryant Bulldogs +4.9 vs line +1.5"
+     "why": "projection Bryant Bulldogs +4.9 vs line +2.5"
     },
     "total": {
      "side": "Over",
@@ -340,9 +341,9 @@
    "commence": "2026-12-04 23:30:00+00:00",
    "tip_et": "6:30 PM",
    "line": {
-    "home_margin": 1.5,
-    "spread": -1.5,
-    "total": 144.5,
+    "home_margin": 2.5,
+    "spread": -2.5,
+    "total": 145.5,
     "provider": "DraftKings"
    },
    "projection": {
@@ -419,22 +420,20 @@
     "away_n": 7.0
    },
    "a_card": false,
-   "notes": [
-    "Our projection is 4.0 pts better for Niagara Purple Eagles than the line"
-   ],
+   "notes": [],
    "call": {
     "adj_margin": 5.5,
     "adj_total": 148.2,
     "fatigue": [],
     "spread": {
      "side": "Niagara Purple Eagles",
-     "line": -1.5,
+     "line": -2.5,
      "confidence": 1,
-     "why": "projection Niagara Purple Eagles +5.5 vs line +1.5"
+     "why": "projection Niagara Purple Eagles +5.5 vs line +2.5"
     },
     "total": {
      "side": "Over",
-     "line": 144.5,
+     "line": 145.5,
      "confidence": 1,
      "why": "adjusted total 148.2 (model 148.2)"
     }
@@ -669,7 +668,7 @@
    "line": {
     "home_margin": 3.5,
     "spread": -3.5,
-    "total": 133.5,
+    "total": 135.5,
     "provider": "DraftKings"
    },
    "projection": {
@@ -758,8 +757,8 @@
      "why": "projection Iona Gaels +3.2 vs line +3.5"
     },
     "total": {
-     "side": "Over",
-     "line": 133.5,
+     "side": "Under",
+     "line": 135.5,
      "confidence": 1,
      "why": "adjusted total 135.4 (model 135.4)"
     }
@@ -881,9 +880,9 @@
    "commence": "2026-12-05 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": 26.5,
-    "spread": -26.5,
-    "total": 138.5,
+    "home_margin": 25.5,
+    "spread": -25.5,
+    "total": 136.5,
     "provider": "DraftKings"
    },
    "projection": {
@@ -967,13 +966,13 @@
     "fatigue": [],
     "spread": {
      "side": "High Point Panthers",
-     "line": -26.5,
+     "line": -25.5,
      "confidence": 2,
-     "why": "projection High Point Panthers +27.9 vs line +26.5; recent margins favour our side"
+     "why": "projection High Point Panthers +27.9 vs line +25.5; recent margins favour our side"
     },
     "total": {
      "side": "Over",
-     "line": 138.5,
+     "line": 136.5,
      "confidence": 1,
      "why": "adjusted total 139.5 (model 139.5)"
     }
@@ -988,8 +987,8 @@
    "commence": "2026-12-05 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": 31.5,
-    "spread": -31.5,
+    "home_margin": 32.5,
+    "spread": -32.5,
     "total": 141.5,
     "provider": "DraftKings"
    },
@@ -1068,7 +1067,7 @@
    },
    "a_card": false,
    "notes": [
-    "Our projection is 14.8 pts better for Harvard Crimson than the line"
+    "Our projection is 15.8 pts better for Harvard Crimson than the line"
    ],
    "call": {
     "adj_margin": 16.7,
@@ -1076,9 +1075,9 @@
     "fatigue": [],
     "spread": {
      "side": "Harvard Crimson",
-     "line": 31.5,
+     "line": 32.5,
      "confidence": 1,
-     "why": "projection Duke Blue Devils +16.7 vs line +31.5; against: recent margins favour the other side; against: projection 14.8 pts from the line, model likely missing something; against: big-line underdog"
+     "why": "projection Duke Blue Devils +16.7 vs line +32.5; against: recent margins favour the other side; against: projection 15.8 pts from the line, model likely missing something; against: big-line underdog"
     },
     "total": {
      "side": "Under",
@@ -1097,8 +1096,8 @@
    "commence": "2026-12-05 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": 4.5,
-    "spread": -4.5,
+    "home_margin": 3.5,
+    "spread": -3.5,
     "total": 151.5,
     "provider": "DraftKings"
    },
@@ -1176,16 +1175,18 @@
     "away_n": 8.0
    },
    "a_card": false,
-   "notes": [],
+   "notes": [
+    "Our projection is 4.6 pts better for Siena Saints than the line"
+   ],
    "call": {
     "adj_margin": 8.1,
     "adj_total": 151.4,
     "fatigue": [],
     "spread": {
      "side": "Siena Saints",
-     "line": -4.5,
+     "line": -3.5,
      "confidence": 1,
-     "why": "projection Siena Saints +8.1 vs line +4.5"
+     "why": "projection Siena Saints +8.1 vs line +3.5"
     },
     "total": {
      "side": "Under",
@@ -1423,8 +1424,8 @@
    "commence": "2026-12-05 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "home_margin": 8.5,
-    "spread": -8.5,
+    "home_margin": 7.5,
+    "spread": -7.5,
     "total": 143.5,
     "provider": "DraftKings"
    },
@@ -1503,7 +1504,8 @@
    },
    "a_card": false,
    "notes": [
-    "Fairfield Stags has 3 more days of rest"
+    "Fairfield Stags has 3 more days of rest",
+    "Our projection is 4.8 pts better for Fairfield Stags than the line"
    ],
    "call": {
     "adj_margin": 12.3,
@@ -1511,9 +1513,9 @@
     "fatigue": [],
     "spread": {
      "side": "Fairfield Stags",
-     "line": -8.5,
+     "line": -7.5,
      "confidence": 2,
-     "why": "projection Fairfield Stags +12.3 vs line +8.5; recent margins favour our side; note: rest edge (not counted)"
+     "why": "projection Fairfield Stags +12.3 vs line +7.5; recent margins favour our side; note: rest edge (not counted)"
     },
     "total": {
      "side": "Under",
@@ -1534,7 +1536,7 @@
    "line": {
     "home_margin": -1.5,
     "spread": 1.5,
-    "total": 155.5,
+    "total": 157.5,
     "provider": "DraftKings"
    },
    "projection": {
@@ -1626,7 +1628,7 @@
     },
     "total": {
      "side": "Over",
-     "line": 155.5,
+     "line": 157.5,
      "confidence": 1,
      "why": "adjusted total 160.4 (model 160.4)"
     }
@@ -1752,7 +1754,7 @@
    "line": {
     "home_margin": 7.5,
     "spread": -7.5,
-    "total": 135.5,
+    "total": 136.5,
     "provider": "DraftKings"
    },
    "projection": {
@@ -1842,7 +1844,7 @@
     },
     "total": {
      "side": "Over",
-     "line": 135.5,
+     "line": 136.5,
      "confidence": 1,
      "why": "adjusted total 136.9 (model 136.9)"
     }
@@ -1857,8 +1859,8 @@
    "commence": "2026-12-05 03:00:00+00:00",
    "tip_et": "10:00 PM",
    "line": {
-    "home_margin": 3.5,
-    "spread": -3.5,
+    "home_margin": 2.5,
+    "spread": -2.5,
     "total": 144.5,
     "provider": "DraftKings"
    },
@@ -1945,9 +1947,9 @@
     "fatigue": [],
     "spread": {
      "side": "Loyola Marymount Lions",
-     "line": -3.5,
+     "line": -2.5,
      "confidence": 1,
-     "why": "projection Loyola Marymount Lions +6.4 vs line +3.5; note: rest edge (not counted)"
+     "why": "projection Loyola Marymount Lions +6.4 vs line +2.5; note: rest edge (not counted)"
     },
     "total": {
      "side": "Over",
