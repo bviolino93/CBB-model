@@ -1,0 +1,1961 @@
+{
+ "date": "2026-12-04",
+ "games": [
+  {
+   "game_id": "401924706",
+   "home": "New Haven Chargers",
+   "away": "Columbia Lions",
+   "neutral": false,
+   "tier": "low",
+   "commence": "2026-12-04 23:00:00+00:00",
+   "tip_et": "6:00 PM",
+   "line": {
+    "home_margin": -8.5,
+    "spread": 8.5,
+    "total": 129.5,
+    "provider": "DraftKings"
+   },
+   "projection": {
+    "margin": -3.4,
+    "total": 137.4,
+    "home_pts": 67.0,
+    "away_pts": 70.4
+   },
+   "matchup": {
+    "pace": 67.7,
+    "home_ortg": 99.2,
+    "away_ortg": 97.8,
+    "apm_diff": 0.3,
+    "box_diff": -9.3,
+    "same_diff": 0.0,
+    "new_diff": 0.0,
+    "four_factors": {
+     "efg": 0.003,
+     "tov": -0.01,
+     "orb": -0.056,
+     "ftr": 0.024,
+     "3p": 0.047
+    }
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "this_season": 9,
+     "margin": 2.1,
+     "pf": 65.4,
+     "pa": 63.3,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "W +46",
+      "W +3",
+      "W +3",
+      "W +35",
+      "L -4"
+     ]
+    },
+    "away": {
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "this_season": 9,
+     "margin": 9.0,
+     "pf": 78.0,
+     "pa": 69.0,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "W +22",
+      "W +9",
+      "W +21",
+      "L -4",
+      "L -35"
+     ]
+    }
+   },
+   "schedule": {
+    "home_rest": 3.0,
+    "away_rest": 3.0,
+    "rest_diff": 0.0,
+    "home_n": 9.0,
+    "away_n": 9.0
+   },
+   "a_card": false,
+   "notes": [
+    "Our projection is 5.1 pts better for New Haven Chargers than the line",
+    "Our total is 7.9 over the line"
+   ],
+   "call": {
+    "adj_margin": -3.4,
+    "adj_total": 137.4,
+    "fatigue": [],
+    "spread": {
+     "side": "New Haven Chargers",
+     "line": 8.5,
+     "confidence": 1,
+     "why": "projection New Haven Chargers -3.4 vs line -8.5; against: recent margins favour the other side"
+    },
+    "total": {
+     "side": "Over",
+     "line": 129.5,
+     "confidence": 2,
+     "why": "adjusted total 137.4 (model 137.4)"
+    }
+   }
+  },
+  {
+   "game_id": "401911708",
+   "home": "Tennessee State Tigers",
+   "away": "Grambling Tigers",
+   "neutral": true,
+   "tier": "low",
+   "commence": "2026-12-04 23:00:00+00:00",
+   "tip_et": "6:00 PM",
+   "line": {
+    "home_margin": 7.5,
+    "spread": -7.5,
+    "total": 154.5,
+    "provider": "DraftKings"
+   },
+   "projection": {
+    "margin": 3.8,
+    "total": 162.2,
+    "home_pts": 83.0,
+    "away_pts": 79.2
+   },
+   "matchup": {
+    "pace": 78.1,
+    "home_ortg": 99.8,
+    "away_ortg": 100.8,
+    "apm_diff": 0.9,
+    "box_diff": 5.2,
+    "same_diff": 0.0,
+    "new_diff": 0.0,
+    "four_factors": {
+     "efg": -0.014,
+     "tov": 0.032,
+     "orb": 0.048,
+     "ftr": 0.019,
+     "3p": -0.075
+    }
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "this_season": 6,
+     "margin": 7.0,
+     "pf": 83.6,
+     "pa": 76.6,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "W +66",
+      "W +50",
+      "L -5",
+      "L -27",
+      "L -14"
+     ]
+    },
+    "away": {
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "this_season": 8,
+     "margin": 4.4,
+     "pf": 80.0,
+     "pa": 75.6,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "L -3",
+      "W +81",
+      "W +1",
+      "W +11",
+      "L -10"
+     ]
+    }
+   },
+   "schedule": {
+    "home_rest": 5.0,
+    "away_rest": 1.0,
+    "rest_diff": 4.0,
+    "home_n": 6.0,
+    "away_n": 8.0
+   },
+   "a_card": false,
+   "notes": [
+    "Tennessee State Tigers has 4 more days of rest",
+    "Grambling Tigers played yesterday",
+    "Our total is 7.7 over the line"
+   ],
+   "call": {
+    "adj_margin": 5.3,
+    "adj_total": 160.7,
+    "fatigue": [
+     "Grambling Tigers played yesterday"
+    ],
+    "spread": {
+     "side": "Grambling Tigers",
+     "line": 7.5,
+     "confidence": 1,
+     "why": "projection Tennessee State Tigers +5.3 vs line +7.5; against: less rest; caution: Grambling Tigers played yesterday"
+    },
+    "total": {
+     "side": "Over",
+     "line": 154.5,
+     "confidence": 1,
+     "why": "adjusted total 160.7 (model 162.2); caution: Grambling Tigers played yesterday"
+    }
+   }
+  },
+  {
+   "game_id": "401911314",
+   "home": "Bryant Bulldogs",
+   "away": "Brown Bears",
+   "neutral": false,
+   "tier": "low",
+   "commence": "2026-12-04 23:00:00+00:00",
+   "tip_et": "6:00 PM",
+   "line": {
+    "home_margin": 1.5,
+    "spread": -1.5,
+    "total": 136.5,
+    "provider": "DraftKings"
+   },
+   "projection": {
+    "margin": 4.9,
+    "total": 137.2,
+    "home_pts": 71.0,
+    "away_pts": 66.1
+   },
+   "matchup": {
+    "pace": 66.8,
+    "home_ortg": 105.0,
+    "away_ortg": 98.2,
+    "apm_diff": 8.4,
+    "box_diff": -4.8,
+    "same_diff": 0.0,
+    "new_diff": 0.0,
+    "four_factors": {
+     "efg": 0.003,
+     "tov": -0.023,
+     "orb": -0.043,
+     "ftr": 0.141,
+     "3p": 0.222
+    }
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "this_season": 10,
+     "margin": 0.3,
+     "pf": 68.7,
+     "pa": 68.4,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "W +4",
+      "W +14",
+      "L -1",
+      "W +11",
+      "W +33"
+     ]
+    },
+    "away": {
+     "n": 10,
+     "w": 3,
+     "l": 7,
+     "this_season": 10,
+     "margin": 0.9,
+     "pf": 72.0,
+     "pa": 71.1,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "W +11",
+      "L -13",
+      "W +46",
+      "L -11",
+      "L -15"
+     ]
+    }
+   },
+   "schedule": {
+    "home_rest": 3.0,
+    "away_rest": 3.0,
+    "rest_diff": 0.0,
+    "home_n": 10.0,
+    "away_n": 10.0
+   },
+   "a_card": false,
+   "notes": [],
+   "call": {
+    "adj_margin": 4.9,
+    "adj_total": 137.2,
+    "fatigue": [],
+    "spread": {
+     "side": "Bryant Bulldogs",
+     "line": -1.5,
+     "confidence": 1,
+     "why": "projection Bryant Bulldogs +4.9 vs line +1.5"
+    },
+    "total": {
+     "side": "Over",
+     "line": 136.5,
+     "confidence": 1,
+     "why": "adjusted total 137.2 (model 137.2)"
+    }
+   }
+  },
+  {
+   "game_id": "401920925",
+   "home": "Niagara Purple Eagles",
+   "away": "Mount St. Mary's Mountaineers",
+   "neutral": false,
+   "tier": "low",
+   "commence": "2026-12-04 23:30:00+00:00",
+   "tip_et": "6:30 PM",
+   "line": {
+    "home_margin": 1.5,
+    "spread": -1.5,
+    "total": 144.5,
+    "provider": "DraftKings"
+   },
+   "projection": {
+    "margin": 5.5,
+    "total": 148.2,
+    "home_pts": 76.8,
+    "away_pts": 71.3
+   },
+   "matchup": {
+    "pace": 72.0,
+    "home_ortg": 109.5,
+    "away_ortg": 97.9,
+    "apm_diff": 8.1,
+    "box_diff": 2.1,
+    "same_diff": 0.0,
+    "new_diff": 0.0,
+    "four_factors": {
+     "efg": -0.012,
+     "tov": 0.022,
+     "orb": -0.123,
+     "ftr": 0.023,
+     "3p": 0.087
+    }
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 3,
+     "l": 7,
+     "this_season": 8,
+     "margin": -11.4,
+     "pf": 69.9,
+     "pa": 81.3,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "L -21",
+      "W +2",
+      "L -28",
+      "L -8",
+      "W +9"
+     ]
+    },
+    "away": {
+     "n": 10,
+     "w": 3,
+     "l": 7,
+     "this_season": 7,
+     "margin": -9.4,
+     "pf": 64.5,
+     "pa": 73.9,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "L -20",
+      "L -34",
+      "L -6",
+      "W +1",
+      "L -10"
+     ]
+    }
+   },
+   "schedule": {
+    "home_rest": 5.0,
+    "away_rest": 6.0,
+    "rest_diff": 0.0,
+    "home_n": 8.0,
+    "away_n": 7.0
+   },
+   "a_card": false,
+   "notes": [
+    "Our projection is 4.0 pts better for Niagara Purple Eagles than the line"
+   ],
+   "call": {
+    "adj_margin": 5.5,
+    "adj_total": 148.2,
+    "fatigue": [],
+    "spread": {
+     "side": "Niagara Purple Eagles",
+     "line": -1.5,
+     "confidence": 1,
+     "why": "projection Niagara Purple Eagles +5.5 vs line +1.5"
+    },
+    "total": {
+     "side": "Over",
+     "line": 144.5,
+     "confidence": 1,
+     "why": "adjusted total 148.2 (model 148.2)"
+    }
+   }
+  },
+  {
+   "game_id": "401909801",
+   "home": "Seton Hall Pirates",
+   "away": "Kansas State Wildcats",
+   "neutral": false,
+   "tier": "high",
+   "commence": "2026-12-05 00:00:00+00:00",
+   "tip_et": "7:00 PM",
+   "line": {
+    "home_margin": 7.5,
+    "spread": -7.5,
+    "total": 145.5,
+    "provider": "DraftKings"
+   },
+   "projection": {
+    "margin": 12.7,
+    "total": 147.5,
+    "home_pts": 80.1,
+    "away_pts": 67.4
+   },
+   "matchup": {
+    "pace": 71.8,
+    "home_ortg": 115.2,
+    "away_ortg": 92.8,
+    "apm_diff": 14.7,
+    "box_diff": 3.8,
+    "same_diff": 0.0,
+    "new_diff": 0.0,
+    "four_factors": {
+     "efg": 0.06,
+     "tov": 0.052,
+     "orb": 0.042,
+     "ftr": 0.052,
+     "3p": -0.15
+    }
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 8,
+     "l": 2,
+     "this_season": 8,
+     "margin": 9.2,
+     "pf": 74.3,
+     "pa": 65.1,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "L -6",
+      "W +5",
+      "W +6",
+      "W +46",
+      "W +3"
+     ]
+    },
+    "away": {
+     "n": 10,
+     "w": 3,
+     "l": 7,
+     "this_season": 8,
+     "margin": -6.2,
+     "pf": 80.3,
+     "pa": 86.5,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "W +41",
+      "L -10",
+      "L -40",
+      "L -13",
+      "L -29"
+     ]
+    }
+   },
+   "schedule": {
+    "home_rest": 6.0,
+    "away_rest": 7.0,
+    "rest_diff": 0.0,
+    "home_n": 8.0,
+    "away_n": 8.0
+   },
+   "a_card": false,
+   "notes": [
+    "Our projection is 5.2 pts better for Seton Hall Pirates than the line"
+   ],
+   "call": {
+    "adj_margin": 12.7,
+    "adj_total": 147.5,
+    "fatigue": [],
+    "spread": {
+     "side": "Seton Hall Pirates",
+     "line": -7.5,
+     "confidence": 2,
+     "why": "projection Seton Hall Pirates +12.7 vs line +7.5; recent margins favour our side"
+    },
+    "total": {
+     "side": "Over",
+     "line": 145.5,
+     "confidence": 1,
+     "why": "adjusted total 147.5 (model 147.5)"
+    }
+   }
+  },
+  {
+   "game_id": "401919763",
+   "home": "Fairleigh Dickinson Knights",
+   "away": "Lafayette Leopards",
+   "neutral": false,
+   "tier": "low",
+   "commence": "2026-12-05 00:00:00+00:00",
+   "tip_et": "7:00 PM",
+   "line": {
+    "home_margin": -1.5,
+    "spread": 1.5,
+    "total": 137.5,
+    "provider": "DraftKings"
+   },
+   "projection": {
+    "margin": 1.9,
+    "total": 142.9,
+    "home_pts": 72.4,
+    "away_pts": 70.5
+   },
+   "matchup": {
+    "pace": 67.3,
+    "home_ortg": 109.4,
+    "away_ortg": 101.5,
+    "apm_diff": 5.8,
+    "box_diff": -5.8,
+    "same_diff": 0.0,
+    "new_diff": 0.0,
+    "four_factors": {
+     "efg": -0.004,
+     "tov": -0.005,
+     "orb": 0.011,
+     "ftr": 0.056,
+     "3p": -0.083
+    }
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "this_season": 9,
+     "margin": 0.3,
+     "pf": 72.8,
+     "pa": 72.5,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "L -16",
+      "W +12",
+      "W +3",
+      "W +75",
+      "W +6"
+     ]
+    },
+    "away": {
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "this_season": 10,
+     "margin": 5.3,
+     "pf": 75.9,
+     "pa": 70.6,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "W +15",
+      "L -3",
+      "W +28",
+      "L -9",
+      "W +11"
+     ]
+    }
+   },
+   "schedule": {
+    "home_rest": 4.0,
+    "away_rest": 5.0,
+    "rest_diff": -1.0,
+    "home_n": 9.0,
+    "away_n": 10.0
+   },
+   "a_card": false,
+   "notes": [
+    "Our total is 5.4 over the line"
+   ],
+   "call": {
+    "adj_margin": 1.9,
+    "adj_total": 142.9,
+    "fatigue": [],
+    "spread": {
+     "side": "Fairleigh Dickinson Knights",
+     "line": 1.5,
+     "confidence": 1,
+     "why": "projection Fairleigh Dickinson Knights +1.9 vs line -1.5"
+    },
+    "total": {
+     "side": "Over",
+     "line": 137.5,
+     "confidence": 1,
+     "why": "adjusted total 142.9 (model 142.9)"
+    }
+   }
+  },
+  {
+   "game_id": "401921193",
+   "home": "Iona Gaels",
+   "away": "Quinnipiac Bobcats",
+   "neutral": false,
+   "tier": "low",
+   "commence": "2026-12-05 00:00:00+00:00",
+   "tip_et": "7:00 PM",
+   "line": {
+    "home_margin": 3.5,
+    "spread": -3.5,
+    "total": 133.5,
+    "provider": "DraftKings"
+   },
+   "projection": {
+    "margin": 3.2,
+    "total": 135.4,
+    "home_pts": 69.3,
+    "away_pts": 66.1
+   },
+   "matchup": {
+    "pace": 65.5,
+    "home_ortg": 106.2,
+    "away_ortg": 96.5,
+    "apm_diff": 6.0,
+    "box_diff": 0.2,
+    "same_diff": 0.0,
+    "new_diff": 0.0,
+    "four_factors": {
+     "efg": 0.007,
+     "tov": -0.024,
+     "orb": -0.055,
+     "ftr": 0.023,
+     "3p": 0.06
+    }
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 3,
+     "l": 7,
+     "this_season": 9,
+     "margin": -5.6,
+     "pf": 65.1,
+     "pa": 70.7,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "L -3",
+      "L -8",
+      "W +1",
+      "L -3",
+      "L -11"
+     ]
+    },
+    "away": {
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "this_season": 8,
+     "margin": -1.2,
+     "pf": 69.1,
+     "pa": 70.3,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "L -4",
+      "L -5",
+      "L -2",
+      "W +28",
+      "L -7"
+     ]
+    }
+   },
+   "schedule": {
+    "home_rest": 5.0,
+    "away_rest": 5.0,
+    "rest_diff": 0.0,
+    "home_n": 9.0,
+    "away_n": 8.0
+   },
+   "a_card": false,
+   "notes": [],
+   "call": {
+    "adj_margin": 3.2,
+    "adj_total": 135.4,
+    "fatigue": [],
+    "spread": {
+     "side": "Quinnipiac Bobcats",
+     "line": 3.5,
+     "confidence": 1,
+     "why": "projection Iona Gaels +3.2 vs line +3.5"
+    },
+    "total": {
+     "side": "Over",
+     "line": 133.5,
+     "confidence": 1,
+     "why": "adjusted total 135.4 (model 135.4)"
+    }
+   }
+  },
+  {
+   "game_id": "401920281",
+   "home": "Canisius Golden Griffins",
+   "away": "Rider Broncs",
+   "neutral": false,
+   "tier": "low",
+   "commence": "2026-12-05 00:00:00+00:00",
+   "tip_et": "7:00 PM",
+   "line": {
+    "home_margin": 2.5,
+    "spread": -2.5,
+    "total": 139.5,
+    "provider": "DraftKings"
+   },
+   "projection": {
+    "margin": 4.9,
+    "total": 143.6,
+    "home_pts": 74.2,
+    "away_pts": 69.3
+   },
+   "matchup": {
+    "pace": 68.7,
+    "home_ortg": 112.3,
+    "away_ortg": 98.9,
+    "apm_diff": 4.5,
+    "box_diff": 7.0,
+    "same_diff": 0.0,
+    "new_diff": 0.0,
+    "four_factors": {
+     "efg": 0.087,
+     "tov": -0.016,
+     "orb": -0.045,
+     "ftr": 0.066,
+     "3p": 0.03
+    }
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "this_season": 9,
+     "margin": -6.5,
+     "pf": 69.3,
+     "pa": 75.8,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "L -24",
+      "W +7",
+      "W +10",
+      "L -20",
+      "L -17"
+     ]
+    },
+    "away": {
+     "n": 10,
+     "w": 2,
+     "l": 8,
+     "this_season": 10,
+     "margin": -18.4,
+     "pf": 60.4,
+     "pa": 78.8,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "L -47",
+      "W +3",
+      "L -17",
+      "L -1",
+      "L -54"
+     ]
+    }
+   },
+   "schedule": {
+    "home_rest": 5.0,
+    "away_rest": 4.0,
+    "rest_diff": 1.0,
+    "home_n": 9.0,
+    "away_n": 10.0
+   },
+   "a_card": false,
+   "notes": [],
+   "call": {
+    "adj_margin": 4.9,
+    "adj_total": 143.6,
+    "fatigue": [],
+    "spread": {
+     "side": "Canisius Golden Griffins",
+     "line": -2.5,
+     "confidence": 2,
+     "why": "projection Canisius Golden Griffins +4.9 vs line +2.5; recent margins favour our side"
+    },
+    "total": {
+     "side": "Over",
+     "line": 139.5,
+     "confidence": 1,
+     "why": "adjusted total 143.6 (model 143.6)"
+    }
+   }
+  },
+  {
+   "game_id": "401920416",
+   "home": "High Point Panthers",
+   "away": "Wagner Seahawks",
+   "neutral": false,
+   "tier": "low",
+   "commence": "2026-12-05 00:00:00+00:00",
+   "tip_et": "7:00 PM",
+   "line": {
+    "home_margin": 26.5,
+    "spread": -26.5,
+    "total": 138.5,
+    "provider": "DraftKings"
+   },
+   "projection": {
+    "margin": 27.9,
+    "total": 139.5,
+    "home_pts": 83.7,
+    "away_pts": 55.8
+   },
+   "matchup": {
+    "pace": 68.9,
+    "home_ortg": 112.3,
+    "away_ortg": 87.8,
+    "apm_diff": 20.6,
+    "box_diff": 28.1,
+    "same_diff": 0.0,
+    "new_diff": 0.0,
+    "four_factors": {
+     "efg": 0.048,
+     "tov": 0.105,
+     "orb": -0.027,
+     "ftr": 0.14,
+     "3p": -0.028
+    }
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 9,
+     "l": 1,
+     "this_season": 9,
+     "margin": 11.9,
+     "pf": 78.9,
+     "pa": 67.0,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "W +10",
+      "W +11",
+      "W +5",
+      "W +6",
+      "W +23"
+     ]
+    },
+    "away": {
+     "n": 10,
+     "w": 3,
+     "l": 7,
+     "this_season": 8,
+     "margin": -3.6,
+     "pf": 64.4,
+     "pa": 68.0,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "W +66",
+      "L -19",
+      "L -17",
+      "W +52",
+      "L -26"
+     ]
+    }
+   },
+   "schedule": {
+    "home_rest": 2.0,
+    "away_rest": 3.0,
+    "rest_diff": -1.0,
+    "home_n": 9.0,
+    "away_n": 8.0
+   },
+   "a_card": false,
+   "notes": [],
+   "call": {
+    "adj_margin": 27.9,
+    "adj_total": 139.5,
+    "fatigue": [],
+    "spread": {
+     "side": "High Point Panthers",
+     "line": -26.5,
+     "confidence": 2,
+     "why": "projection High Point Panthers +27.9 vs line +26.5; recent margins favour our side"
+    },
+    "total": {
+     "side": "Over",
+     "line": 138.5,
+     "confidence": 1,
+     "why": "adjusted total 139.5 (model 139.5)"
+    }
+   }
+  },
+  {
+   "game_id": "401909569",
+   "home": "Duke Blue Devils",
+   "away": "Harvard Crimson",
+   "neutral": false,
+   "tier": "mixed",
+   "commence": "2026-12-05 00:00:00+00:00",
+   "tip_et": "7:00 PM",
+   "line": {
+    "home_margin": 31.5,
+    "spread": -31.5,
+    "total": 141.5,
+    "provider": "DraftKings"
+   },
+   "projection": {
+    "margin": 16.7,
+    "total": 140.8,
+    "home_pts": 78.8,
+    "away_pts": 62.1
+   },
+   "matchup": {
+    "pace": 68.3,
+    "home_ortg": 116.3,
+    "away_ortg": 87.0,
+    "apm_diff": 17.1,
+    "box_diff": 10.6,
+    "same_diff": 0.0,
+    "new_diff": 0.0,
+    "four_factors": {
+     "efg": 0.075,
+     "tov": -0.012,
+     "orb": 0.106,
+     "ftr": 0.173,
+     "3p": -0.019
+    }
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 7,
+     "l": 3,
+     "this_season": 8,
+     "margin": 14.4,
+     "pf": 81.9,
+     "pa": 67.5,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "W +43",
+      "L -21",
+      "W +4",
+      "W +14",
+      "W +11"
+     ]
+    },
+    "away": {
+     "n": 10,
+     "w": 3,
+     "l": 7,
+     "this_season": 10,
+     "margin": -0.6,
+     "pf": 65.3,
+     "pa": 65.9,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "L -5",
+      "W +12",
+      "L -9",
+      "L -3",
+      "L -7"
+     ]
+    }
+   },
+   "schedule": {
+    "home_rest": 3.0,
+    "away_rest": 2.0,
+    "rest_diff": 1.0,
+    "home_n": 8.0,
+    "away_n": 10.0
+   },
+   "a_card": false,
+   "notes": [
+    "Our projection is 14.8 pts better for Harvard Crimson than the line"
+   ],
+   "call": {
+    "adj_margin": 16.7,
+    "adj_total": 140.8,
+    "fatigue": [],
+    "spread": {
+     "side": "Harvard Crimson",
+     "line": 31.5,
+     "confidence": 1,
+     "why": "projection Duke Blue Devils +16.7 vs line +31.5; against: recent margins favour the other side; against: projection 14.8 pts from the line, model likely missing something; against: big-line underdog"
+    },
+    "total": {
+     "side": "Under",
+     "line": 141.5,
+     "confidence": 1,
+     "why": "adjusted total 140.8 (model 140.8)"
+    }
+   }
+  },
+  {
+   "game_id": "401924812",
+   "home": "Siena Saints",
+   "away": "Merrimack Warriors",
+   "neutral": false,
+   "tier": "low",
+   "commence": "2026-12-05 00:00:00+00:00",
+   "tip_et": "7:00 PM",
+   "line": {
+    "home_margin": 4.5,
+    "spread": -4.5,
+    "total": 151.5,
+    "provider": "DraftKings"
+   },
+   "projection": {
+    "margin": 8.1,
+    "total": 151.4,
+    "home_pts": 79.8,
+    "away_pts": 71.7
+   },
+   "matchup": {
+    "pace": 70.8,
+    "home_ortg": 114.3,
+    "away_ortg": 103.0,
+    "apm_diff": 8.4,
+    "box_diff": 7.9,
+    "same_diff": 0.0,
+    "new_diff": 0.0,
+    "four_factors": {
+     "efg": -0.034,
+     "tov": -0.083,
+     "orb": 0.152,
+     "ftr": 0.129,
+     "3p": -0.159
+    }
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "this_season": 8,
+     "margin": -0.6,
+     "pf": 81.6,
+     "pa": 82.2,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "W +5",
+      "L -47",
+      "W +6",
+      "W +10",
+      "L -3"
+     ]
+    },
+    "away": {
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "this_season": 8,
+     "margin": -3.2,
+     "pf": 60.3,
+     "pa": 63.5,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "L -29",
+      "L -5",
+      "W +18",
+      "W +11",
+      "L -7"
+     ]
+    }
+   },
+   "schedule": {
+    "home_rest": 6.0,
+    "away_rest": 5.0,
+    "rest_diff": 0.0,
+    "home_n": 8.0,
+    "away_n": 8.0
+   },
+   "a_card": false,
+   "notes": [],
+   "call": {
+    "adj_margin": 8.1,
+    "adj_total": 151.4,
+    "fatigue": [],
+    "spread": {
+     "side": "Siena Saints",
+     "line": -4.5,
+     "confidence": 1,
+     "why": "projection Siena Saints +8.1 vs line +4.5"
+    },
+    "total": {
+     "side": "Under",
+     "line": 151.5,
+     "confidence": 1,
+     "why": "adjusted total 151.4 (model 151.4)"
+    }
+   }
+  },
+  {
+   "game_id": "401924797",
+   "home": "Marist Red Foxes",
+   "away": "Sacred Heart Pioneers",
+   "neutral": false,
+   "tier": "low",
+   "commence": "2026-12-05 00:00:00+00:00",
+   "tip_et": "7:00 PM",
+   "line": {
+    "home_margin": 2.5,
+    "spread": -2.5,
+    "total": 142.5,
+    "provider": "DraftKings"
+   },
+   "projection": {
+    "margin": 4.6,
+    "total": 148.7,
+    "home_pts": 76.6,
+    "away_pts": 72.0
+   },
+   "matchup": {
+    "pace": 69.2,
+    "home_ortg": 112.9,
+    "away_ortg": 102.7,
+    "apm_diff": 7.0,
+    "box_diff": -4.1,
+    "same_diff": 0.0,
+    "new_diff": 0.0,
+    "four_factors": {
+     "efg": 0.001,
+     "tov": 0.017,
+     "orb": 0.039,
+     "ftr": -0.111,
+     "3p": -0.057
+    }
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "this_season": 7,
+     "margin": -3.9,
+     "pf": 63.4,
+     "pa": 67.3,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "L -2",
+      "L -5",
+      "W +5",
+      "W +1",
+      "L -33"
+     ]
+    },
+    "away": {
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "this_season": 7,
+     "margin": 1.6,
+     "pf": 80.3,
+     "pa": 78.7,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "W +5",
+      "L -4",
+      "L -19",
+      "L -33",
+      "W +5"
+     ]
+    }
+   },
+   "schedule": {
+    "home_rest": 6.0,
+    "away_rest": 5.0,
+    "rest_diff": 0.0,
+    "home_n": 7.0,
+    "away_n": 7.0
+   },
+   "a_card": false,
+   "notes": [
+    "Our total is 6.2 over the line"
+   ],
+   "call": {
+    "adj_margin": 4.6,
+    "adj_total": 148.7,
+    "fatigue": [],
+    "spread": {
+     "side": "Marist Red Foxes",
+     "line": -2.5,
+     "confidence": 1,
+     "why": "projection Marist Red Foxes +4.6 vs line +2.5; against: recent margins favour the other side"
+    },
+    "total": {
+     "side": "Over",
+     "line": 142.5,
+     "confidence": 2,
+     "why": "adjusted total 148.7 (model 148.7)"
+    }
+   }
+  },
+  {
+   "game_id": "401913532",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "neutral": true,
+   "tier": "high",
+   "commence": "2026-12-05 00:00:00+00:00",
+   "tip_et": "7:00 PM",
+   "line": {
+    "home_margin": 4.5,
+    "spread": -4.5,
+    "total": 162.5,
+    "provider": "DraftKings"
+   },
+   "projection": {
+    "margin": 8.8,
+    "total": 168.1,
+    "home_pts": 88.5,
+    "away_pts": 79.6
+   },
+   "matchup": {
+    "pace": 74.6,
+    "home_ortg": 112.9,
+    "away_ortg": 102.2,
+    "apm_diff": 7.3,
+    "box_diff": 10.1,
+    "same_diff": 0.0,
+    "new_diff": 0.0,
+    "four_factors": {
+     "efg": 0.07,
+     "tov": -0.057,
+     "orb": 0.098,
+     "ftr": 0.131,
+     "3p": -0.053
+    }
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 8,
+     "l": 2,
+     "this_season": 8,
+     "margin": 30.9,
+     "pf": 101.3,
+     "pa": 70.4,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "W +22",
+      "W +21",
+      "W +62",
+      "W +50",
+      "W +40"
+     ]
+    },
+    "away": {
+     "n": 10,
+     "w": 7,
+     "l": 3,
+     "this_season": 7,
+     "margin": 14.4,
+     "pf": 79.0,
+     "pa": 64.6,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "W +42",
+      "W +16",
+      "L -6",
+      "L -14",
+      "W +54"
+     ]
+    }
+   },
+   "schedule": {
+    "home_rest": 7.0,
+    "away_rest": 4.0,
+    "rest_diff": 1.0,
+    "home_n": 8.0,
+    "away_n": 7.0
+   },
+   "a_card": false,
+   "notes": [
+    "Our projection is 4.3 pts better for Illinois Fighting Illini than the line",
+    "Our total is 5.6 over the line"
+   ],
+   "call": {
+    "adj_margin": 8.8,
+    "adj_total": 168.1,
+    "fatigue": [],
+    "spread": {
+     "side": "Illinois Fighting Illini",
+     "line": -4.5,
+     "confidence": 2,
+     "why": "projection Illinois Fighting Illini +8.8 vs line +4.5; recent margins favour our side"
+    },
+    "total": {
+     "side": "Over",
+     "line": 162.5,
+     "confidence": 1,
+     "why": "adjusted total 168.1 (model 168.1)"
+    }
+   }
+  },
+  {
+   "game_id": "401924765",
+   "home": "Fairfield Stags",
+   "away": "Manhattan Jaspers",
+   "neutral": false,
+   "tier": "low",
+   "commence": "2026-12-05 00:00:00+00:00",
+   "tip_et": "7:00 PM",
+   "line": {
+    "home_margin": 8.5,
+    "spread": -8.5,
+    "total": 143.5,
+    "provider": "DraftKings"
+   },
+   "projection": {
+    "margin": 12.3,
+    "total": 143.4,
+    "home_pts": 77.9,
+    "away_pts": 65.5
+   },
+   "matchup": {
+    "pace": 70.2,
+    "home_ortg": 108.6,
+    "away_ortg": 95.0,
+    "apm_diff": 11.8,
+    "box_diff": 4.5,
+    "same_diff": 0.0,
+    "new_diff": 0.0,
+    "four_factors": {
+     "efg": 0.043,
+     "tov": 0.024,
+     "orb": 0.153,
+     "ftr": -0.03,
+     "3p": 0.008
+    }
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 7,
+     "l": 3,
+     "this_season": 8,
+     "margin": 3.2,
+     "pf": 68.8,
+     "pa": 65.6,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "W +3",
+      "W +31",
+      "W +3",
+      "W +16",
+      "W +25"
+     ]
+    },
+    "away": {
+     "n": 10,
+     "w": 3,
+     "l": 7,
+     "this_season": 9,
+     "margin": -9.2,
+     "pf": 66.9,
+     "pa": 76.1,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "L -19",
+      "L -52",
+      "W +11",
+      "W +26",
+      "L -7"
+     ]
+    }
+   },
+   "schedule": {
+    "home_rest": 5.0,
+    "away_rest": 2.0,
+    "rest_diff": 3.0,
+    "home_n": 8.0,
+    "away_n": 9.0
+   },
+   "a_card": false,
+   "notes": [
+    "Fairfield Stags has 3 more days of rest"
+   ],
+   "call": {
+    "adj_margin": 12.3,
+    "adj_total": 143.4,
+    "fatigue": [],
+    "spread": {
+     "side": "Fairfield Stags",
+     "line": -8.5,
+     "confidence": 2,
+     "why": "projection Fairfield Stags +12.3 vs line +8.5; recent margins favour our side; note: rest edge (not counted)"
+    },
+    "total": {
+     "side": "Under",
+     "line": 143.5,
+     "confidence": 1,
+     "why": "adjusted total 143.4 (model 143.4)"
+    }
+   }
+  },
+  {
+   "game_id": "401921099",
+   "home": "Rice Owls",
+   "away": "Sam Houston Bearkats",
+   "neutral": false,
+   "tier": "low",
+   "commence": "2026-12-05 01:00:00+00:00",
+   "tip_et": "8:00 PM",
+   "line": {
+    "home_margin": -1.5,
+    "spread": 1.5,
+    "total": 155.5,
+    "provider": "DraftKings"
+   },
+   "projection": {
+    "margin": 2.8,
+    "total": 160.4,
+    "home_pts": 81.6,
+    "away_pts": 78.8
+   },
+   "matchup": {
+    "pace": 74.5,
+    "home_ortg": 109.7,
+    "away_ortg": 99.4,
+    "apm_diff": 3.4,
+    "box_diff": 0.4,
+    "same_diff": 0.0,
+    "new_diff": 0.0,
+    "four_factors": {
+     "efg": -0.013,
+     "tov": 0.021,
+     "orb": -0.052,
+     "ftr": -0.054,
+     "3p": 0.103
+    }
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 7,
+     "l": 3,
+     "this_season": 9,
+     "margin": 5.5,
+     "pf": 83.6,
+     "pa": 78.1,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "W +7",
+      "W +4",
+      "W +1",
+      "W +8",
+      "L -3"
+     ]
+    },
+    "away": {
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "this_season": 8,
+     "margin": -0.6,
+     "pf": 81.1,
+     "pa": 81.7,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "L -22",
+      "L -2",
+      "W +14",
+      "L -7",
+      "W +12"
+     ]
+    }
+   },
+   "schedule": {
+    "home_rest": 5.0,
+    "away_rest": 6.0,
+    "rest_diff": 0.0,
+    "home_n": 9.0,
+    "away_n": 8.0
+   },
+   "a_card": false,
+   "notes": [
+    "Our projection is 4.3 pts better for Rice Owls than the line"
+   ],
+   "call": {
+    "adj_margin": 2.8,
+    "adj_total": 160.4,
+    "fatigue": [],
+    "spread": {
+     "side": "Rice Owls",
+     "line": 1.5,
+     "confidence": 2,
+     "why": "projection Rice Owls +2.8 vs line -1.5; recent margins favour our side"
+    },
+    "total": {
+     "side": "Over",
+     "line": 155.5,
+     "confidence": 1,
+     "why": "adjusted total 160.4 (model 160.4)"
+    }
+   }
+  },
+  {
+   "game_id": "401925832",
+   "home": "North Texas Mean Green",
+   "away": "Bradley Braves",
+   "neutral": false,
+   "tier": "low",
+   "commence": "2026-12-05 01:00:00+00:00",
+   "tip_et": "8:00 PM",
+   "line": {
+    "home_margin": 8.5,
+    "spread": -8.5,
+    "total": 131.5,
+    "provider": "DraftKings"
+   },
+   "projection": {
+    "margin": 8.4,
+    "total": 130.7,
+    "home_pts": 69.5,
+    "away_pts": 61.1
+   },
+   "matchup": {
+    "pace": 66.5,
+    "home_ortg": 105.0,
+    "away_ortg": 92.0,
+    "apm_diff": 9.3,
+    "box_diff": 8.3,
+    "same_diff": 0.0,
+    "new_diff": 0.0,
+    "four_factors": {
+     "efg": -0.007,
+     "tov": 0.021,
+     "orb": 0.005,
+     "ftr": 0.01,
+     "3p": -0.169
+    }
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "this_season": 8,
+     "margin": 7.4,
+     "pf": 77.7,
+     "pa": 70.3,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "W +1",
+      "L -6",
+      "W +2",
+      "L -13",
+      "W +15"
+     ]
+    },
+    "away": {
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "this_season": 9,
+     "margin": 4.1,
+     "pf": 64.0,
+     "pa": 59.9,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "W +1",
+      "L -5",
+      "L -1",
+      "L -8",
+      "W +50"
+     ]
+    }
+   },
+   "schedule": {
+    "home_rest": 5.0,
+    "away_rest": 3.0,
+    "rest_diff": 2.0,
+    "home_n": 8.0,
+    "away_n": 9.0
+   },
+   "a_card": false,
+   "notes": [
+    "North Texas Mean Green has 2 more days of rest"
+   ],
+   "call": {
+    "adj_margin": 8.4,
+    "adj_total": 130.7,
+    "fatigue": [],
+    "spread": {
+     "side": "Bradley Braves",
+     "line": 8.5,
+     "confidence": 1,
+     "why": "projection North Texas Mean Green +8.4 vs line +8.5; against: less rest"
+    },
+    "total": {
+     "side": "Under",
+     "line": 131.5,
+     "confidence": 1,
+     "why": "adjusted total 130.7 (model 130.7)"
+    }
+   }
+  },
+  {
+   "game_id": "401925899",
+   "home": "Norfolk State Spartans",
+   "away": "Florida A&M Rattlers",
+   "neutral": true,
+   "tier": "low",
+   "commence": "2026-12-05 01:30:00+00:00",
+   "tip_et": "8:30 PM",
+   "line": {
+    "home_margin": 7.5,
+    "spread": -7.5,
+    "total": 135.5,
+    "provider": "DraftKings"
+   },
+   "projection": {
+    "margin": 4.0,
+    "total": 136.9,
+    "home_pts": 70.5,
+    "away_pts": 66.5
+   },
+   "matchup": {
+    "pace": 69.6,
+    "home_ortg": 97.7,
+    "away_ortg": 95.6,
+    "apm_diff": 5.3,
+    "box_diff": 1.4,
+    "same_diff": 0.0,
+    "new_diff": 0.0,
+    "four_factors": {
+     "efg": -0.043,
+     "tov": 0.029,
+     "orb": 0.049,
+     "ftr": -0.015,
+     "3p": -0.096
+    }
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 2,
+     "l": 8,
+     "this_season": 10,
+     "margin": -15.1,
+     "pf": 63.7,
+     "pa": 78.8,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "L -14",
+      "L -9",
+      "L -31",
+      "L -9",
+      "L -51"
+     ]
+    },
+    "away": {
+     "n": 10,
+     "w": 1,
+     "l": 9,
+     "this_season": 8,
+     "margin": -18.6,
+     "pf": 63.5,
+     "pa": 82.1,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "L -22",
+      "L -33",
+      "L -20",
+      "L -25",
+      "L -16"
+     ]
+    }
+   },
+   "schedule": {
+    "home_rest": 3.0,
+    "away_rest": 4.0,
+    "rest_diff": -1.0,
+    "home_n": 10.0,
+    "away_n": 8.0
+   },
+   "a_card": false,
+   "notes": [],
+   "call": {
+    "adj_margin": 4.0,
+    "adj_total": 136.9,
+    "fatigue": [],
+    "spread": {
+     "side": "Florida A&M Rattlers",
+     "line": 7.5,
+     "confidence": 1,
+     "why": "projection Norfolk State Spartans +4.0 vs line +7.5"
+    },
+    "total": {
+     "side": "Over",
+     "line": 135.5,
+     "confidence": 1,
+     "why": "adjusted total 136.9 (model 136.9)"
+    }
+   }
+  },
+  {
+   "game_id": "401917557",
+   "home": "Loyola Marymount Lions",
+   "away": "Hawai'i Rainbow Warriors",
+   "neutral": false,
+   "tier": "low",
+   "commence": "2026-12-05 03:00:00+00:00",
+   "tip_et": "10:00 PM",
+   "line": {
+    "home_margin": 3.5,
+    "spread": -3.5,
+    "total": 144.5,
+    "provider": "DraftKings"
+   },
+   "projection": {
+    "margin": 6.4,
+    "total": 145.9,
+    "home_pts": 76.2,
+    "away_pts": 69.8
+   },
+   "matchup": {
+    "pace": 70.4,
+    "home_ortg": 110.6,
+    "away_ortg": 99.4,
+    "apm_diff": 8.4,
+    "box_diff": 3.1,
+    "same_diff": 0.0,
+    "new_diff": 0.0,
+    "four_factors": {
+     "efg": 0.024,
+     "tov": -0.028,
+     "orb": -0.015,
+     "ftr": -0.026,
+     "3p": 0.007
+    }
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "this_season": 9,
+     "margin": 8.5,
+     "pf": 79.6,
+     "pa": 71.1,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "W +37",
+      "W +7",
+      "W +4",
+      "W +9",
+      "L -7"
+     ]
+    },
+    "away": {
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "this_season": 7,
+     "margin": 6.3,
+     "pf": 76.8,
+     "pa": 70.5,
+     "cover": 0,
+     "no_cover": 0,
+     "vs_line": null,
+     "over": 0,
+     "under": 0,
+     "last": [
+      "W +9",
+      "L -7",
+      "L -16",
+      "W +2",
+      "L -1"
+     ]
+    }
+   },
+   "schedule": {
+    "home_rest": 6.0,
+    "away_rest": 3.0,
+    "rest_diff": 2.0,
+    "home_n": 9.0,
+    "away_n": 7.0
+   },
+   "a_card": false,
+   "notes": [
+    "Loyola Marymount Lions has 2 more days of rest"
+   ],
+   "call": {
+    "adj_margin": 6.4,
+    "adj_total": 145.9,
+    "fatigue": [],
+    "spread": {
+     "side": "Loyola Marymount Lions",
+     "line": -3.5,
+     "confidence": 1,
+     "why": "projection Loyola Marymount Lions +6.4 vs line +3.5; note: rest edge (not counted)"
+    },
+    "total": {
+     "side": "Over",
+     "line": 144.5,
+     "confidence": 1,
+     "why": "adjusted total 145.9 (model 145.9)"
+    }
+   }
+  }
+ ]
+}
