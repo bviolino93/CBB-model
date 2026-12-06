@@ -89599,3 +89599,529 @@ snapshot_utc,event_id,commence_time,home_team,away_team,book,market,outcome,play
 2026-12-06T20:24:07Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,lowvig,spreads,William & Mary Tribe,,24.0,-101,2026-12-06T20:23:59Z
 2026-12-06T20:24:07Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,lowvig,totals,Over,,156.0,-113,2026-12-06T20:23:59Z
 2026-12-06T20:24:07Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,lowvig,totals,Under,,156.0,-103,2026-12-06T20:23:59Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betonlineag,h2h,Missouri St Bears,,,476,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betonlineag,h2h,Tulsa Golden Hurricane,,,-650,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betonlineag,spreads,Missouri St Bears,,11.0,-110,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betonlineag,spreads,Tulsa Golden Hurricane,,-11.0,-110,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betonlineag,totals,Over,,141.5,-110,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betonlineag,totals,Under,,141.5,-110,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,lowvig,h2h,Missouri St Bears,,,476,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,lowvig,h2h,Tulsa Golden Hurricane,,,-650,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,lowvig,spreads,Missouri St Bears,,11.0,-106,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,lowvig,spreads,Tulsa Golden Hurricane,,-11.0,-106,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,lowvig,totals,Over,,141.5,-108,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,lowvig,totals,Under,,141.5,-108,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,draftkings,h2h,Missouri St Bears,,,470,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,draftkings,h2h,Tulsa Golden Hurricane,,,-650,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,draftkings,spreads,Missouri St Bears,,11.5,-117,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,draftkings,spreads,Tulsa Golden Hurricane,,-11.5,-103,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,draftkings,totals,Over,,141.5,-111,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,draftkings,totals,Under,,141.5,-108,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,gtbets,h2h,Missouri St Bears,,,465,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,gtbets,h2h,Tulsa Golden Hurricane,,,-630,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,gtbets,spreads,Missouri St Bears,,11.0,-114,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,gtbets,spreads,Tulsa Golden Hurricane,,-11.0,-104,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,gtbets,totals,Over,,141.5,-109,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,gtbets,totals,Under,,141.5,-109,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,fanatics,h2h,Missouri St Bears,,,460,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,fanatics,h2h,Tulsa Golden Hurricane,,,-650,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,fanatics,spreads,Missouri St Bears,,11.0,-110,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,fanatics,spreads,Tulsa Golden Hurricane,,-11.0,-110,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,fanatics,totals,Over,,142.0,-110,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,fanatics,totals,Under,,142.0,-110,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,williamhill_us,h2h,Missouri St Bears,,,460,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,williamhill_us,h2h,Tulsa Golden Hurricane,,,-650,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,williamhill_us,spreads,Missouri St Bears,,11.0,-110,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,williamhill_us,spreads,Tulsa Golden Hurricane,,-11.0,-110,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,williamhill_us,totals,Over,,141.5,-110,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,williamhill_us,totals,Under,,141.5,-110,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betus,h2h,Missouri St Bears,,,455,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betus,h2h,Tulsa Golden Hurricane,,,-605,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betus,spreads,Missouri St Bears,,11.0,-115,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betus,spreads,Tulsa Golden Hurricane,,-11.0,-105,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betus,totals,Over,,141.5,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betus,totals,Under,,141.5,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,fanduel,h2h,Missouri St Bears,,,470,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,fanduel,h2h,Tulsa Golden Hurricane,,,-650,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,fanduel,spreads,Missouri St Bears,,11.5,-120,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,fanduel,spreads,Tulsa Golden Hurricane,,-11.5,-102,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,fanduel,totals,Over,,141.5,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,fanduel,totals,Under,,141.5,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,sport888,h2h,Missouri St Bears,,,450,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,sport888,h2h,Tulsa Golden Hurricane,,,-800,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,sport888,spreads,Missouri St Bears,,11.5,-118,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,sport888,spreads,Tulsa Golden Hurricane,,-11.5,-118,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,sport888,totals,Over,,141.5,-118,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,sport888,totals,Under,,141.5,-118,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betmgm,h2h,Missouri St Bears,,,475,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betmgm,h2h,Tulsa Golden Hurricane,,,-650,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betmgm,spreads,Missouri St Bears,,10.5,-105,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betmgm,spreads,Tulsa Golden Hurricane,,-10.5,-115,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betmgm,totals,Over,,141.5,-110,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betmgm,totals,Under,,141.5,-110,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,onexbet,h2h,Missouri St Bears,,,450,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,onexbet,h2h,Tulsa Golden Hurricane,,,-833,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,onexbet,spreads,Missouri St Bears,,11.5,-137,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,onexbet,spreads,Tulsa Golden Hurricane,,-11.5,100,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,onexbet,totals,Over,,141.5,-120,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,onexbet,totals,Under,,141.5,-120,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,bovada,h2h,Missouri St Bears,,,450,2026-12-06T22:55:47Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,bovada,h2h,Tulsa Golden Hurricane,,,-650,2026-12-06T22:55:47Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,bovada,spreads,Missouri St Bears,,11.0,-115,2026-12-06T22:55:47Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,bovada,spreads,Tulsa Golden Hurricane,,-11.0,-105,2026-12-06T22:55:47Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,bovada,totals,Over,,142.0,-110,2026-12-06T22:55:47Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,bovada,totals,Under,,142.0,-110,2026-12-06T22:55:47Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betanysports,h2h,Missouri St Bears,,,450,2026-12-06T22:56:36Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betanysports,h2h,Tulsa Golden Hurricane,,,-600,2026-12-06T22:56:36Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betanysports,spreads,Missouri St Bears,,11.0,-110,2026-12-06T22:56:36Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betanysports,spreads,Tulsa Golden Hurricane,,-11.0,-110,2026-12-06T22:56:36Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betanysports,totals,Over,,141.5,-110,2026-12-06T22:56:36Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betanysports,totals,Under,,141.5,-110,2026-12-06T22:56:36Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,circasports,h2h,Missouri St Bears,,,460,2026-12-06T22:56:10Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,circasports,h2h,Tulsa Golden Hurricane,,,-605,2026-12-06T22:56:10Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,circasports,spreads,Missouri St Bears,,11.0,-115,2026-12-06T22:56:10Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,circasports,spreads,Tulsa Golden Hurricane,,-11.0,-105,2026-12-06T22:56:10Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,circasports,totals,Over,,141.5,-110,2026-12-06T22:56:10Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,circasports,totals,Under,,141.5,-110,2026-12-06T22:56:10Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,pinnacle,h2h,Missouri St Bears,,,460,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,pinnacle,h2h,Tulsa Golden Hurricane,,,-614,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,pinnacle,spreads,Missouri St Bears,,11.0,-111,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,pinnacle,spreads,Tulsa Golden Hurricane,,-11.0,-105,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,pinnacle,totals,Over,,141.5,-119,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,pinnacle,totals,Under,,141.5,-102,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betrivers,h2h,Missouri St Bears,,,460,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betrivers,h2h,Tulsa Golden Hurricane,,,-715,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betrivers,spreads,Missouri St Bears,,10.5,-110,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betrivers,spreads,Tulsa Golden Hurricane,,-10.5,-112,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betrivers,totals,Over,,141.5,-110,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betrivers,totals,Under,,141.5,-113,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,leovegas_se,h2h,Missouri St Bears,,,460,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,leovegas_se,h2h,Tulsa Golden Hurricane,,,-770,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,leovegas_se,spreads,Missouri St Bears,,10.5,-113,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,leovegas_se,spreads,Tulsa Golden Hurricane,,-10.5,-115,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,unibet_se,h2h,Missouri St Bears,,,460,2026-12-06T22:56:22Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,unibet_se,h2h,Tulsa Golden Hurricane,,,-770,2026-12-06T22:56:22Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,unibet_se,spreads,Missouri St Bears,,10.5,-110,2026-12-06T22:56:22Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,unibet_se,spreads,Tulsa Golden Hurricane,,-10.5,-112,2026-12-06T22:56:22Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,unibet_nl,h2h,Missouri St Bears,,,460,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,unibet_nl,h2h,Tulsa Golden Hurricane,,,-715,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,unibet_nl,spreads,Missouri St Bears,,10.5,-110,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,unibet_nl,spreads,Tulsa Golden Hurricane,,-10.5,-112,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,unibet_nl,totals,Over,,141.5,-110,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,unibet_nl,totals,Under,,141.5,-113,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,everygame,h2h,Missouri St Bears,,,475,2026-12-06T22:53:58Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,everygame,h2h,Tulsa Golden Hurricane,,,-660,2026-12-06T22:53:58Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,everygame,spreads,Missouri St Bears,,11.0,-110,2026-12-06T22:53:58Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,everygame,spreads,Tulsa Golden Hurricane,,-11.0,-110,2026-12-06T22:53:58Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,everygame,totals,Over,,141.5,-110,2026-12-06T22:53:58Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,everygame,totals,Under,,141.5,-110,2026-12-06T22:53:58Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,mybookieag,h2h,Missouri St Bears,,,470,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,mybookieag,h2h,Tulsa Golden Hurricane,,,-699,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,mybookieag,spreads,Missouri St Bears,,11.0,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,mybookieag,spreads,Tulsa Golden Hurricane,,-11.0,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,mybookieag,totals,Over,,141.5,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,mybookieag,totals,Under,,141.5,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betsson,h2h,Missouri St Bears,,,450,2026-12-06T22:56:50Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,betsson,h2h,Tulsa Golden Hurricane,,,-833,2026-12-06T22:56:50Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,nordicbet,h2h,Missouri St Bears,,,450,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,nordicbet,h2h,Tulsa Golden Hurricane,,,-833,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,nordicbet,spreads,Missouri St Bears,,11.5,-125,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,nordicbet,spreads,Tulsa Golden Hurricane,,-11.5,-111,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,nordicbet,totals,Over,,141.5,-122,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,nordicbet,totals,Under,,141.5,-114,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,williamhill,h2h,Missouri St Bears,,,450,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,williamhill,h2h,Tulsa Golden Hurricane,,,-800,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,williamhill,spreads,Missouri St Bears,,11.5,-118,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,williamhill,spreads,Tulsa Golden Hurricane,,-11.5,-118,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,williamhill,totals,Over,,141.5,-118,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,060dd02666d2ef4023093aa2774d6529,2026-12-07T00:00:00Z,Missouri St Bears,Tulsa Golden Hurricane,williamhill,totals,Under,,141.5,-118,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betonlineag,h2h,NC State Wolfpack,,,170,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betonlineag,h2h,Tennessee Volunteers,,,-195,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betonlineag,spreads,NC State Wolfpack,,5.0,-110,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betonlineag,spreads,Tennessee Volunteers,,-5.0,-110,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betonlineag,totals,Over,,147.0,-113,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betonlineag,totals,Under,,147.0,-107,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,lowvig,h2h,NC State Wolfpack,,,170,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,lowvig,h2h,Tennessee Volunteers,,,-195,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,lowvig,spreads,NC State Wolfpack,,5.0,-106,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,lowvig,spreads,Tennessee Volunteers,,-5.0,-106,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,lowvig,totals,Over,,147.0,-111,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,lowvig,totals,Under,,147.0,-105,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,gtbets,h2h,NC State Wolfpack,,,175,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,gtbets,h2h,Tennessee Volunteers,,,-210,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,gtbets,spreads,NC State Wolfpack,,5.0,-109,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,gtbets,spreads,Tennessee Volunteers,,-5.0,-109,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,gtbets,totals,Over,,147.0,-109,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,gtbets,totals,Under,,147.0,-109,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,draftkings,h2h,NC State Wolfpack,,,170,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,draftkings,h2h,Tennessee Volunteers,,,-205,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,draftkings,spreads,NC State Wolfpack,,4.5,-105,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,draftkings,spreads,Tennessee Volunteers,,-4.5,-115,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,draftkings,totals,Over,,146.5,-114,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,draftkings,totals,Under,,146.5,-106,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,williamhill_us,h2h,NC State Wolfpack,,,175,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,williamhill_us,h2h,Tennessee Volunteers,,,-210,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,williamhill_us,spreads,NC State Wolfpack,,5.0,-110,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,williamhill_us,spreads,Tennessee Volunteers,,-5.0,-110,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,williamhill_us,totals,Over,,147.0,-110,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,williamhill_us,totals,Under,,147.0,-110,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,fanatics,h2h,NC State Wolfpack,,,170,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,fanatics,h2h,Tennessee Volunteers,,,-205,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,fanatics,spreads,NC State Wolfpack,,5.0,-110,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,fanatics,spreads,Tennessee Volunteers,,-5.0,-110,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,fanatics,totals,Over,,147.0,-110,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,fanatics,totals,Under,,147.0,-110,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,sport888,h2h,NC State Wolfpack,,,175,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,sport888,h2h,Tennessee Volunteers,,,-250,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,sport888,spreads,NC State Wolfpack,,5.5,-138,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,sport888,spreads,Tennessee Volunteers,,-5.5,100,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,sport888,totals,Over,,146.5,-118,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,sport888,totals,Under,,146.5,-118,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,onexbet,h2h,NC State Wolfpack,,,162,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,onexbet,h2h,Tennessee Volunteers,,,-222,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,onexbet,spreads,NC State Wolfpack,,5.5,-137,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,onexbet,spreads,Tennessee Volunteers,,-5.5,100,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,onexbet,totals,Over,,146.5,-120,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,onexbet,totals,Under,,146.5,-120,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,bovada,h2h,NC State Wolfpack,,,185,2026-12-06T22:55:47Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,bovada,h2h,Tennessee Volunteers,,,-225,2026-12-06T22:55:47Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,bovada,spreads,NC State Wolfpack,,5.0,-105,2026-12-06T22:55:47Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,bovada,spreads,Tennessee Volunteers,,-5.0,-115,2026-12-06T22:55:47Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,bovada,totals,Over,,147.0,-110,2026-12-06T22:55:47Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,bovada,totals,Under,,147.0,-110,2026-12-06T22:55:47Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,fanduel,h2h,NC State Wolfpack,,,176,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,fanduel,h2h,Tennessee Volunteers,,,-215,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,fanduel,spreads,NC State Wolfpack,,5.5,-118,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,fanduel,spreads,Tennessee Volunteers,,-5.5,-104,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,fanduel,totals,Over,,146.5,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,fanduel,totals,Under,,146.5,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betus,h2h,NC State Wolfpack,,,167,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betus,h2h,Tennessee Volunteers,,,-195,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betus,spreads,NC State Wolfpack,,5.0,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betus,spreads,Tennessee Volunteers,,-5.0,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betus,totals,Over,,147.0,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betus,totals,Under,,147.0,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betmgm,h2h,NC State Wolfpack,,,170,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betmgm,h2h,Tennessee Volunteers,,,-210,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betmgm,spreads,NC State Wolfpack,,5.5,-115,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betmgm,spreads,Tennessee Volunteers,,-5.5,-105,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betmgm,totals,Over,,146.5,-115,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betmgm,totals,Under,,146.5,-105,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,leovegas_se,h2h,NC State Wolfpack,,,185,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,leovegas_se,h2h,Tennessee Volunteers,,,-250,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,leovegas_se,spreads,NC State Wolfpack,,5.5,-124,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,leovegas_se,spreads,Tennessee Volunteers,,-5.5,-106,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,unibet_se,h2h,NC State Wolfpack,,,185,2026-12-06T22:56:22Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,unibet_se,h2h,Tennessee Volunteers,,,-250,2026-12-06T22:56:22Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,unibet_se,spreads,NC State Wolfpack,,5.5,-120,2026-12-06T22:56:22Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,unibet_se,spreads,Tennessee Volunteers,,-5.5,-104,2026-12-06T22:56:22Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,unibet_nl,h2h,NC State Wolfpack,,,188,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,unibet_nl,h2h,Tennessee Volunteers,,,-240,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,unibet_nl,spreads,NC State Wolfpack,,5.5,-120,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,unibet_nl,spreads,Tennessee Volunteers,,-5.5,-104,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,unibet_nl,totals,Over,,146.5,-112,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,unibet_nl,totals,Under,,146.5,-112,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betanysports,h2h,NC State Wolfpack,,,175,2026-12-06T22:56:36Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betanysports,h2h,Tennessee Volunteers,,,-210,2026-12-06T22:56:36Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betanysports,spreads,NC State Wolfpack,,5.0,-110,2026-12-06T22:56:36Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betanysports,spreads,Tennessee Volunteers,,-5.0,-110,2026-12-06T22:56:36Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betanysports,totals,Over,,147.0,-110,2026-12-06T22:56:36Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betanysports,totals,Under,,147.0,-110,2026-12-06T22:56:36Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,circasports,h2h,NC State Wolfpack,,,185,2026-12-06T22:56:10Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,circasports,h2h,Tennessee Volunteers,,,-215,2026-12-06T22:56:10Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,circasports,spreads,NC State Wolfpack,,5.0,-110,2026-12-06T22:56:10Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,circasports,spreads,Tennessee Volunteers,,-5.0,-110,2026-12-06T22:56:10Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,circasports,totals,Over,,147.0,-110,2026-12-06T22:56:10Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,circasports,totals,Under,,147.0,-110,2026-12-06T22:56:10Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betfair_ex_eu,h2h,NC State Wolfpack,,,186,2026-12-06T22:56:42Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betfair_ex_eu,h2h,Tennessee Volunteers,,,-196,2026-12-06T22:56:42Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betfair_ex_eu,h2h_lay,NC State Wolfpack,,,196,2026-12-06T22:56:42Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betfair_ex_eu,h2h_lay,Tennessee Volunteers,,,-185,2026-12-06T22:56:42Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,pinnacle,h2h,NC State Wolfpack,,,187,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,pinnacle,h2h,Tennessee Volunteers,,,-223,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,pinnacle,spreads,NC State Wolfpack,,5.0,-103,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,pinnacle,spreads,Tennessee Volunteers,,-5.0,-114,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,pinnacle,totals,Over,,147.0,-109,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,pinnacle,totals,Under,,147.0,-111,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,everygame,h2h,NC State Wolfpack,,,175,2026-12-06T22:53:58Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,everygame,h2h,Tennessee Volunteers,,,-205,2026-12-06T22:53:58Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,everygame,spreads,NC State Wolfpack,,5.0,-115,2026-12-06T22:53:58Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,everygame,spreads,Tennessee Volunteers,,-5.0,-105,2026-12-06T22:53:58Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,everygame,totals,Over,,146.5,-110,2026-12-06T22:53:58Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,everygame,totals,Under,,146.5,-110,2026-12-06T22:53:58Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,mybookieag,h2h,NC State Wolfpack,,,171,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,mybookieag,h2h,Tennessee Volunteers,,,-214,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,mybookieag,spreads,NC State Wolfpack,,5.0,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,mybookieag,spreads,Tennessee Volunteers,,-5.0,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,mybookieag,totals,Over,,147.0,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,mybookieag,totals,Under,,147.0,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betsson,h2h,NC State Wolfpack,,,160,2026-12-06T22:56:50Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,betsson,h2h,Tennessee Volunteers,,,-222,2026-12-06T22:56:50Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,nordicbet,h2h,NC State Wolfpack,,,160,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,nordicbet,h2h,Tennessee Volunteers,,,-222,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,nordicbet,spreads,NC State Wolfpack,,4.5,-111,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,nordicbet,spreads,Tennessee Volunteers,,-4.5,-125,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,nordicbet,totals,Over,,146.5,-122,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,nordicbet,totals,Under,,146.5,-114,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,williamhill,h2h,NC State Wolfpack,,,175,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,williamhill,h2h,Tennessee Volunteers,,,-250,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,williamhill,spreads,NC State Wolfpack,,5.5,-138,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,williamhill,spreads,Tennessee Volunteers,,-5.5,100,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,williamhill,totals,Over,,146.5,-118,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,5397f77906b07dc8d4f9f6ff01330db8,2026-12-07T00:00:00Z,Tennessee Volunteers,NC State Wolfpack,williamhill,totals,Under,,146.5,-118,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betonlineag,h2h,California Golden Bears,,,334,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betonlineag,h2h,Vanderbilt Commodores,,,-425,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betonlineag,spreads,California Golden Bears,,8.5,-105,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betonlineag,spreads,Vanderbilt Commodores,,-8.5,-115,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betonlineag,totals,Over,,151.5,-105,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betonlineag,totals,Under,,151.5,-115,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,lowvig,h2h,California Golden Bears,,,334,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,lowvig,h2h,Vanderbilt Commodores,,,-425,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,lowvig,spreads,California Golden Bears,,8.5,-101,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,lowvig,spreads,Vanderbilt Commodores,,-8.5,-111,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,lowvig,totals,Over,,151.5,-103,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,lowvig,totals,Under,,151.5,-113,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,draftkings,h2h,California Golden Bears,,,360,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,draftkings,h2h,Vanderbilt Commodores,,,-470,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,draftkings,spreads,California Golden Bears,,9.5,-108,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,draftkings,spreads,Vanderbilt Commodores,,-9.5,-112,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,draftkings,totals,Over,,151.5,-105,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,draftkings,totals,Under,,151.5,-116,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,gtbets,h2h,California Golden Bears,,,335,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,gtbets,h2h,Vanderbilt Commodores,,,-435,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,gtbets,spreads,California Golden Bears,,9.0,-109,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,gtbets,spreads,Vanderbilt Commodores,,-9.0,-109,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,gtbets,totals,Over,,151.5,-104,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,gtbets,totals,Under,,151.5,-114,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,williamhill_us,h2h,California Golden Bears,,,345,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,williamhill_us,h2h,Vanderbilt Commodores,,,-455,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,williamhill_us,spreads,California Golden Bears,,9.0,-110,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,williamhill_us,spreads,Vanderbilt Commodores,,-9.0,-110,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,williamhill_us,totals,Over,,151.0,-110,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,williamhill_us,totals,Under,,151.0,-110,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,fanatics,h2h,California Golden Bears,,,325,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,fanatics,h2h,Vanderbilt Commodores,,,-425,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,fanatics,spreads,California Golden Bears,,9.0,-110,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,fanatics,spreads,Vanderbilt Commodores,,-9.0,-110,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,fanatics,totals,Over,,151.0,-110,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,fanatics,totals,Under,,151.0,-110,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,sport888,h2h,California Golden Bears,,,300,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,sport888,h2h,Vanderbilt Commodores,,,-450,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,sport888,spreads,California Golden Bears,,9.5,-138,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,sport888,spreads,Vanderbilt Commodores,,-9.5,100,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,sport888,totals,Over,,150.5,-125,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,sport888,totals,Under,,150.5,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,onexbet,h2h,California Golden Bears,,,327,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,onexbet,h2h,Vanderbilt Commodores,,,-476,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,onexbet,spreads,California Golden Bears,,9.5,-125,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,onexbet,spreads,Vanderbilt Commodores,,-9.5,-110,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,onexbet,totals,Over,,151.5,-120,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,onexbet,totals,Under,,151.5,-125,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,bovada,h2h,California Golden Bears,,,345,2026-12-06T22:55:47Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,bovada,h2h,Vanderbilt Commodores,,,-470,2026-12-06T22:55:47Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,bovada,spreads,California Golden Bears,,9.0,-110,2026-12-06T22:55:47Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,bovada,spreads,Vanderbilt Commodores,,-9.0,-110,2026-12-06T22:55:47Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,bovada,totals,Over,,150.5,-110,2026-12-06T22:55:47Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,bovada,totals,Under,,150.5,-110,2026-12-06T22:55:47Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,fanduel,h2h,California Golden Bears,,,350,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,fanduel,h2h,Vanderbilt Commodores,,,-450,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,fanduel,spreads,California Golden Bears,,9.5,-114,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,fanduel,spreads,Vanderbilt Commodores,,-9.5,-106,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,fanduel,totals,Over,,151.5,-106,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,fanduel,totals,Under,,151.5,-114,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betus,h2h,California Golden Bears,,,333,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betus,h2h,Vanderbilt Commodores,,,-425,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betus,spreads,California Golden Bears,,8.5,-105,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betus,spreads,Vanderbilt Commodores,,-8.5,-115,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betus,totals,Over,,151.5,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betus,totals,Under,,151.5,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betmgm,h2h,California Golden Bears,,,340,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betmgm,h2h,Vanderbilt Commodores,,,-450,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betmgm,spreads,California Golden Bears,,9.5,-118,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betmgm,spreads,Vanderbilt Commodores,,-9.5,-102,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betmgm,totals,Over,,151.5,-105,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betmgm,totals,Under,,151.5,-115,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,unibet_nl,h2h,California Golden Bears,,,330,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,unibet_nl,h2h,Vanderbilt Commodores,,,-455,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,unibet_nl,spreads,California Golden Bears,,8.5,-109,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,unibet_nl,spreads,Vanderbilt Commodores,,-8.5,-114,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,unibet_nl,totals,Over,,151.5,-109,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,unibet_nl,totals,Under,,151.5,-114,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,unibet_se,h2h,California Golden Bears,,,325,2026-12-06T22:56:22Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,unibet_se,h2h,Vanderbilt Commodores,,,-500,2026-12-06T22:56:22Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,unibet_se,spreads,California Golden Bears,,8.5,-109,2026-12-06T22:56:22Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,unibet_se,spreads,Vanderbilt Commodores,,-8.5,-114,2026-12-06T22:56:22Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betrivers,h2h,California Golden Bears,,,330,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betrivers,h2h,Vanderbilt Commodores,,,-455,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betrivers,spreads,California Golden Bears,,8.5,-109,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betrivers,spreads,Vanderbilt Commodores,,-8.5,-114,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betrivers,totals,Over,,151.5,-109,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betrivers,totals,Under,,151.5,-114,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,leovegas_se,h2h,California Golden Bears,,,325,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,leovegas_se,h2h,Vanderbilt Commodores,,,-500,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,leovegas_se,spreads,California Golden Bears,,8.5,-112,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,leovegas_se,spreads,Vanderbilt Commodores,,-8.5,-117,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betanysports,h2h,California Golden Bears,,,335,2026-12-06T22:56:36Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betanysports,h2h,Vanderbilt Commodores,,,-425,2026-12-06T22:56:36Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betanysports,spreads,California Golden Bears,,9.0,-110,2026-12-06T22:56:36Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betanysports,spreads,Vanderbilt Commodores,,-9.0,-110,2026-12-06T22:56:36Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betanysports,totals,Over,,151.5,-110,2026-12-06T22:56:36Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betanysports,totals,Under,,151.5,-110,2026-12-06T22:56:36Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,circasports,h2h,California Golden Bears,,,340,2026-12-06T22:56:10Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,circasports,h2h,Vanderbilt Commodores,,,-420,2026-12-06T22:56:10Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,circasports,spreads,California Golden Bears,,9.0,-110,2026-12-06T22:56:10Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,circasports,spreads,Vanderbilt Commodores,,-9.0,-110,2026-12-06T22:56:10Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,circasports,totals,Over,,151.5,-110,2026-12-06T22:56:10Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,circasports,totals,Under,,151.5,-110,2026-12-06T22:56:10Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betfair_ex_eu,h2h,California Golden Bears,,,350,2026-12-06T22:56:42Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betfair_ex_eu,h2h,Vanderbilt Commodores,,,-400,2026-12-06T22:56:42Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betfair_ex_eu,h2h_lay,California Golden Bears,,,390,2026-12-06T22:56:42Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betfair_ex_eu,h2h_lay,Vanderbilt Commodores,,,-357,2026-12-06T22:56:42Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,pinnacle,h2h,California Golden Bears,,,346,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,pinnacle,h2h,Vanderbilt Commodores,,,-438,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,pinnacle,spreads,California Golden Bears,,9.0,-110,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,pinnacle,spreads,Vanderbilt Commodores,,-9.0,-106,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,pinnacle,totals,Over,,151.0,-105,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,pinnacle,totals,Under,,151.0,-115,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,everygame,h2h,California Golden Bears,,,330,2026-12-06T22:53:59Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,everygame,h2h,Vanderbilt Commodores,,,-420,2026-12-06T22:53:59Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,everygame,spreads,California Golden Bears,,9.0,-110,2026-12-06T22:53:59Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,everygame,spreads,Vanderbilt Commodores,,-9.0,-110,2026-12-06T22:53:59Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,everygame,totals,Over,,151.5,-110,2026-12-06T22:53:59Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,everygame,totals,Under,,151.5,-110,2026-12-06T22:53:59Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,mybookieag,h2h,California Golden Bears,,,330,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,mybookieag,h2h,Vanderbilt Commodores,,,-450,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,mybookieag,spreads,California Golden Bears,,9.0,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,mybookieag,spreads,Vanderbilt Commodores,,-9.0,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,mybookieag,totals,Over,,151.0,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,mybookieag,totals,Under,,151.0,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betsson,h2h,California Golden Bears,,,325,2026-12-06T22:56:50Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,betsson,h2h,Vanderbilt Commodores,,,-500,2026-12-06T22:56:50Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,nordicbet,h2h,California Golden Bears,,,325,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,nordicbet,h2h,Vanderbilt Commodores,,,-500,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,nordicbet,spreads,California Golden Bears,,9.5,-125,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,nordicbet,spreads,Vanderbilt Commodores,,-9.5,-111,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,nordicbet,totals,Over,,151.5,-114,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,nordicbet,totals,Under,,151.5,-122,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,williamhill,h2h,California Golden Bears,,,300,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,williamhill,h2h,Vanderbilt Commodores,,,-450,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,williamhill,spreads,California Golden Bears,,9.5,-138,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,williamhill,spreads,Vanderbilt Commodores,,-9.5,100,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,williamhill,totals,Over,,150.5,-125,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-07T01:00:00Z,California Golden Bears,Vanderbilt Commodores,williamhill,totals,Under,,150.5,-110,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,fanduel,h2h,Indiana Hoosiers,,,126,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,fanduel,h2h,Iowa Hawkeyes,,,-150,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,fanduel,spreads,Indiana Hoosiers,,3.5,-115,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,fanduel,spreads,Iowa Hawkeyes,,-3.5,-105,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,fanduel,totals,Over,,139.5,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,fanduel,totals,Under,,139.5,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,sport888,h2h,Indiana Hoosiers,,,120,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,sport888,h2h,Iowa Hawkeyes,,,-163,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,sport888,spreads,Indiana Hoosiers,,2.5,-118,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,sport888,spreads,Iowa Hawkeyes,,-2.5,-118,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,sport888,totals,Over,,139.5,-125,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,sport888,totals,Under,,139.5,-110,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,fanatics,h2h,Indiana Hoosiers,,,130,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,fanatics,h2h,Iowa Hawkeyes,,,-155,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,fanatics,spreads,Indiana Hoosiers,,3.0,-110,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,fanatics,spreads,Iowa Hawkeyes,,-3.0,-110,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,fanatics,totals,Over,,140.0,-110,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,fanatics,totals,Under,,140.0,-110,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,betonlineag,spreads,Indiana Hoosiers,,3.0,-107,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,betonlineag,spreads,Iowa Hawkeyes,,-3.0,-113,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,betonlineag,totals,Over,,140.0,-110,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,betonlineag,totals,Under,,140.0,-110,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,lowvig,spreads,Indiana Hoosiers,,3.0,-103,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,lowvig,spreads,Iowa Hawkeyes,,-3.0,-109,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,lowvig,totals,Over,,140.0,-108,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,lowvig,totals,Under,,140.0,-108,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,betsson,h2h,Indiana Hoosiers,,,118,2026-12-06T22:56:50Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,betsson,h2h,Iowa Hawkeyes,,,-159,2026-12-06T22:56:50Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,draftkings,h2h,Indiana Hoosiers,,,130,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,draftkings,h2h,Iowa Hawkeyes,,,-155,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,draftkings,spreads,Indiana Hoosiers,,3.5,-112,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,draftkings,spreads,Iowa Hawkeyes,,-3.5,-108,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,draftkings,totals,Over,,140.5,-105,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,draftkings,totals,Under,,140.5,-115,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,gtbets,spreads,Indiana Hoosiers,,3.0,-104,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,gtbets,spreads,Iowa Hawkeyes,,-3.0,-114,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,gtbets,totals,Over,,140.0,-109,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,gtbets,totals,Under,,140.0,-109,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,onexbet,h2h,Indiana Hoosiers,,,119,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,onexbet,h2h,Iowa Hawkeyes,,,-156,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,onexbet,spreads,Indiana Hoosiers,,3.5,-125,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,onexbet,spreads,Iowa Hawkeyes,,-3.5,-110,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,onexbet,totals,Over,,139.5,-120,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,onexbet,totals,Under,,139.5,-120,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,williamhill_us,h2h,Indiana Hoosiers,,,130,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,williamhill_us,h2h,Iowa Hawkeyes,,,-155,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,williamhill_us,spreads,Indiana Hoosiers,,3.5,-110,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,williamhill_us,spreads,Iowa Hawkeyes,,-3.5,-110,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,williamhill_us,totals,Over,,140.0,-110,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,williamhill_us,totals,Under,,140.0,-110,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,nordicbet,h2h,Indiana Hoosiers,,,118,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,nordicbet,h2h,Iowa Hawkeyes,,,-159,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,nordicbet,spreads,Indiana Hoosiers,,2.5,-118,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,nordicbet,spreads,Iowa Hawkeyes,,-2.5,-118,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,nordicbet,totals,Over,,139.5,-122,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,nordicbet,totals,Under,,139.5,-114,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,betmgm,h2h,Indiana Hoosiers,,,135,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,betmgm,h2h,Iowa Hawkeyes,,,-160,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,betmgm,spreads,Indiana Hoosiers,,3.5,-110,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,betmgm,spreads,Iowa Hawkeyes,,-3.5,-110,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,betmgm,totals,Over,,139.5,-115,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,betmgm,totals,Under,,139.5,-105,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,williamhill,h2h,Indiana Hoosiers,,,120,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,williamhill,h2h,Iowa Hawkeyes,,,-162,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,williamhill,spreads,Indiana Hoosiers,,2.5,-118,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,williamhill,spreads,Iowa Hawkeyes,,-2.5,-118,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,williamhill,totals,Over,,139.5,-125,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,193bbfbe065a4824565bc1c1bcce5450,2026-12-08T00:00:00Z,Iowa Hawkeyes,Indiana Hoosiers,williamhill,totals,Under,,139.5,-110,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,betonlineag,spreads,Ole Miss Rebels,,-24.0,-115,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,betonlineag,spreads,William & Mary Tribe,,24.0,-105,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,betonlineag,totals,Over,,158.0,-115,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,betonlineag,totals,Under,,158.0,-105,2026-12-06T22:56:14Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,lowvig,spreads,Ole Miss Rebels,,-24.0,-111,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,lowvig,spreads,William & Mary Tribe,,24.0,-101,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,lowvig,totals,Over,,158.0,-113,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,lowvig,totals,Under,,158.0,-103,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,draftkings,spreads,Ole Miss Rebels,,-24.5,-109,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,draftkings,spreads,William & Mary Tribe,,24.5,-111,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,draftkings,totals,Over,,158.5,-110,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,draftkings,totals,Under,,158.5,-110,2026-12-06T22:56:08Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,gtbets,spreads,Ole Miss Rebels,,-24.0,-114,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,gtbets,spreads,William & Mary Tribe,,24.0,-104,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,gtbets,totals,Over,,158.0,-114,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,gtbets,totals,Under,,158.0,-104,2026-12-06T22:56:23Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,fanatics,h2h,Ole Miss Rebels,,,-10000,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,fanatics,h2h,William & Mary Tribe,,,3500,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,fanatics,spreads,Ole Miss Rebels,,-24.5,-105,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,fanatics,spreads,William & Mary Tribe,,24.5,-115,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,fanatics,totals,Over,,158.5,-110,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,fanatics,totals,Under,,158.5,-110,2026-12-06T22:56:43Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,onexbet,spreads,Ole Miss Rebels,,-24.5,-127,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,onexbet,spreads,William & Mary Tribe,,24.5,-127,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,onexbet,totals,Over,,158.5,-127,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,onexbet,totals,Under,,158.5,-127,2026-12-06T22:56:45Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,betmgm,spreads,Ole Miss Rebels,,-24.5,-115,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,betmgm,spreads,William & Mary Tribe,,24.5,-105,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,betmgm,totals,Over,,158.5,-110,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,betmgm,totals,Under,,158.5,-110,2026-12-06T22:56:51Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,williamhill_us,spreads,Ole Miss Rebels,,-24.5,-110,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,williamhill_us,spreads,William & Mary Tribe,,24.5,-110,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,williamhill_us,totals,Over,,158.5,-110,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,williamhill_us,totals,Under,,158.5,-110,2026-12-06T22:55:56Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,sport888,h2h,Ole Miss Rebels,,,-20000,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,sport888,h2h,William & Mary Tribe,,,2000,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,sport888,spreads,Ole Miss Rebels,,-24.5,-118,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,sport888,spreads,William & Mary Tribe,,24.5,-118,2026-12-06T22:56:09Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,nordicbet,h2h,Ole Miss Rebels,,,-10000,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,nordicbet,h2h,William & Mary Tribe,,,1100,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,nordicbet,spreads,Ole Miss Rebels,,-24.5,-118,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,nordicbet,spreads,William & Mary Tribe,,24.5,-118,2026-12-06T22:56:32Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,betsson,h2h,Ole Miss Rebels,,,-10000,2026-12-06T22:56:50Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,betsson,h2h,William & Mary Tribe,,,1100,2026-12-06T22:56:50Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,williamhill,h2h,Ole Miss Rebels,,,-15000,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,williamhill,h2h,William & Mary Tribe,,,2000,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,williamhill,spreads,Ole Miss Rebels,,-25.5,-138,2026-12-06T22:56:11Z
+2026-12-06T22:56:53Z,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-08T01:00:00Z,Ole Miss Rebels,William & Mary Tribe,williamhill,spreads,William & Mary Tribe,,25.5,100,2026-12-06T22:56:11Z
