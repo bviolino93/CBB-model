@@ -10,16 +10,16 @@
    "commence": "2026-12-17 23:00:00+00:00",
    "tip_et": "6:00 PM",
    "line": {
-    "home_margin": 9.5,
-    "spread": -9.5,
+    "home_margin": 8.5,
+    "spread": -8.5,
     "total": 153.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
-    "margin": 7.6,
+    "margin": 7.7,
     "total": 152.2,
     "home_pts": 79.9,
-    "away_pts": 72.3
+    "away_pts": 72.2
    },
    "matchup": {
     "pace": 71.2,
@@ -91,14 +91,14 @@
    "a_card": false,
    "notes": [],
    "call": {
-    "adj_margin": 7.6,
+    "adj_margin": 7.7,
     "adj_total": 152.2,
     "fatigue": [],
     "spread": {
      "side": "Illinois State Redbirds",
-     "line": 9.5,
+     "line": 8.5,
      "confidence": 1,
-     "why": "projection Murray State Racers +7.6 vs line +9.5; against: recent margins favour the other side"
+     "why": "projection Murray State Racers +7.7 vs line +8.5; against: recent margins favour the other side"
     },
     "total": {
      "side": "Under",
@@ -120,7 +120,7 @@
     "home_margin": 1.5,
     "spread": -1.5,
     "total": 136.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 2.4,
@@ -226,13 +226,13 @@
    "line": {
     "home_margin": 20.5,
     "spread": -20.5,
-    "total": 134.5,
-    "provider": "Draft Kings"
+    "total": 135.5,
+    "provider": "DraftKings"
    },
    "projection": {
-    "margin": 19.3,
+    "margin": 19.2,
     "total": 139.4,
-    "home_pts": 79.4,
+    "home_pts": 79.3,
     "away_pts": 60.1
    },
    "matchup": {
@@ -305,18 +305,18 @@
    "a_card": false,
    "notes": [],
    "call": {
-    "adj_margin": 19.3,
+    "adj_margin": 19.2,
     "adj_total": 139.4,
     "fatigue": [],
     "spread": {
      "side": "Coppin State Eagles",
      "line": 20.5,
      "confidence": 1,
-     "why": "projection Liberty Flames +19.3 vs line +20.5; against: recent margins favour the other side; against: big-line underdog"
+     "why": "projection Liberty Flames +19.2 vs line +20.5; against: recent margins favour the other side; against: big-line underdog"
     },
     "total": {
      "side": "Over",
-     "line": 134.5,
+     "line": 135.5,
      "confidence": 1,
      "why": "adjusted total 139.4 (model 139.4)"
     }
@@ -334,7 +334,7 @@
     "home_margin": 43.5,
     "spread": -43.5,
     "total": 164.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 31.3,
@@ -443,14 +443,14 @@
    "line": {
     "home_margin": 34.5,
     "spread": -34.5,
-    "total": 144.5,
-    "provider": "Draft Kings"
+    "total": 143.5,
+    "provider": "DraftKings"
    },
    "projection": {
-    "margin": 34.2,
+    "margin": 34.1,
     "total": 145.5,
     "home_pts": 89.8,
-    "away_pts": 55.6
+    "away_pts": 55.7
    },
    "matchup": {
     "pace": 70.1,
@@ -524,18 +524,18 @@
     "Nebraska Cornhuskers has 3 more days of rest"
    ],
    "call": {
-    "adj_margin": 34.2,
+    "adj_margin": 34.1,
     "adj_total": 145.5,
     "fatigue": [],
     "spread": {
      "side": "Mount St. Mary's Mountaineers",
      "line": 34.5,
      "confidence": 1,
-     "why": "projection Nebraska Cornhuskers +34.2 vs line +34.5; against: recent margins favour the other side; against: less rest; against: big-line underdog"
+     "why": "projection Nebraska Cornhuskers +34.1 vs line +34.5; against: recent margins favour the other side; against: less rest; against: big-line underdog"
     },
     "total": {
      "side": "Over",
-     "line": 144.5,
+     "line": 143.5,
      "confidence": 1,
      "why": "adjusted total 145.5 (model 145.5)"
     }
@@ -553,10 +553,10 @@
     "home_margin": 5.5,
     "spread": -5.5,
     "total": 149.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
-    "margin": 4.2,
+    "margin": 4.1,
     "total": 150.9,
     "home_pts": 77.5,
     "away_pts": 73.4
@@ -633,14 +633,14 @@
     "UAB Blazers has 3 more days of rest"
    ],
    "call": {
-    "adj_margin": 4.2,
+    "adj_margin": 4.1,
     "adj_total": 150.9,
     "fatigue": [],
     "spread": {
      "side": "Middle Tennessee Blue Raiders",
      "line": 5.5,
      "confidence": 1,
-     "why": "projection UAB Blazers +4.2 vs line +5.5; against: less rest"
+     "why": "projection UAB Blazers +4.1 vs line +5.5; against: less rest"
     },
     "total": {
      "side": "Over",
@@ -662,7 +662,7 @@
     "home_margin": 6.5,
     "spread": -6.5,
     "total": 144.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 3.4,
@@ -771,7 +771,7 @@
     "home_margin": 35.5,
     "spread": -35.5,
     "total": 147.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 21.7,
@@ -881,7 +881,7 @@
     "home_margin": 1.5,
     "spread": -1.5,
     "total": 149.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 2.6,
@@ -985,13 +985,13 @@
    "commence": "2026-12-18 01:30:00+00:00",
    "tip_et": "8:30 PM",
    "line": {
-    "home_margin": 8.5,
-    "spread": -8.5,
+    "home_margin": 9.5,
+    "spread": -9.5,
     "total": 143.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
-    "margin": 15.2,
+    "margin": 15.1,
     "total": 148.7,
     "home_pts": 81.9,
     "away_pts": 66.8
@@ -1063,21 +1063,20 @@
     "home_n": 10.0,
     "away_n": 11.0
    },
-   "a_card": true,
+   "a_card": false,
    "notes": [
-    "Our projection is 6.7 pts better for Houston Christian Huskies than the line",
-    "Our total is 5.2 over the line",
-    "Backtested A rule fires (low/mixed tier, 6+ gap, favourite, line under 15: 56.6% on unseen seasons)"
+    "Our projection is 5.6 pts better for Houston Christian Huskies than the line",
+    "Our total is 5.2 over the line"
    ],
    "call": {
-    "adj_margin": 15.2,
+    "adj_margin": 15.1,
     "adj_total": 148.7,
     "fatigue": [],
     "spread": {
      "side": "Houston Christian Huskies",
-     "line": -8.5,
-     "confidence": 3,
-     "why": "projection Houston Christian Huskies +15.2 vs line +8.5; recent margins favour our side; backtested A rule"
+     "line": -9.5,
+     "confidence": 2,
+     "why": "projection Houston Christian Huskies +15.1 vs line +9.5; recent margins favour our side"
     },
     "total": {
      "side": "Over",
@@ -1096,10 +1095,10 @@
    "commence": "2026-12-18 02:00:00+00:00",
    "tip_et": "9:00 PM",
    "line": {
-    "home_margin": 25.5,
-    "spread": -25.5,
-    "total": 143.5,
-    "provider": "Draft Kings"
+    "home_margin": 24.5,
+    "spread": -24.5,
+    "total": 142.5,
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 19.0,
@@ -1177,7 +1176,7 @@
    "a_card": false,
    "notes": [
     "Oklahoma Sooners has 3 more days of rest",
-    "Our projection is 6.5 pts better for Jackson State Tigers than the line"
+    "Our projection is 5.5 pts better for Jackson State Tigers than the line"
    ],
    "call": {
     "adj_margin": 19.0,
@@ -1185,13 +1184,13 @@
     "fatigue": [],
     "spread": {
      "side": "Jackson State Tigers",
-     "line": 25.5,
+     "line": 24.5,
      "confidence": 1,
-     "why": "projection Oklahoma Sooners +19.0 vs line +25.5; against: recent margins favour the other side; against: less rest; against: big-line underdog"
+     "why": "projection Oklahoma Sooners +19.0 vs line +24.5; against: recent margins favour the other side; against: less rest; against: big-line underdog"
     },
     "total": {
      "side": "Over",
-     "line": 143.5,
+     "line": 142.5,
      "confidence": 1,
      "why": "adjusted total 144.1 (model 144.1)"
     }
@@ -1209,10 +1208,10 @@
     "home_margin": 5.5,
     "spread": -5.5,
     "total": 146.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
-    "margin": 2.9,
+    "margin": 2.8,
     "total": 146.1,
     "home_pts": 74.5,
     "away_pts": 71.6
@@ -1289,14 +1288,14 @@
     "Idaho State Bengals has 2 more days of rest"
    ],
    "call": {
-    "adj_margin": 2.9,
+    "adj_margin": 2.8,
     "adj_total": 146.1,
     "fatigue": [],
     "spread": {
      "side": "Idaho State Bengals",
      "line": 5.5,
      "confidence": 1,
-     "why": "projection UC Davis Aggies +2.9 vs line +5.5; against: recent margins favour the other side; note: rest edge (not counted)"
+     "why": "projection UC Davis Aggies +2.8 vs line +5.5; against: recent margins favour the other side; note: rest edge (not counted)"
     },
     "total": {
      "side": "Under",
@@ -1318,13 +1317,13 @@
     "home_margin": 24.5,
     "spread": -24.5,
     "total": 140.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
-    "margin": 14.6,
+    "margin": 14.7,
     "total": 141.2,
     "home_pts": 77.9,
-    "away_pts": 63.3
+    "away_pts": 63.2
    },
    "matchup": {
     "pace": 65.6,
@@ -1395,17 +1394,17 @@
    },
    "a_card": false,
    "notes": [
-    "Our projection is 9.9 pts better for Bethune-Cookman Wildcats than the line"
+    "Our projection is 9.8 pts better for Bethune-Cookman Wildcats than the line"
    ],
    "call": {
-    "adj_margin": 14.6,
+    "adj_margin": 14.7,
     "adj_total": 141.2,
     "fatigue": [],
     "spread": {
      "side": "Bethune-Cookman Wildcats",
      "line": 24.5,
      "confidence": 1,
-     "why": "projection Iowa Hawkeyes +14.6 vs line +24.5; against: recent margins favour the other side; against: big-line underdog"
+     "why": "projection Iowa Hawkeyes +14.7 vs line +24.5; against: recent margins favour the other side; against: big-line underdog"
     },
     "total": {
      "side": "Over",
@@ -1427,13 +1426,13 @@
     "home_margin": 22.5,
     "spread": -22.5,
     "total": 158.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
-    "margin": 17.9,
+    "margin": 18.0,
     "total": 155.1,
     "home_pts": 86.5,
-    "away_pts": 68.6
+    "away_pts": 68.5
    },
    "matchup": {
     "pace": 69.6,
@@ -1504,17 +1503,17 @@
    },
    "a_card": false,
    "notes": [
-    "Our projection is 4.6 pts better for Cleveland State Vikings than the line"
+    "Our projection is 4.5 pts better for Cleveland State Vikings than the line"
    ],
    "call": {
-    "adj_margin": 17.9,
+    "adj_margin": 18.0,
     "adj_total": 155.1,
     "fatigue": [],
     "spread": {
      "side": "Cleveland State Vikings",
      "line": 22.5,
      "confidence": 1,
-     "why": "projection Oregon State Beavers +17.9 vs line +22.5; against: recent margins favour the other side; against: big-line underdog"
+     "why": "projection Oregon State Beavers +18.0 vs line +22.5; against: recent margins favour the other side; against: big-line underdog"
     },
     "total": {
      "side": "Under",
