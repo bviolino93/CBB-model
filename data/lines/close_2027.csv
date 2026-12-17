@@ -3727,3 +3727,31 @@ snapshot_utc,event_id,commence_time,home_team,away_team,book,market,outcome,play
 2026-12-16T22:54:38Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,pinnacle,spreads,Southern Jaguars,,27.0,-105,2026-12-16T22:54:35Z
 2026-12-16T22:54:38Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,pinnacle,totals,Over,,153.5,-110,2026-12-16T22:54:35Z
 2026-12-16T22:54:38Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,pinnacle,totals,Under,,153.5,-110,2026-12-16T22:54:35Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,betonlineag,spreads,Oregon Ducks,,-28.0,-110,2026-12-17T03:01:47Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,betonlineag,spreads,Southern Jaguars,,28.0,-110,2026-12-17T03:01:47Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,betonlineag,totals,Over,,154.5,-115,2026-12-17T03:01:47Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,betonlineag,totals,Under,,154.5,-105,2026-12-17T03:01:47Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,lowvig,spreads,Oregon Ducks,,-28.0,-106,2026-12-17T03:01:16Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,lowvig,spreads,Southern Jaguars,,28.0,-106,2026-12-17T03:01:16Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,lowvig,totals,Over,,154.5,-113,2026-12-17T03:01:16Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,lowvig,totals,Under,,154.5,-103,2026-12-17T03:01:16Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,fanduel,spreads,Oregon Ducks,,-27.5,-110,2026-12-17T03:01:29Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,fanduel,spreads,Southern Jaguars,,27.5,-110,2026-12-17T03:01:29Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,fanduel,totals,Over,,154.5,-115,2026-12-17T03:01:29Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,fanduel,totals,Under,,154.5,-105,2026-12-17T03:01:29Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,draftkings,spreads,Oregon Ducks,,-27.5,-105,2026-12-17T03:01:15Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,draftkings,spreads,Southern Jaguars,,27.5,-116,2026-12-17T03:01:15Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,draftkings,totals,Over,,155.5,-108,2026-12-17T03:01:15Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,draftkings,totals,Under,,155.5,-112,2026-12-17T03:01:15Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,betmgm,spreads,Oregon Ducks,,-27.5,-110,2026-12-17T03:01:11Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,betmgm,spreads,Southern Jaguars,,27.5,-110,2026-12-17T03:01:11Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,betmgm,totals,Over,,155.5,-105,2026-12-17T03:01:11Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,betmgm,totals,Under,,155.5,-115,2026-12-17T03:01:11Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,williamhill_us,spreads,Oregon Ducks,,-27.5,-110,2026-12-17T03:01:49Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,williamhill_us,spreads,Southern Jaguars,,27.5,-110,2026-12-17T03:01:49Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,williamhill_us,totals,Over,,155.5,-110,2026-12-17T03:01:49Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,williamhill_us,totals,Under,,155.5,-110,2026-12-17T03:01:49Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,pinnacle,spreads,Oregon Ducks,,-27.5,-108,2026-12-17T03:01:40Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,pinnacle,spreads,Southern Jaguars,,27.5,-108,2026-12-17T03:01:40Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,pinnacle,totals,Over,,156.0,-107,2026-12-17T03:01:40Z
+2026-12-17T03:01:54Z,bcf875df0c5d4bfa6c27654eead8bec2,2026-12-17T03:30:00Z,Oregon Ducks,Southern Jaguars,pinnacle,totals,Under,,156.0,-114,2026-12-17T03:01:40Z
