@@ -470,7 +470,7 @@
     "home_margin": -2.5,
     "spread": 2.5,
     "total": 147.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -1.2,
@@ -577,7 +577,7 @@
     "home_margin": -16.5,
     "spread": 16.5,
     "total": 154.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -11.6,
@@ -687,7 +687,7 @@
     "home_margin": 7.5,
     "spread": -7.5,
     "total": 150.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 10.8,
@@ -794,7 +794,7 @@
     "home_margin": 4.5,
     "spread": -4.5,
     "total": 141.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 1.1,
@@ -901,7 +901,7 @@
     "home_margin": -14.5,
     "spread": 14.5,
     "total": 163.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -8.8,
@@ -1011,7 +1011,7 @@
     "home_margin": 13.5,
     "spread": -13.5,
     "total": 153.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 15.6,
@@ -1118,7 +1118,7 @@
     "home_margin": 13.5,
     "spread": -13.5,
     "total": 142.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 5.4,
@@ -1227,7 +1227,7 @@
     "home_margin": 23.5,
     "spread": -23.5,
     "total": 138.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 18.6,
@@ -1337,7 +1337,7 @@
     "home_margin": -1.5,
     "spread": 1.5,
     "total": 150.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -0.6,
@@ -1445,8 +1445,8 @@
    "line": {
     "home_margin": 8.5,
     "spread": -8.5,
-    "total": 151.5,
-    "provider": "Draft Kings"
+    "total": 150.5,
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 10.7,
@@ -1535,7 +1535,7 @@
     },
     "total": {
      "side": "Over",
-     "line": 151.5,
+     "line": 150.5,
      "confidence": 1,
      "why": "adjusted total 153.6 (model 153.6)"
     }
@@ -1553,7 +1553,7 @@
     "home_margin": 5.5,
     "spread": -5.5,
     "total": 154.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 7.3,
@@ -1660,7 +1660,7 @@
     "home_margin": 6.5,
     "spread": -6.5,
     "total": 148.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 1.2,
@@ -1769,7 +1769,7 @@
     "home_margin": 8.5,
     "spread": -8.5,
     "total": 164.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 7.4,
@@ -1878,7 +1878,7 @@
     "home_margin": 3.5,
     "spread": -3.5,
     "total": 159.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 6.7,
@@ -1985,7 +1985,7 @@
     "home_margin": 10.5,
     "spread": -10.5,
     "total": 144.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 12.4,
@@ -2094,7 +2094,7 @@
     "home_margin": 4.5,
     "spread": -4.5,
     "total": 148.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 5.7,
@@ -2203,7 +2203,7 @@
     "home_margin": -1.5,
     "spread": 1.5,
     "total": 152.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -2.2,
@@ -2310,7 +2310,7 @@
     "home_margin": 23.5,
     "spread": -23.5,
     "total": 136.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 20.0,
@@ -2417,7 +2417,7 @@
     "home_margin": 13.5,
     "spread": -13.5,
     "total": 126.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 14.4,
@@ -2524,7 +2524,7 @@
     "home_margin": -4.5,
     "spread": 4.5,
     "total": 133.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -1.1,
@@ -2631,7 +2631,7 @@
     "home_margin": 19.5,
     "spread": -19.5,
     "total": 145.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 23.7,
@@ -2740,7 +2740,7 @@
     "home_margin": 14.5,
     "spread": -14.5,
     "total": 151.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 5.9,
@@ -2850,7 +2850,7 @@
     "home_margin": 1.5,
     "spread": -1.5,
     "total": 151.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -0.8,
@@ -2957,7 +2957,7 @@
     "home_margin": 13.5,
     "spread": -13.5,
     "total": 135.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 16.9,
@@ -3064,7 +3064,7 @@
     "home_margin": 12.5,
     "spread": -12.5,
     "total": 162.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 16.5,
@@ -3173,7 +3173,7 @@
     "home_margin": -1.5,
     "spread": 1.5,
     "total": 148.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 1.5,
@@ -3280,7 +3280,7 @@
     "home_margin": 5.5,
     "spread": -5.5,
     "total": 148.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -0.3,
@@ -3389,7 +3389,7 @@
     "home_margin": -1.5,
     "spread": 1.5,
     "total": 146.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -0.7,
@@ -3496,7 +3496,7 @@
     "home_margin": 5.5,
     "spread": -5.5,
     "total": 141.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 3.2,
@@ -3603,7 +3603,7 @@
     "home_margin": -2.5,
     "spread": 2.5,
     "total": 150.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -3.6,
@@ -3712,7 +3712,7 @@
     "home_margin": 13.5,
     "spread": -13.5,
     "total": 177.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 13.6,
@@ -3819,7 +3819,7 @@
     "home_margin": -7.5,
     "spread": 7.5,
     "total": 163.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -7.5,
@@ -3928,7 +3928,7 @@
     "home_margin": 13.5,
     "spread": -13.5,
     "total": 145.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 9.7,
@@ -4037,7 +4037,7 @@
     "home_margin": 5.5,
     "spread": -5.5,
     "total": 130.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 3.6,
@@ -4144,7 +4144,7 @@
     "home_margin": -6.5,
     "spread": 6.5,
     "total": 156.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -4.5,
@@ -4251,7 +4251,7 @@
     "home_margin": -6.5,
     "spread": 6.5,
     "total": 141.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -4.5,
@@ -4358,7 +4358,7 @@
     "home_margin": 2.5,
     "spread": -2.5,
     "total": 130.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 1.6,
@@ -4467,7 +4467,7 @@
     "home_margin": 4.5,
     "spread": -4.5,
     "total": 151.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 6.4,
@@ -4576,7 +4576,7 @@
     "home_margin": -2.5,
     "spread": 2.5,
     "total": 132.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -2.4,
@@ -4685,7 +4685,7 @@
     "home_margin": 9.5,
     "spread": -9.5,
     "total": 143.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 7.8,
@@ -4792,7 +4792,7 @@
     "home_margin": -6.5,
     "spread": 6.5,
     "total": 165.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -3.8,
@@ -4899,7 +4899,7 @@
     "home_margin": 6.5,
     "spread": -6.5,
     "total": 144.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 9.6,
@@ -5006,7 +5006,7 @@
     "home_margin": 8.5,
     "spread": -8.5,
     "total": 138.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 9.4,
@@ -5115,7 +5115,7 @@
     "home_margin": 1.5,
     "spread": -1.5,
     "total": 137.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -0.1,
@@ -5224,7 +5224,7 @@
     "home_margin": 1.5,
     "spread": -1.5,
     "total": 158.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 0.6,
@@ -5331,7 +5331,7 @@
     "home_margin": 6.5,
     "spread": -6.5,
     "total": 154.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 5.2,
@@ -5438,7 +5438,7 @@
     "home_margin": 27.5,
     "spread": -27.5,
     "total": 150.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 22.0,
@@ -5548,7 +5548,7 @@
     "home_margin": -2.5,
     "spread": 2.5,
     "total": 152.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -1.5,
@@ -5657,7 +5657,7 @@
     "home_margin": 6.5,
     "spread": -6.5,
     "total": 151.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 13.2,
@@ -5767,8 +5767,8 @@
    "line": {
     "home_margin": 5.5,
     "spread": -5.5,
-    "total": 144.5,
-    "provider": "Draft Kings"
+    "total": 143.5,
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 7.1,
@@ -5857,7 +5857,7 @@
     },
     "total": {
      "side": "Over",
-     "line": 144.5,
+     "line": 143.5,
      "confidence": 1,
      "why": "adjusted total 146.1 (model 146.1)"
     }
@@ -5875,7 +5875,7 @@
     "home_margin": -8.5,
     "spread": 8.5,
     "total": 134.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -3.6,
@@ -5985,7 +5985,7 @@
     "home_margin": 33.5,
     "spread": -33.5,
     "total": 145.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 23.6,
@@ -6094,7 +6094,7 @@
     "home_margin": 4.5,
     "spread": -4.5,
     "total": 156.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 4.3,
@@ -6201,7 +6201,7 @@
     "home_margin": 4.5,
     "spread": -4.5,
     "total": 156.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 4.1,
@@ -6310,7 +6310,7 @@
     "home_margin": -1.5,
     "spread": 1.5,
     "total": 150.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 0.0,
@@ -6417,7 +6417,7 @@
     "home_margin": 4.5,
     "spread": -4.5,
     "total": 139.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 3.7,
@@ -6526,7 +6526,7 @@
     "home_margin": 35.5,
     "spread": -35.5,
     "total": 148.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 33.6,
@@ -6635,7 +6635,7 @@
     "home_margin": 6.5,
     "spread": -6.5,
     "total": 139.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 2.9,
@@ -6742,7 +6742,7 @@
     "home_margin": -1.5,
     "spread": 1.5,
     "total": 131.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -0.2,
@@ -6851,7 +6851,7 @@
     "home_margin": -1.5,
     "spread": 1.5,
     "total": 144.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -1.4,
@@ -6958,7 +6958,7 @@
     "home_margin": 8.5,
     "spread": -8.5,
     "total": 166.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 7.8,
@@ -7065,7 +7065,7 @@
     "home_margin": 2.5,
     "spread": -2.5,
     "total": 140.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 6.3,
@@ -7172,7 +7172,7 @@
     "home_margin": 6.5,
     "spread": -6.5,
     "total": 140.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 6.5,
@@ -7281,7 +7281,7 @@
     "home_margin": 1.5,
     "spread": -1.5,
     "total": 140.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 5.1,
@@ -7390,7 +7390,7 @@
     "home_margin": 6.5,
     "spread": -6.5,
     "total": 148.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 4.2,
@@ -7497,7 +7497,7 @@
     "home_margin": 6.5,
     "spread": -6.5,
     "total": 158.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 3.7,
@@ -7604,7 +7604,7 @@
     "home_margin": 4.5,
     "spread": -4.5,
     "total": 149.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -1.4,
@@ -7713,7 +7713,7 @@
     "home_margin": 5.5,
     "spread": -5.5,
     "total": 144.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 1.8,
@@ -7820,7 +7820,7 @@
     "home_margin": 4.5,
     "spread": -4.5,
     "total": 142.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 5.1,
@@ -7927,7 +7927,7 @@
     "home_margin": 5.5,
     "spread": -5.5,
     "total": 149.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 3.1,
@@ -8034,7 +8034,7 @@
     "home_margin": -1.5,
     "spread": 1.5,
     "total": 151.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -3.6,
@@ -8141,7 +8141,7 @@
     "home_margin": -10.5,
     "spread": 10.5,
     "total": 149.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -7.8,
@@ -8251,7 +8251,7 @@
     "home_margin": -12.5,
     "spread": 12.5,
     "total": 153.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -7.2,
@@ -8360,7 +8360,7 @@
     "home_margin": 11.5,
     "spread": -11.5,
     "total": 145.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 9.2,
@@ -8467,7 +8467,7 @@
     "home_margin": 7.5,
     "spread": -7.5,
     "total": 139.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 7.6,
@@ -8574,7 +8574,7 @@
     "home_margin": 7.5,
     "spread": -7.5,
     "total": 148.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": 3.9,
@@ -8681,7 +8681,7 @@
     "home_margin": -7.5,
     "spread": 7.5,
     "total": 148.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -4.8,
@@ -8788,7 +8788,7 @@
     "home_margin": -5.5,
     "spread": 5.5,
     "total": 157.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    },
    "projection": {
     "margin": -4.9,
