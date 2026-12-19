@@ -4773,3 +4773,109 @@ snapshot_utc,event_id,commence_time,home_team,away_team,book,market,outcome,play
 2026-12-18T23:46:23Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,pinnacle,spreads,Southern Jaguars,,14.0,-101,2026-12-18T23:46:08Z
 2026-12-18T23:46:23Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,pinnacle,totals,Over,,144.5,-115,2026-12-18T23:46:08Z
 2026-12-18T23:46:23Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,pinnacle,totals,Under,,144.5,-105,2026-12-18T23:46:08Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,betonlineag,spreads,Iona Gaels,,21.0,-110,2026-12-19T02:44:16Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,betonlineag,spreads,Saint Mary's Gaels,,-21.0,-110,2026-12-19T02:44:16Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,betonlineag,totals,Over,,144.0,-110,2026-12-19T02:44:16Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,betonlineag,totals,Under,,144.0,-110,2026-12-19T02:44:16Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,lowvig,spreads,Iona Gaels,,21.0,-106,2026-12-19T02:43:29Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,lowvig,spreads,Saint Mary's Gaels,,-21.0,-106,2026-12-19T02:43:29Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,lowvig,totals,Over,,144.0,-108,2026-12-19T02:43:29Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,lowvig,totals,Under,,144.0,-108,2026-12-19T02:43:29Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,fanduel,spreads,Iona Gaels,,21.5,-110,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,fanduel,spreads,Saint Mary's Gaels,,-21.5,-110,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,fanduel,totals,Over,,144.5,-115,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,fanduel,totals,Under,,144.5,-105,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,draftkings,spreads,Iona Gaels,,21.5,-116,2026-12-19T02:43:47Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,draftkings,spreads,Saint Mary's Gaels,,-21.5,-105,2026-12-19T02:43:47Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,draftkings,totals,Over,,144.5,-104,2026-12-19T02:43:47Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,draftkings,totals,Under,,144.5,-116,2026-12-19T02:43:47Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,williamhill_us,spreads,Iona Gaels,,21.0,-110,2026-12-19T02:43:38Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,williamhill_us,spreads,Saint Mary's Gaels,,-21.0,-110,2026-12-19T02:43:38Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,williamhill_us,totals,Over,,145.0,-110,2026-12-19T02:43:38Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,williamhill_us,totals,Under,,145.0,-110,2026-12-19T02:43:38Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,betmgm,totals,Over,,144.5,-110,2026-12-19T02:42:42Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,betmgm,totals,Under,,144.5,-110,2026-12-19T02:42:42Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,pinnacle,spreads,Iona Gaels,,21.0,-104,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,pinnacle,spreads,Saint Mary's Gaels,,-21.0,-112,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,pinnacle,totals,Over,,145.5,-103,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,46febb90233375d1508b22fbc8ef2996,2026-12-19T03:00:00Z,Saint Mary's Gaels,Iona Gaels,pinnacle,totals,Under,,145.5,-117,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,betonlineag,spreads,New Mexico Lobos,,-5.0,-110,2026-12-19T02:44:16Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,betonlineag,spreads,UC Irvine Anteaters,,5.0,-110,2026-12-19T02:44:16Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,betonlineag,totals,Over,,149.5,-115,2026-12-19T02:44:16Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,betonlineag,totals,Under,,149.5,-105,2026-12-19T02:44:16Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,lowvig,spreads,New Mexico Lobos,,-5.0,-106,2026-12-19T02:43:29Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,lowvig,spreads,UC Irvine Anteaters,,5.0,-106,2026-12-19T02:43:29Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,lowvig,totals,Over,,149.5,-113,2026-12-19T02:43:29Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,lowvig,totals,Under,,149.5,-103,2026-12-19T02:43:29Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,fanduel,spreads,New Mexico Lobos,,-5.5,-106,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,fanduel,spreads,UC Irvine Anteaters,,5.5,-114,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,fanduel,totals,Over,,149.5,-110,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,fanduel,totals,Under,,149.5,-110,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,williamhill_us,spreads,New Mexico Lobos,,-5.0,-110,2026-12-19T02:43:38Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,williamhill_us,spreads,UC Irvine Anteaters,,5.0,-110,2026-12-19T02:43:38Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,williamhill_us,totals,Over,,150.0,-110,2026-12-19T02:43:38Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,williamhill_us,totals,Under,,150.0,-110,2026-12-19T02:43:38Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,draftkings,spreads,New Mexico Lobos,,-4.5,-117,2026-12-19T02:43:47Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,draftkings,spreads,UC Irvine Anteaters,,4.5,-104,2026-12-19T02:43:47Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,draftkings,totals,Over,,149.5,-115,2026-12-19T02:43:47Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,draftkings,totals,Under,,149.5,-105,2026-12-19T02:43:47Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,betmgm,spreads,New Mexico Lobos,,-4.5,-118,2026-12-19T02:42:42Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,betmgm,spreads,UC Irvine Anteaters,,4.5,-102,2026-12-19T02:42:42Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,betmgm,totals,Over,,149.5,-115,2026-12-19T02:42:42Z
+2026-12-19T02:44:16Z,64f7304dd5a2367d4f4327d48030b96f,2026-12-19T03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,betmgm,totals,Under,,149.5,-105,2026-12-19T02:42:42Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,betonlineag,spreads,San José St Spartans,,11.5,-115,2026-12-19T02:44:16Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,betonlineag,spreads,Stanford Cardinal,,-11.5,-105,2026-12-19T02:44:16Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,betonlineag,totals,Over,,143.5,-110,2026-12-19T02:44:16Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,betonlineag,totals,Under,,143.5,-110,2026-12-19T02:44:16Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,lowvig,spreads,San José St Spartans,,11.5,-111,2026-12-19T02:43:29Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,lowvig,spreads,Stanford Cardinal,,-11.5,-101,2026-12-19T02:43:29Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,lowvig,totals,Over,,143.5,-108,2026-12-19T02:43:29Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,lowvig,totals,Under,,143.5,-108,2026-12-19T02:43:29Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,fanduel,spreads,San José St Spartans,,11.5,-110,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,fanduel,spreads,Stanford Cardinal,,-11.5,-110,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,fanduel,totals,Over,,143.5,-110,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,fanduel,totals,Under,,143.5,-110,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,williamhill_us,spreads,San José St Spartans,,11.5,-110,2026-12-19T02:43:38Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,williamhill_us,spreads,Stanford Cardinal,,-11.5,-110,2026-12-19T02:43:38Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,williamhill_us,totals,Over,,143.0,-110,2026-12-19T02:43:38Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,williamhill_us,totals,Under,,143.0,-110,2026-12-19T02:43:38Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,draftkings,spreads,San José St Spartans,,11.5,-110,2026-12-19T02:43:47Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,draftkings,spreads,Stanford Cardinal,,-11.5,-110,2026-12-19T02:43:47Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,draftkings,totals,Over,,142.5,-113,2026-12-19T02:43:47Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,draftkings,totals,Under,,142.5,-107,2026-12-19T02:43:47Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,betmgm,spreads,San José St Spartans,,11.5,-115,2026-12-19T02:42:42Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,betmgm,spreads,Stanford Cardinal,,-11.5,-105,2026-12-19T02:42:42Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,betmgm,totals,Over,,142.5,-115,2026-12-19T02:42:42Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,betmgm,totals,Under,,142.5,-105,2026-12-19T02:42:42Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,pinnacle,spreads,San José St Spartans,,11.5,-114,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,pinnacle,spreads,Stanford Cardinal,,-11.5,-103,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,pinnacle,totals,Over,,142.5,-114,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,72176a8e6b8b224341dfc0a5823657ab,2026-12-19T03:00:00Z,Stanford Cardinal,San José St Spartans,pinnacle,totals,Under,,142.5,-106,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,betonlineag,spreads,Pacific Tigers,,-14.0,-105,2026-12-19T02:44:16Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,betonlineag,spreads,Southern Jaguars,,14.0,-115,2026-12-19T02:44:16Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,betonlineag,totals,Over,,144.5,-115,2026-12-19T02:44:16Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,betonlineag,totals,Under,,144.5,-105,2026-12-19T02:44:16Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,lowvig,spreads,Pacific Tigers,,-14.0,-101,2026-12-19T02:43:29Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,lowvig,spreads,Southern Jaguars,,14.0,-111,2026-12-19T02:43:29Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,lowvig,totals,Over,,144.5,-113,2026-12-19T02:43:29Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,lowvig,totals,Under,,144.5,-103,2026-12-19T02:43:29Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,draftkings,spreads,Pacific Tigers,,-14.5,-102,2026-12-19T02:43:47Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,draftkings,spreads,Southern Jaguars,,14.5,-119,2026-12-19T02:43:47Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,draftkings,totals,Over,,145.5,-109,2026-12-19T02:43:47Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,draftkings,totals,Under,,145.5,-111,2026-12-19T02:43:47Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,williamhill_us,spreads,Pacific Tigers,,-14.0,-110,2026-12-19T02:43:38Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,williamhill_us,spreads,Southern Jaguars,,14.0,-110,2026-12-19T02:43:38Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,williamhill_us,totals,Over,,145.5,-110,2026-12-19T02:43:38Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,williamhill_us,totals,Under,,145.5,-110,2026-12-19T02:43:38Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,fanduel,spreads,Pacific Tigers,,-13.5,-120,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,fanduel,spreads,Southern Jaguars,,13.5,-102,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,fanduel,totals,Over,,144.5,-115,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,fanduel,totals,Under,,144.5,-105,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,betmgm,spreads,Pacific Tigers,,-13.5,-118,2026-12-19T02:42:42Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,betmgm,spreads,Southern Jaguars,,13.5,-102,2026-12-19T02:42:42Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,betmgm,totals,Over,,145.5,-105,2026-12-19T02:42:42Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,betmgm,totals,Under,,145.5,-115,2026-12-19T02:42:42Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,pinnacle,spreads,Pacific Tigers,,-14.0,-108,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,pinnacle,spreads,Southern Jaguars,,14.0,-108,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,pinnacle,totals,Over,,146.0,-107,2026-12-19T02:44:15Z
+2026-12-19T02:44:16Z,f485ce5b5b3e6151975ba1e73049cfa4,2026-12-19T04:00:00Z,Pacific Tigers,Southern Jaguars,pinnacle,totals,Under,,146.0,-114,2026-12-19T02:44:15Z
