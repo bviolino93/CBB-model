@@ -392,8 +392,8 @@
    "commence": "2026-12-20 18:00:00+00:00",
    "tip_et": "1:00 PM",
    "line": {
-    "home_margin": -12.5,
-    "spread": 12.5,
+    "home_margin": -13.5,
+    "spread": 13.5,
     "total": 147.5,
     "provider": "DraftKings"
    },
@@ -471,16 +471,18 @@
     "away_n": 12.0
    },
    "a_card": false,
-   "notes": [],
+   "notes": [
+    "Our projection is 4.9 pts better for Florida State Seminoles than the line"
+   ],
    "call": {
     "adj_margin": -8.6,
     "adj_total": 151.0,
     "fatigue": [],
     "spread": {
      "side": "Florida State Seminoles",
-     "line": 12.5,
+     "line": 13.5,
      "confidence": 1,
-     "why": "projection Florida State Seminoles -8.6 vs line -12.5; against: recent margins favour the other side"
+     "why": "projection Florida State Seminoles -8.6 vs line -13.5; against: recent margins favour the other side"
     },
     "total": {
      "side": "Over",
@@ -501,7 +503,7 @@
    "line": {
     "home_margin": -1.5,
     "spread": 1.5,
-    "total": 139.5,
+    "total": 140.5,
     "provider": "DraftKings"
    },
    "projection": {
@@ -580,7 +582,7 @@
    "a_card": false,
    "notes": [
     "Our projection is 4.0 pts better for UMass Lowell River Hawks than the line",
-    "Our total is 6.3 over the line"
+    "Our total is 5.3 over the line"
    ],
    "call": {
     "adj_margin": 2.5,
@@ -594,8 +596,8 @@
     },
     "total": {
      "side": "Over",
-     "line": 139.5,
-     "confidence": 2,
+     "line": 140.5,
+     "confidence": 1,
      "why": "adjusted total 145.8 (model 145.8)"
     }
    }
@@ -718,8 +720,8 @@
    "commence": "2026-12-20 18:00:00+00:00",
    "tip_et": "1:00 PM",
    "line": {
-    "home_margin": -3.5,
-    "spread": 3.5,
+    "home_margin": -2.5,
+    "spread": 2.5,
     "total": 135.5,
     "provider": "DraftKings"
    },
@@ -803,10 +805,10 @@
     "adj_total": 136.5,
     "fatigue": [],
     "spread": {
-     "side": "Bryant Bulldogs",
-     "line": 3.5,
-     "confidence": 1,
-     "why": "projection Bryant Bulldogs -2.6 vs line -3.5; against: recent margins favour the other side"
+     "side": "Delaware Blue Hens",
+     "line": -2.5,
+     "confidence": 2,
+     "why": "projection Bryant Bulldogs -2.6 vs line -2.5; recent margins favour our side"
     },
     "total": {
      "side": "Over",
@@ -1260,9 +1262,9 @@
    "commence": "2026-12-20 19:00:00+00:00",
    "tip_et": "2:00 PM",
    "line": {
-    "home_margin": 10.5,
-    "spread": -10.5,
-    "total": 156.5,
+    "home_margin": 11.5,
+    "spread": -11.5,
+    "total": 155.5,
     "provider": "DraftKings"
    },
    "projection": {
@@ -1346,13 +1348,13 @@
     "fatigue": [],
     "spread": {
      "side": "Lehigh Mountain Hawks",
-     "line": 10.5,
+     "line": 11.5,
      "confidence": 2,
-     "why": "projection Florida International Panthers +8.6 vs line +10.5; recent margins favour our side"
+     "why": "projection Florida International Panthers +8.6 vs line +11.5; recent margins favour our side"
     },
     "total": {
      "side": "Over",
-     "line": 156.5,
+     "line": 155.5,
      "confidence": 1,
      "why": "adjusted total 156.8 (model 156.8)"
     }
