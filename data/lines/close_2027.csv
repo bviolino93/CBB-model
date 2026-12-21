@@ -7745,3 +7745,59 @@ snapshot_utc,event_id,commence_time,home_team,away_team,book,market,outcome,play
 2026-12-20T22:54:27Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,pinnacle,spreads,UC Irvine Anteaters,,1.5,-104,2026-12-20T22:54:23Z
 2026-12-20T22:54:27Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,pinnacle,totals,Over,,140.5,-114,2026-12-20T22:54:23Z
 2026-12-20T22:54:27Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,pinnacle,totals,Under,,140.5,-106,2026-12-20T22:54:23Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,betonlineag,spreads,Howard Bison,,6.5,-110,2026-12-21T01:50:45Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,betonlineag,spreads,UTEP Miners,,-6.5,-110,2026-12-21T01:50:45Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,betonlineag,totals,Over,,141.0,-110,2026-12-21T01:50:45Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,betonlineag,totals,Under,,141.0,-110,2026-12-21T01:50:45Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,lowvig,spreads,Howard Bison,,6.5,-106,2026-12-21T01:50:12Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,lowvig,spreads,UTEP Miners,,-6.5,-106,2026-12-21T01:50:12Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,lowvig,totals,Over,,141.0,-108,2026-12-21T01:50:12Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,lowvig,totals,Under,,141.0,-108,2026-12-21T01:50:12Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,draftkings,spreads,Howard Bison,,6.5,-108,2026-12-21T01:50:44Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,draftkings,spreads,UTEP Miners,,-6.5,-111,2026-12-21T01:50:44Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,draftkings,totals,Over,,141.5,-106,2026-12-21T01:50:44Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,draftkings,totals,Under,,141.5,-114,2026-12-21T01:50:44Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,williamhill_us,spreads,Howard Bison,,6.5,-110,2026-12-21T01:50:20Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,williamhill_us,spreads,UTEP Miners,,-6.5,-110,2026-12-21T01:50:20Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,williamhill_us,totals,Over,,141.5,-110,2026-12-21T01:50:20Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,williamhill_us,totals,Under,,141.5,-110,2026-12-21T01:50:20Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,betmgm,spreads,Howard Bison,,6.5,-110,2026-12-21T01:50:51Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,betmgm,spreads,UTEP Miners,,-6.5,-110,2026-12-21T01:50:51Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,betmgm,totals,Over,,141.5,-105,2026-12-21T01:50:51Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,betmgm,totals,Under,,141.5,-115,2026-12-21T01:50:51Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,fanduel,spreads,Howard Bison,,6.5,-106,2026-12-21T01:51:12Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,fanduel,spreads,UTEP Miners,,-6.5,-114,2026-12-21T01:51:12Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,fanduel,totals,Over,,140.5,-115,2026-12-21T01:51:12Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,fanduel,totals,Under,,140.5,-105,2026-12-21T01:51:12Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,pinnacle,spreads,Howard Bison,,6.5,-109,2026-12-21T01:51:12Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,pinnacle,spreads,UTEP Miners,,-6.5,-107,2026-12-21T01:51:12Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,pinnacle,totals,Over,,141.0,-118,2026-12-21T01:51:12Z
+2026-12-21T01:51:15Z,77152d8909d4bee1078ac7de7b6a8c31,2026-12-21T02:00:00Z,UTEP Miners,Howard Bison,pinnacle,totals,Under,,141.0,-103,2026-12-21T01:51:12Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,betonlineag,spreads,Hawai'i Rainbow Warriors,,-2.0,-110,2026-12-21T01:50:45Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,betonlineag,spreads,UC Irvine Anteaters,,2.0,-110,2026-12-21T01:50:45Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,betonlineag,totals,Over,,141.0,-110,2026-12-21T01:50:45Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,betonlineag,totals,Under,,141.0,-110,2026-12-21T01:50:45Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,lowvig,spreads,Hawai'i Rainbow Warriors,,-2.0,-106,2026-12-21T01:50:12Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,lowvig,spreads,UC Irvine Anteaters,,2.0,-106,2026-12-21T01:50:12Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,lowvig,totals,Over,,141.0,-108,2026-12-21T01:50:12Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,lowvig,totals,Under,,141.0,-108,2026-12-21T01:50:12Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,fanduel,spreads,Hawai'i Rainbow Warriors,,-1.5,-114,2026-12-21T01:51:12Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,fanduel,spreads,UC Irvine Anteaters,,1.5,-106,2026-12-21T01:51:12Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,fanduel,totals,Over,,140.5,-115,2026-12-21T01:51:12Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,fanduel,totals,Under,,140.5,-105,2026-12-21T01:51:12Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,williamhill_us,spreads,Hawai'i Rainbow Warriors,,-2.0,-110,2026-12-21T01:50:20Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,williamhill_us,spreads,UC Irvine Anteaters,,2.0,-110,2026-12-21T01:50:20Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,williamhill_us,totals,Over,,141.0,-110,2026-12-21T01:50:20Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,williamhill_us,totals,Under,,141.0,-110,2026-12-21T01:50:20Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,draftkings,spreads,Hawai'i Rainbow Warriors,,-1.5,-116,2026-12-21T01:50:44Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,draftkings,spreads,UC Irvine Anteaters,,1.5,-105,2026-12-21T01:50:44Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,draftkings,totals,Over,,140.5,-112,2026-12-21T01:50:44Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,draftkings,totals,Under,,140.5,-108,2026-12-21T01:50:44Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,betmgm,spreads,Hawai'i Rainbow Warriors,,-1.5,-115,2026-12-21T01:50:51Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,betmgm,spreads,UC Irvine Anteaters,,1.5,-105,2026-12-21T01:50:51Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,betmgm,totals,Over,,140.5,-115,2026-12-21T01:50:51Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,betmgm,totals,Under,,140.5,-105,2026-12-21T01:50:51Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,pinnacle,spreads,Hawai'i Rainbow Warriors,,-2.0,-109,2026-12-21T01:51:12Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,pinnacle,spreads,UC Irvine Anteaters,,2.0,-107,2026-12-21T01:51:12Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,pinnacle,totals,Over,,141.0,-109,2026-12-21T01:51:12Z
+2026-12-21T01:51:15Z,f4d3c049ee6ec2cd96ad8c9a1cc35968,2026-12-21T03:00:00Z,Hawai'i Rainbow Warriors,UC Irvine Anteaters,pinnacle,totals,Under,,141.0,-111,2026-12-21T01:51:12Z
