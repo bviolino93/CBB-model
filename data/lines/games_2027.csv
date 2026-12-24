@@ -246401,3 +246401,255 @@ snapshot_utc,event_id,commence_time,home_team,away_team,book,market,outcome,play
 2026-12-23T21:35:33Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,everygame,spreads,St. John's Red Storm,,-7.5,-110,2026-12-23T21:32:23Z
 2026-12-23T21:35:33Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,everygame,totals,Over,,141.0,-110,2026-12-23T21:32:23Z
 2026-12-23T21:35:33Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,everygame,totals,Under,,141.0,-110,2026-12-23T21:32:23Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betonlineag,h2h,Arizona St Sun Devils,,,-10000,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betonlineag,h2h,Idaho Vandals,,,1787,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betonlineag,spreads,Arizona St Sun Devils,,-21.5,-110,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betonlineag,spreads,Idaho Vandals,,21.5,-110,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betonlineag,totals,Over,,142.5,-105,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betonlineag,totals,Under,,142.5,-115,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,lowvig,h2h,Arizona St Sun Devils,,,-10000,2026-12-24T00:42:02Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,lowvig,h2h,Idaho Vandals,,,1787,2026-12-24T00:42:02Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,lowvig,spreads,Arizona St Sun Devils,,-21.5,-106,2026-12-24T00:42:02Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,lowvig,spreads,Idaho Vandals,,21.5,-106,2026-12-24T00:42:02Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,lowvig,totals,Over,,142.5,-103,2026-12-24T00:42:02Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,lowvig,totals,Under,,142.5,-113,2026-12-24T00:42:02Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,fanduel,h2h,Arizona St Sun Devils,,,-4500,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,fanduel,h2h,Idaho Vandals,,,1600,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,fanduel,spreads,Arizona St Sun Devils,,-21.5,-105,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,fanduel,spreads,Idaho Vandals,,21.5,-115,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,fanduel,totals,Over,,143.5,-110,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,fanduel,totals,Under,,143.5,-110,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,sport888,h2h,Arizona St Sun Devils,,,-20000,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,sport888,h2h,Idaho Vandals,,,2000,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,sport888,spreads,Arizona St Sun Devils,,-21.5,-120,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,sport888,spreads,Idaho Vandals,,21.5,-120,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,sport888,totals,Over,,143.5,-120,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,sport888,totals,Under,,143.5,-120,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,fanatics,h2h,Arizona St Sun Devils,,,-7000,2026-12-24T00:41:42Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,fanatics,h2h,Idaho Vandals,,,2500,2026-12-24T00:41:42Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,fanatics,spreads,Arizona St Sun Devils,,-21.0,-110,2026-12-24T00:41:42Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,fanatics,spreads,Idaho Vandals,,21.0,-110,2026-12-24T00:41:42Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,fanatics,totals,Over,,144.0,-110,2026-12-24T00:41:42Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,fanatics,totals,Under,,144.0,-110,2026-12-24T00:41:42Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,draftkings,h2h,Arizona St Sun Devils,,,-4500,2026-12-24T00:41:57Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,draftkings,h2h,Idaho Vandals,,,2000,2026-12-24T00:41:57Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,draftkings,spreads,Arizona St Sun Devils,,-21.5,-108,2026-12-24T00:41:57Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,draftkings,spreads,Idaho Vandals,,21.5,-112,2026-12-24T00:41:57Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,draftkings,totals,Over,,143.5,-106,2026-12-24T00:41:57Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,draftkings,totals,Under,,143.5,-114,2026-12-24T00:41:57Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,gtbets,h2h,Arizona St Sun Devils,,,-4500,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,gtbets,h2h,Idaho Vandals,,,2000,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,gtbets,spreads,Arizona St Sun Devils,,-21.5,-109,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,gtbets,spreads,Idaho Vandals,,21.5,-109,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,gtbets,totals,Over,,143.5,-109,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,gtbets,totals,Under,,143.5,-109,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,williamhill_us,spreads,Arizona St Sun Devils,,-21.5,-110,2026-12-24T00:41:41Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,williamhill_us,spreads,Idaho Vandals,,21.5,-110,2026-12-24T00:41:41Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,williamhill_us,totals,Over,,143.5,-110,2026-12-24T00:41:41Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,williamhill_us,totals,Under,,143.5,-110,2026-12-24T00:41:41Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,onexbet,h2h,Arizona St Sun Devils,,,-10000,2026-12-24T00:41:40Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,onexbet,h2h,Idaho Vandals,,,1600,2026-12-24T00:41:40Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,onexbet,spreads,Arizona St Sun Devils,,-21.5,-110,2026-12-24T00:41:40Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,onexbet,spreads,Idaho Vandals,,21.5,-125,2026-12-24T00:41:40Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,onexbet,totals,Over,,143.5,-120,2026-12-24T00:41:40Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,onexbet,totals,Under,,143.5,-120,2026-12-24T00:41:40Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,unibet_nl,spreads,Arizona St Sun Devils,,-20.5,-117,2026-12-24T00:41:55Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,unibet_nl,spreads,Idaho Vandals,,20.5,-106,2026-12-24T00:41:55Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,unibet_nl,totals,Over,,144.5,-106,2026-12-24T00:41:55Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,unibet_nl,totals,Under,,144.5,-118,2026-12-24T00:41:55Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,leovegas_se,spreads,Arizona St Sun Devils,,-20.5,-121,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,leovegas_se,spreads,Idaho Vandals,,20.5,-108,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betrivers,spreads,Arizona St Sun Devils,,-20.5,-117,2026-12-24T00:42:00Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betrivers,spreads,Idaho Vandals,,20.5,-106,2026-12-24T00:42:00Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betrivers,totals,Over,,143.5,-117,2026-12-24T00:42:00Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betrivers,totals,Under,,143.5,-106,2026-12-24T00:42:00Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,unibet_se,spreads,Arizona St Sun Devils,,-20.5,-117,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,unibet_se,spreads,Idaho Vandals,,20.5,-106,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betmgm,h2h,Arizona St Sun Devils,,,-10000,2026-12-24T00:41:41Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betmgm,h2h,Idaho Vandals,,,1700,2026-12-24T00:41:41Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betmgm,spreads,Arizona St Sun Devils,,-21.5,-110,2026-12-24T00:41:41Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betmgm,spreads,Idaho Vandals,,21.5,-110,2026-12-24T00:41:41Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betmgm,totals,Over,,143.5,-105,2026-12-24T00:41:41Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betmgm,totals,Under,,143.5,-115,2026-12-24T00:41:41Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betfair_ex_eu,h2h,Arizona St Sun Devils,,,-10000,2026-12-24T00:42:06Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betfair_ex_eu,h2h,Idaho Vandals,,,2100,2026-12-24T00:42:06Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betfair_ex_eu,h2h_lay,Arizona St Sun Devils,,,-2500,2026-12-24T00:42:06Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betfair_ex_eu,h2h_lay,Idaho Vandals,,,10900,2026-12-24T00:42:06Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betus,spreads,Arizona St Sun Devils,,-21.5,-110,2026-12-24T00:42:06Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betus,spreads,Idaho Vandals,,21.5,-110,2026-12-24T00:42:06Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betus,totals,Over,,144.5,-110,2026-12-24T00:42:06Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betus,totals,Under,,144.5,-110,2026-12-24T00:42:06Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,circasports,h2h,Arizona St Sun Devils,,,-10000,2026-12-24T00:41:51Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,circasports,h2h,Idaho Vandals,,,2500,2026-12-24T00:41:51Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,circasports,spreads,Arizona St Sun Devils,,-21.5,-110,2026-12-24T00:41:51Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,circasports,spreads,Idaho Vandals,,21.5,-110,2026-12-24T00:41:51Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,circasports,totals,Over,,143.0,-110,2026-12-24T00:41:51Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,circasports,totals,Under,,143.0,-110,2026-12-24T00:41:51Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betsson,h2h,Arizona St Sun Devils,,,-100000,2026-12-24T00:42:09Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betsson,h2h,Idaho Vandals,,,1100,2026-12-24T00:42:09Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,bovada,spreads,Arizona St Sun Devils,,-21.0,-110,2026-12-24T00:41:29Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,bovada,spreads,Idaho Vandals,,21.0,-110,2026-12-24T00:41:29Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,bovada,totals,Over,,143.5,-110,2026-12-24T00:41:29Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,bovada,totals,Under,,143.5,-110,2026-12-24T00:41:29Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betanysports,spreads,Arizona St Sun Devils,,-21.5,-110,2026-12-24T00:41:40Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betanysports,spreads,Idaho Vandals,,21.5,-110,2026-12-24T00:41:40Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betanysports,totals,Over,,143.0,-110,2026-12-24T00:41:40Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,betanysports,totals,Under,,143.0,-110,2026-12-24T00:41:40Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,nordicbet,h2h,Arizona St Sun Devils,,,-100000,2026-12-24T00:41:55Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,nordicbet,h2h,Idaho Vandals,,,1100,2026-12-24T00:41:55Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,nordicbet,spreads,Arizona St Sun Devils,,-21.5,-114,2026-12-24T00:41:55Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,nordicbet,spreads,Idaho Vandals,,21.5,-122,2026-12-24T00:41:55Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,nordicbet,totals,Over,,143.5,-118,2026-12-24T00:41:55Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,nordicbet,totals,Under,,143.5,-118,2026-12-24T00:41:55Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,pinnacle,spreads,Arizona St Sun Devils,,-21.0,-110,2026-12-24T00:42:14Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,pinnacle,spreads,Idaho Vandals,,21.0,-106,2026-12-24T00:42:14Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,pinnacle,totals,Over,,143.5,-113,2026-12-24T00:42:14Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,pinnacle,totals,Under,,143.5,-108,2026-12-24T00:42:14Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,williamhill,h2h,Arizona St Sun Devils,,,-15000,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,williamhill,h2h,Idaho Vandals,,,2000,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,williamhill,spreads,Arizona St Sun Devils,,-21.5,-120,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,williamhill,spreads,Idaho Vandals,,21.5,-120,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,williamhill,totals,Over,,143.5,-120,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,williamhill,totals,Under,,143.5,-120,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,everygame,spreads,Arizona St Sun Devils,,-21.5,-110,2026-12-24T00:38:47Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,everygame,spreads,Idaho Vandals,,21.5,-110,2026-12-24T00:38:47Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,everygame,totals,Over,,143.5,-110,2026-12-24T00:38:47Z
+2026-12-24T00:42:18Z,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,everygame,totals,Under,,143.5,-110,2026-12-24T00:38:47Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,fanduel,h2h,Seton Hall Pirates,,,260,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,fanduel,h2h,St. John's Red Storm,,,-320,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,fanduel,spreads,Seton Hall Pirates,,7.5,-110,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,fanduel,spreads,St. John's Red Storm,,-7.5,-110,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,fanduel,totals,Over,,140.5,-115,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,fanduel,totals,Under,,140.5,-105,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,sport888,h2h,Seton Hall Pirates,,,250,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,sport888,h2h,St. John's Red Storm,,,-350,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,sport888,spreads,Seton Hall Pirates,,7.5,-120,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,sport888,spreads,St. John's Red Storm,,-7.5,-120,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,sport888,totals,Over,,140.5,-120,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,sport888,totals,Under,,140.5,-120,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,fanatics,h2h,Seton Hall Pirates,,,275,2026-12-24T00:41:42Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,fanatics,h2h,St. John's Red Storm,,,-350,2026-12-24T00:41:42Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,fanatics,spreads,Seton Hall Pirates,,8.0,-110,2026-12-24T00:41:42Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,fanatics,spreads,St. John's Red Storm,,-8.0,-110,2026-12-24T00:41:42Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,fanatics,totals,Over,,140.5,-110,2026-12-24T00:41:42Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,fanatics,totals,Under,,140.5,-110,2026-12-24T00:41:42Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,williamhill_us,h2h,Seton Hall Pirates,,,275,2026-12-24T00:41:41Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,williamhill_us,h2h,St. John's Red Storm,,,-350,2026-12-24T00:41:41Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,williamhill_us,spreads,Seton Hall Pirates,,8.0,-110,2026-12-24T00:41:41Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,williamhill_us,spreads,St. John's Red Storm,,-8.0,-110,2026-12-24T00:41:41Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,williamhill_us,totals,Over,,140.5,-110,2026-12-24T00:41:41Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,williamhill_us,totals,Under,,140.5,-110,2026-12-24T00:41:41Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,lowvig,h2h,Seton Hall Pirates,,,289,2026-12-24T00:42:02Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,lowvig,h2h,St. John's Red Storm,,,-360,2026-12-24T00:42:02Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,lowvig,spreads,Seton Hall Pirates,,8.0,-106,2026-12-24T00:42:02Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,lowvig,spreads,St. John's Red Storm,,-8.0,-106,2026-12-24T00:42:02Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,lowvig,totals,Over,,139.5,-108,2026-12-24T00:42:02Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,lowvig,totals,Under,,139.5,-108,2026-12-24T00:42:02Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betonlineag,h2h,Seton Hall Pirates,,,289,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betonlineag,h2h,St. John's Red Storm,,,-360,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betonlineag,spreads,Seton Hall Pirates,,8.0,-110,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betonlineag,spreads,St. John's Red Storm,,-8.0,-110,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betonlineag,totals,Over,,139.5,-110,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betonlineag,totals,Under,,139.5,-110,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,draftkings,h2h,Seton Hall Pirates,,,278,2026-12-24T00:41:57Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,draftkings,h2h,St. John's Red Storm,,,-349,2026-12-24T00:41:57Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,draftkings,spreads,Seton Hall Pirates,,8.5,-119,2026-12-24T00:41:57Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,draftkings,spreads,St. John's Red Storm,,-8.5,-101,2026-12-24T00:41:57Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,draftkings,totals,Over,,139.5,-113,2026-12-24T00:41:57Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,draftkings,totals,Under,,139.5,-107,2026-12-24T00:41:57Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,gtbets,h2h,Seton Hall Pirates,,,285,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,gtbets,h2h,St. John's Red Storm,,,-355,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,gtbets,spreads,Seton Hall Pirates,,8.0,-109,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,gtbets,spreads,St. John's Red Storm,,-8.0,-109,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,gtbets,totals,Over,,140.5,-109,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,gtbets,totals,Under,,140.5,-109,2026-12-24T00:41:54Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,unibet_nl,h2h,Seton Hall Pirates,,,275,2026-12-24T00:41:55Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,unibet_nl,h2h,St. John's Red Storm,,,-375,2026-12-24T00:41:55Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,unibet_nl,spreads,Seton Hall Pirates,,8.5,-118,2026-12-24T00:41:55Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,unibet_nl,spreads,St. John's Red Storm,,-8.5,-105,2026-12-24T00:41:55Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,unibet_nl,totals,Over,,140.5,-113,2026-12-24T00:41:55Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,unibet_nl,totals,Under,,140.5,-110,2026-12-24T00:41:55Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,leovegas_se,h2h,Seton Hall Pirates,,,270,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,leovegas_se,h2h,St. John's Red Storm,,,-385,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,leovegas_se,spreads,Seton Hall Pirates,,8.5,-121,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,leovegas_se,spreads,St. John's Red Storm,,-8.5,-107,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betrivers,h2h,Seton Hall Pirates,,,275,2026-12-24T00:42:00Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betrivers,h2h,St. John's Red Storm,,,-375,2026-12-24T00:42:00Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betrivers,spreads,Seton Hall Pirates,,8.5,-118,2026-12-24T00:42:00Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betrivers,spreads,St. John's Red Storm,,-8.5,-105,2026-12-24T00:42:00Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betrivers,totals,Over,,140.5,-113,2026-12-24T00:42:00Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betrivers,totals,Under,,140.5,-110,2026-12-24T00:42:00Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,unibet_se,h2h,Seton Hall Pirates,,,270,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,unibet_se,h2h,St. John's Red Storm,,,-385,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,unibet_se,spreads,Seton Hall Pirates,,8.5,-118,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,unibet_se,spreads,St. John's Red Storm,,-8.5,-105,2026-12-24T00:42:01Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,onexbet,h2h,Seton Hall Pirates,,,272,2026-12-24T00:41:40Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,onexbet,h2h,St. John's Red Storm,,,-385,2026-12-24T00:41:40Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,onexbet,spreads,Seton Hall Pirates,,7.5,-120,2026-12-24T00:41:40Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,onexbet,spreads,St. John's Red Storm,,-7.5,-120,2026-12-24T00:41:40Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,onexbet,totals,Over,,140.5,-125,2026-12-24T00:41:40Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,onexbet,totals,Under,,140.5,-120,2026-12-24T00:41:40Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betmgm,h2h,Seton Hall Pirates,,,275,2026-12-24T00:41:41Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betmgm,h2h,St. John's Red Storm,,,-350,2026-12-24T00:41:41Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betmgm,totals,Over,,140.5,-105,2026-12-24T00:41:41Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betmgm,totals,Under,,140.5,-115,2026-12-24T00:41:41Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betus,h2h,Seton Hall Pirates,,,280,2026-12-24T00:42:06Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betus,h2h,St. John's Red Storm,,,-350,2026-12-24T00:42:06Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betus,spreads,Seton Hall Pirates,,8.0,-110,2026-12-24T00:42:06Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betus,spreads,St. John's Red Storm,,-8.0,-110,2026-12-24T00:42:06Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betus,totals,Over,,140.5,-110,2026-12-24T00:42:06Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betus,totals,Under,,140.5,-110,2026-12-24T00:42:06Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,circasports,h2h,Seton Hall Pirates,,,275,2026-12-24T00:41:51Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,circasports,h2h,St. John's Red Storm,,,-330,2026-12-24T00:41:51Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,circasports,spreads,Seton Hall Pirates,,8.0,-110,2026-12-24T00:41:51Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,circasports,spreads,St. John's Red Storm,,-8.0,-110,2026-12-24T00:41:51Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,circasports,totals,Over,,140.5,-110,2026-12-24T00:41:51Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,circasports,totals,Under,,140.5,-110,2026-12-24T00:41:51Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betsson,h2h,Seton Hall Pirates,,,265,2026-12-24T00:42:09Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betsson,h2h,St. John's Red Storm,,,-400,2026-12-24T00:42:09Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,bovada,h2h,Seton Hall Pirates,,,290,2026-12-24T00:41:29Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,bovada,h2h,St. John's Red Storm,,,-380,2026-12-24T00:41:29Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,bovada,spreads,Seton Hall Pirates,,8.0,-110,2026-12-24T00:41:29Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,bovada,spreads,St. John's Red Storm,,-8.0,-110,2026-12-24T00:41:29Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,bovada,totals,Over,,140.5,-110,2026-12-24T00:41:29Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,bovada,totals,Under,,140.5,-110,2026-12-24T00:41:29Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,mybookieag,h2h,Seton Hall Pirates,,,282,2026-12-24T00:40:15Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,mybookieag,h2h,St. John's Red Storm,,,-372,2026-12-24T00:40:15Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,mybookieag,spreads,Seton Hall Pirates,,8.0,-110,2026-12-24T00:40:15Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,mybookieag,spreads,St. John's Red Storm,,-8.0,-110,2026-12-24T00:40:15Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,mybookieag,totals,Over,,140.5,-110,2026-12-24T00:40:15Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,mybookieag,totals,Under,,140.5,-110,2026-12-24T00:40:15Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betanysports,h2h,Seton Hall Pirates,,,297,2026-12-24T00:41:40Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betanysports,h2h,St. John's Red Storm,,,-375,2026-12-24T00:41:40Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betanysports,spreads,Seton Hall Pirates,,8.0,-110,2026-12-24T00:41:40Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betanysports,spreads,St. John's Red Storm,,-8.0,-110,2026-12-24T00:41:40Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betanysports,totals,Over,,140.0,-110,2026-12-24T00:41:40Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betanysports,totals,Under,,140.0,-110,2026-12-24T00:41:40Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,nordicbet,h2h,Seton Hall Pirates,,,265,2026-12-24T00:41:55Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,nordicbet,h2h,St. John's Red Storm,,,-400,2026-12-24T00:41:55Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,nordicbet,spreads,Seton Hall Pirates,,7.5,-118,2026-12-24T00:41:55Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,nordicbet,spreads,St. John's Red Storm,,-7.5,-118,2026-12-24T00:41:55Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,nordicbet,totals,Over,,140.5,-122,2026-12-24T00:41:55Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,nordicbet,totals,Under,,140.5,-114,2026-12-24T00:41:55Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,williamhill,h2h,Seton Hall Pirates,,,250,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,williamhill,h2h,St. John's Red Storm,,,-350,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,williamhill,spreads,Seton Hall Pirates,,7.5,-120,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,williamhill,spreads,St. John's Red Storm,,-7.5,-120,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,williamhill,totals,Over,,140.5,-120,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,williamhill,totals,Under,,140.5,-120,2026-12-24T00:41:47Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betfair_ex_eu,h2h,Seton Hall Pirates,,,290,2026-12-24T00:42:06Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betfair_ex_eu,h2h,St. John's Red Storm,,,-312,2026-12-24T00:42:06Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betfair_ex_eu,h2h_lay,Seton Hall Pirates,,,320,2026-12-24T00:42:06Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,betfair_ex_eu,h2h_lay,St. John's Red Storm,,,-286,2026-12-24T00:42:06Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,pinnacle,h2h,Seton Hall Pirates,,,300,2026-12-24T00:42:14Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,pinnacle,h2h,St. John's Red Storm,,,-372,2026-12-24T00:42:14Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,pinnacle,spreads,Seton Hall Pirates,,8.0,-107,2026-12-24T00:42:14Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,pinnacle,spreads,St. John's Red Storm,,-8.0,-109,2026-12-24T00:42:14Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,pinnacle,totals,Over,,140.5,-108,2026-12-24T00:42:14Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,pinnacle,totals,Under,,140.5,-112,2026-12-24T00:42:14Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,everygame,h2h,Seton Hall Pirates,,,275,2026-12-24T00:38:47Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,everygame,h2h,St. John's Red Storm,,,-340,2026-12-24T00:38:47Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,everygame,spreads,Seton Hall Pirates,,8.0,-110,2026-12-24T00:38:47Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,everygame,spreads,St. John's Red Storm,,-8.0,-110,2026-12-24T00:38:47Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,everygame,totals,Over,,140.0,-110,2026-12-24T00:38:47Z
+2026-12-24T00:42:18Z,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,everygame,totals,Under,,140.0,-110,2026-12-24T00:38:47Z
