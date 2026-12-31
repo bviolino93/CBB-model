@@ -9543,3 +9543,83 @@ snapshot_utc,event_id,commence_time,home_team,away_team,book,market,outcome,play
 2026-12-30T02:39:40Z,a2b4c3eee3eda91e38eaf57d903e2ccd,2026-12-30T03:00:00Z,San Francisco Dons,Yale Bulldogs,pinnacle,spreads,Yale Bulldogs,,6.5,-107,2026-12-30T02:39:37Z
 2026-12-30T02:39:40Z,a2b4c3eee3eda91e38eaf57d903e2ccd,2026-12-30T03:00:00Z,San Francisco Dons,Yale Bulldogs,pinnacle,totals,Over,,138.0,-109,2026-12-30T02:39:37Z
 2026-12-30T02:39:40Z,a2b4c3eee3eda91e38eaf57d903e2ccd,2026-12-30T03:00:00Z,San Francisco Dons,Yale Bulldogs,pinnacle,totals,Under,,138.0,-111,2026-12-30T02:39:37Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,betonlineag,spreads,Lindenwood Lions,,5.5,-110,2026-12-31T01:59:42Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,betonlineag,spreads,SIU-Edwardsville Cougars,,-5.5,-110,2026-12-31T01:59:42Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,betonlineag,totals,Over,,139.5,-115,2026-12-31T01:59:42Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,betonlineag,totals,Under,,139.5,-105,2026-12-31T01:59:42Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,lowvig,spreads,Lindenwood Lions,,5.5,-106,2026-12-31T01:58:44Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,lowvig,spreads,SIU-Edwardsville Cougars,,-5.5,-106,2026-12-31T01:58:44Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,lowvig,totals,Over,,139.5,-113,2026-12-31T01:58:44Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,lowvig,totals,Under,,139.5,-103,2026-12-31T01:58:44Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,fanduel,spreads,Lindenwood Lions,,5.5,-102,2026-12-31T01:59:33Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,fanduel,spreads,SIU-Edwardsville Cougars,,-5.5,-120,2026-12-31T01:59:33Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,fanduel,totals,Over,,139.5,-115,2026-12-31T01:59:33Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,fanduel,totals,Under,,139.5,-105,2026-12-31T01:59:33Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,draftkings,spreads,Lindenwood Lions,,5.5,-104,2026-12-31T01:59:25Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,draftkings,spreads,SIU-Edwardsville Cougars,,-5.5,-117,2026-12-31T01:59:25Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,draftkings,totals,Over,,140.5,-106,2026-12-31T01:59:25Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,draftkings,totals,Under,,140.5,-114,2026-12-31T01:59:25Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,betmgm,spreads,Lindenwood Lions,,5.5,-105,2026-12-31T01:58:42Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,betmgm,spreads,SIU-Edwardsville Cougars,,-5.5,-115,2026-12-31T01:58:42Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,betmgm,totals,Over,,140.5,-105,2026-12-31T01:58:42Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,betmgm,totals,Under,,140.5,-115,2026-12-31T01:58:42Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,pinnacle,spreads,Lindenwood Lions,,6.0,-110,2026-12-31T01:59:35Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,pinnacle,spreads,SIU-Edwardsville Cougars,,-6.0,-106,2026-12-31T01:59:35Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,pinnacle,totals,Over,,139.5,-117,2026-12-31T01:59:35Z
+2026-12-31T01:59:47Z,05fba81f657a7476a1c21368034063a0,2026-12-31T02:00:00Z,SIU-Edwardsville Cougars,Lindenwood Lions,pinnacle,totals,Under,,139.5,-104,2026-12-31T01:59:35Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,betonlineag,spreads,Morehead St Eagles,,10.5,-107,2026-12-31T01:59:42Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,betonlineag,spreads,Tenn-Martin Skyhawks,,-10.5,-113,2026-12-31T01:59:42Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,betonlineag,totals,Over,,141.0,-110,2026-12-31T01:59:42Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,betonlineag,totals,Under,,141.0,-110,2026-12-31T01:59:42Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,lowvig,spreads,Morehead St Eagles,,10.5,-103,2026-12-31T01:58:44Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,lowvig,spreads,Tenn-Martin Skyhawks,,-10.5,-109,2026-12-31T01:58:44Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,lowvig,totals,Over,,141.0,-108,2026-12-31T01:58:44Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,lowvig,totals,Under,,141.0,-108,2026-12-31T01:58:44Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,fanduel,spreads,Morehead St Eagles,,9.5,-102,2026-12-31T01:59:33Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,fanduel,spreads,Tenn-Martin Skyhawks,,-9.5,-120,2026-12-31T01:59:33Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,fanduel,totals,Over,,141.5,-110,2026-12-31T01:59:33Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,fanduel,totals,Under,,141.5,-110,2026-12-31T01:59:33Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,draftkings,spreads,Morehead St Eagles,,10.5,-114,2026-12-31T01:59:25Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,draftkings,spreads,Tenn-Martin Skyhawks,,-10.5,-106,2026-12-31T01:59:25Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,draftkings,totals,Over,,141.5,-110,2026-12-31T01:59:25Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,draftkings,totals,Under,,141.5,-110,2026-12-31T01:59:25Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,williamhill_us,spreads,Morehead St Eagles,,10.5,-110,2026-12-31T01:58:40Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,williamhill_us,spreads,Tenn-Martin Skyhawks,,-10.5,-110,2026-12-31T01:58:40Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,williamhill_us,totals,Over,,141.5,-110,2026-12-31T01:58:40Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,williamhill_us,totals,Under,,141.5,-110,2026-12-31T01:58:40Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,betmgm,spreads,Morehead St Eagles,,10.5,-115,2026-12-31T01:58:42Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,betmgm,spreads,Tenn-Martin Skyhawks,,-10.5,-105,2026-12-31T01:58:42Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,betmgm,totals,Over,,141.5,-110,2026-12-31T01:58:42Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,betmgm,totals,Under,,141.5,-110,2026-12-31T01:58:42Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,pinnacle,spreads,Morehead St Eagles,,10.0,-104,2026-12-31T01:59:35Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,pinnacle,spreads,Tenn-Martin Skyhawks,,-10.0,-112,2026-12-31T01:59:35Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,pinnacle,totals,Over,,141.5,-108,2026-12-31T01:59:35Z
+2026-12-31T01:59:47Z,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,pinnacle,totals,Under,,141.5,-113,2026-12-31T01:59:35Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,betonlineag,spreads,East Carolina Pirates,,17.5,-107,2026-12-31T01:59:42Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,betonlineag,spreads,Memphis Tigers,,-17.5,-113,2026-12-31T01:59:42Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,betonlineag,totals,Over,,157.0,-105,2026-12-31T01:59:42Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,betonlineag,totals,Under,,157.0,-115,2026-12-31T01:59:42Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,lowvig,spreads,East Carolina Pirates,,17.5,-103,2026-12-31T01:58:44Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,lowvig,spreads,Memphis Tigers,,-17.5,-109,2026-12-31T01:58:44Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,lowvig,totals,Over,,157.0,-103,2026-12-31T01:58:44Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,lowvig,totals,Under,,157.0,-113,2026-12-31T01:58:44Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,fanduel,spreads,East Carolina Pirates,,16.5,-102,2026-12-31T01:59:33Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,fanduel,spreads,Memphis Tigers,,-16.5,-120,2026-12-31T01:59:33Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,fanduel,totals,Over,,156.5,-115,2026-12-31T01:59:33Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,fanduel,totals,Under,,156.5,-105,2026-12-31T01:59:33Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,draftkings,spreads,East Carolina Pirates,,17.5,-115,2026-12-31T01:59:25Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,draftkings,spreads,Memphis Tigers,,-17.5,-105,2026-12-31T01:59:25Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,draftkings,totals,Over,,156.5,-110,2026-12-31T01:59:25Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,draftkings,totals,Under,,156.5,-110,2026-12-31T01:59:25Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,williamhill_us,spreads,East Carolina Pirates,,17.0,-110,2026-12-31T01:58:40Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,williamhill_us,spreads,Memphis Tigers,,-17.0,-110,2026-12-31T01:58:40Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,williamhill_us,totals,Over,,157.0,-110,2026-12-31T01:58:40Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,williamhill_us,totals,Under,,157.0,-110,2026-12-31T01:58:40Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,betmgm,spreads,East Carolina Pirates,,17.5,-115,2026-12-31T01:58:42Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,betmgm,spreads,Memphis Tigers,,-17.5,-105,2026-12-31T01:58:42Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,betmgm,totals,Over,,156.5,-110,2026-12-31T01:58:42Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,betmgm,totals,Under,,156.5,-110,2026-12-31T01:58:42Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,pinnacle,spreads,East Carolina Pirates,,17.5,-116,2026-12-31T01:59:35Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,pinnacle,spreads,Memphis Tigers,,-17.5,-101,2026-12-31T01:59:35Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,pinnacle,totals,Over,,157.0,-114,2026-12-31T01:59:35Z
+2026-12-31T01:59:47Z,4ef7ef261aba132dfaba7102a485ae99,2026-12-31T02:30:00Z,Memphis Tigers,East Carolina Pirates,pinnacle,totals,Under,,157.0,-106,2026-12-31T01:59:35Z
