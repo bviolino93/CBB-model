@@ -10071,3 +10071,83 @@ snapshot_utc,event_id,commence_time,home_team,away_team,book,market,outcome,play
 2026-12-31T21:43:41Z,7113db38254fa87ca75fab4587d0f8f7,2027-01-01T02:00:00Z,Idaho Vandals,Utah Tech Trailblazers,pinnacle,spreads,Utah Tech Trailblazers,,6.5,-117,2026-12-31T21:43:27Z
 2026-12-31T21:43:41Z,7113db38254fa87ca75fab4587d0f8f7,2027-01-01T02:00:00Z,Idaho Vandals,Utah Tech Trailblazers,pinnacle,totals,Over,,155.0,-110,2026-12-31T21:43:27Z
 2026-12-31T21:43:41Z,7113db38254fa87ca75fab4587d0f8f7,2027-01-01T02:00:00Z,Idaho Vandals,Utah Tech Trailblazers,pinnacle,totals,Under,,155.0,-110,2026-12-31T21:43:27Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,betonlineag,spreads,Belmont Bruins,,1.5,-107,2027-01-01T21:58:25Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,betonlineag,spreads,UIC Flames,,-1.5,-113,2027-01-01T21:58:25Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,betonlineag,totals,Over,,133.5,-110,2027-01-01T21:58:25Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,betonlineag,totals,Under,,133.5,-110,2027-01-01T21:58:25Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,lowvig,spreads,Belmont Bruins,,1.5,-103,2027-01-01T21:58:14Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,lowvig,spreads,UIC Flames,,-1.5,-109,2027-01-01T21:58:14Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,lowvig,totals,Over,,133.5,-108,2027-01-01T21:58:14Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,lowvig,totals,Under,,133.5,-108,2027-01-01T21:58:14Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,fanduel,spreads,Belmont Bruins,,1.5,-112,2027-01-01T21:58:20Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,fanduel,spreads,UIC Flames,,-1.5,-108,2027-01-01T21:58:20Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,fanduel,totals,Over,,133.5,-115,2027-01-01T21:58:20Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,fanduel,totals,Under,,133.5,-105,2027-01-01T21:58:20Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,draftkings,spreads,Belmont Bruins,,1.5,-108,2027-01-01T21:58:28Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,draftkings,spreads,UIC Flames,,-1.5,-112,2027-01-01T21:58:28Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,draftkings,totals,Over,,133.5,-114,2027-01-01T21:58:28Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,draftkings,totals,Under,,133.5,-106,2027-01-01T21:58:28Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,betmgm,spreads,Belmont Bruins,,1.5,-110,2027-01-01T21:58:04Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,betmgm,spreads,UIC Flames,,-1.5,-110,2027-01-01T21:58:04Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,betmgm,totals,Over,,133.5,-115,2027-01-01T21:58:04Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,betmgm,totals,Under,,133.5,-105,2027-01-01T21:58:04Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,pinnacle,spreads,Belmont Bruins,,2.0,-115,2027-01-01T21:58:32Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,pinnacle,spreads,UIC Flames,,-2.0,-102,2027-01-01T21:58:32Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,pinnacle,totals,Over,,134.0,-114,2027-01-01T21:58:32Z
+2027-01-01T21:58:34Z,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,pinnacle,totals,Under,,134.0,-106,2027-01-01T21:58:32Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,betonlineag,spreads,Charleston Southern Buccaneers,,5.0,-115,2027-01-01T21:58:26Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,betonlineag,spreads,Longwood Lancers,,-5.0,-105,2027-01-01T21:58:26Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,betonlineag,totals,Over,,162.5,-110,2027-01-01T21:58:26Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,betonlineag,totals,Under,,162.5,-110,2027-01-01T21:58:26Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,lowvig,spreads,Charleston Southern Buccaneers,,5.0,-111,2027-01-01T21:58:14Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,lowvig,spreads,Longwood Lancers,,-5.0,-101,2027-01-01T21:58:14Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,lowvig,totals,Over,,162.5,-108,2027-01-01T21:58:14Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,lowvig,totals,Under,,162.5,-108,2027-01-01T21:58:14Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,betmgm,spreads,Charleston Southern Buccaneers,,4.5,-110,2027-01-01T21:58:04Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,betmgm,spreads,Longwood Lancers,,-4.5,-110,2027-01-01T21:58:04Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,betmgm,totals,Over,,162.5,-110,2027-01-01T21:58:04Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,betmgm,totals,Under,,162.5,-110,2027-01-01T21:58:04Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,draftkings,spreads,Charleston Southern Buccaneers,,4.5,-105,2027-01-01T21:58:28Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,draftkings,spreads,Longwood Lancers,,-4.5,-115,2027-01-01T21:58:28Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,draftkings,totals,Over,,162.5,-113,2027-01-01T21:58:28Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,draftkings,totals,Under,,162.5,-107,2027-01-01T21:58:28Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,williamhill_us,spreads,Charleston Southern Buccaneers,,4.5,-110,2027-01-01T21:55:52Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,williamhill_us,spreads,Longwood Lancers,,-4.5,-110,2027-01-01T21:55:52Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,williamhill_us,totals,Over,,162.0,-110,2027-01-01T21:55:52Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,williamhill_us,totals,Under,,162.0,-110,2027-01-01T21:55:52Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,fanduel,spreads,Charleston Southern Buccaneers,,4.5,-110,2027-01-01T21:58:20Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,fanduel,spreads,Longwood Lancers,,-4.5,-110,2027-01-01T21:58:20Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,fanduel,totals,Over,,162.5,-110,2027-01-01T21:58:20Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,fanduel,totals,Under,,162.5,-110,2027-01-01T21:58:20Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,pinnacle,spreads,Charleston Southern Buccaneers,,4.5,-106,2027-01-01T21:58:32Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,pinnacle,spreads,Longwood Lancers,,-4.5,-110,2027-01-01T21:58:32Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,pinnacle,totals,Over,,162.5,-108,2027-01-01T21:58:32Z
+2027-01-01T21:58:34Z,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,pinnacle,totals,Under,,162.5,-112,2027-01-01T21:58:32Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,betonlineag,spreads,Fairfield Stags,,-9.0,-110,2027-01-01T21:58:26Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,betonlineag,spreads,Rider Broncs,,9.0,-110,2027-01-01T21:58:26Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,betonlineag,totals,Over,,138.0,-109,2027-01-01T21:58:26Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,betonlineag,totals,Under,,138.0,-111,2027-01-01T21:58:26Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,lowvig,spreads,Fairfield Stags,,-9.0,-106,2027-01-01T21:58:14Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,lowvig,spreads,Rider Broncs,,9.0,-106,2027-01-01T21:58:14Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,lowvig,totals,Over,,138.0,-107,2027-01-01T21:58:14Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,lowvig,totals,Under,,138.0,-109,2027-01-01T21:58:14Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,fanduel,spreads,Fairfield Stags,,-9.5,-110,2027-01-01T21:58:20Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,fanduel,spreads,Rider Broncs,,9.5,-110,2027-01-01T21:58:20Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,fanduel,totals,Over,,138.5,-110,2027-01-01T21:58:20Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,fanduel,totals,Under,,138.5,-110,2027-01-01T21:58:20Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,williamhill_us,spreads,Fairfield Stags,,-9.5,-110,2027-01-01T21:55:52Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,williamhill_us,spreads,Rider Broncs,,9.5,-110,2027-01-01T21:55:52Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,williamhill_us,totals,Over,,138.5,-110,2027-01-01T21:55:52Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,williamhill_us,totals,Under,,138.5,-110,2027-01-01T21:55:52Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,draftkings,spreads,Fairfield Stags,,-9.5,-104,2027-01-01T21:58:28Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,draftkings,spreads,Rider Broncs,,9.5,-116,2027-01-01T21:58:28Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,draftkings,totals,Over,,138.5,-109,2027-01-01T21:58:28Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,draftkings,totals,Under,,138.5,-111,2027-01-01T21:58:28Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,betmgm,spreads,Fairfield Stags,,-9.5,-105,2027-01-01T21:58:04Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,betmgm,spreads,Rider Broncs,,9.5,-115,2027-01-01T21:58:04Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,betmgm,totals,Over,,138.5,-110,2027-01-01T21:58:04Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,betmgm,totals,Under,,138.5,-110,2027-01-01T21:58:04Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,pinnacle,spreads,Fairfield Stags,,-9.0,-116,2027-01-01T21:58:32Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,pinnacle,spreads,Rider Broncs,,9.0,-101,2027-01-01T21:58:32Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,pinnacle,totals,Over,,138.5,-111,2027-01-01T21:58:32Z
+2027-01-01T21:58:34Z,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,pinnacle,totals,Under,,138.5,-109,2027-01-01T21:58:32Z
